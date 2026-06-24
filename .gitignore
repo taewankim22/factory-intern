@@ -184,3 +184,4 @@ local-cdn
 # poetry
 pyproject.toml
 poetry.lock
+node_modules/ 
