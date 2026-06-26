@@ -1,0 +1,2220 @@
+{
+  "common": {
+    "close": "Đóng",
+    "save": "Lưu",
+    "cancel": "Hủy",
+    "upload": "Tải lên",
+    "next": "Tiếp theo",
+    "previous": "Trước",
+    "delete": "Xóa",
+    "deleteAll": "Xóa tất cả",
+    "deleteItems": "Xóa {count} mục",
+    "edit": "Chỉnh sửa",
+    "search": "Tìm kiếm",
+    "confirm": "Xác nhận",
+    "loading": "Đang tải...",
+    "error": "Đã xảy ra lỗi",
+    "success": "Hoàn tất thành công",
+    "errors": {
+      "serverConnectionFailed": "Không thể kết nối với máy chủ.",
+      "factoryIdNotSet": "Chưa thiết lập ID nhà máy."
+    },
+    "clientName": "Tên khách hàng",
+    "client": "Khách hàng",
+    "productName": "Tên sản phẩm",
+    "productCode": "Mã sản phẩm",
+    "specification": "Quy cách",
+    "productionQuantity": "Số lượng",
+    "productionQty": "SL sản xuất",
+    "productionEquipment": "Thiết bị",
+    "equipment": "Thiết bị",
+    "productionTime": "Thời gian sản xuất",
+    "averageProductionTime": "Chu kỳ TB",
+    "productionDate": "Ngày bắt đầu",
+    "expectedCompletionDate": "Ngày kết thúc",
+    "deliveryDate": "Ngày giao hàng",
+    "dueDate": "Hạn giao",
+    "lotNumber": "Số LOT",
+    "status": "Trạng thái",
+    "more": "Thêm",
+    "businessRegistrationNumber": "Mã số đăng ký kinh doanh",
+    "representativeName": "Người đại diện",
+    "businessType": "Loại hình",
+    "businessCategory": "Ngành nghề",
+    "businessAddress": "Địa chỉ",
+    "count": "mục",
+    "unit": "Đơn vị",
+    "link": "Liên kết",
+    "materialName": "Tên nguyên vật liệu",
+    "materialCode": "Mã nguyên vật liệu",
+    "placeholders": {
+      "materialName": "Nhập tên nguyên vật liệu.",
+      "materialCode": "Nhập mã nguyên vật liệu.",
+      "productName": "Nhập tên sản phẩm.",
+      "productCode": "Nhập mã sản phẩm.",
+      "specification": "Nhập quy cách.",
+      "unit": "Nhập đơn vị.",
+      "enterNumber": "Nhập số.",
+      "name": "Nhập tên.",
+      "phone": "Nhập số điện thoại.",
+      "note": "-",
+      "clientName": "Nhập tên khách hàng.",
+      "businessRegistrationNumber": "Nhập mã số đăng ký kinh doanh.",
+      "representativeName": "Nhập tên người đại diện.",
+      "businessType": "Nhập loại hình kinh doanh.",
+      "businessCategory": "Nhập ngành nghề kinh doanh.",
+      "businessAddress": "Nhập địa chỉ kinh doanh.",
+      "email": "Nhập email.",
+      "fax": "Nhập số fax.",
+      "companyName": "Nhập tên công ty."
+    },
+    "customer": "Khách hàng",
+    "supplier": "Nhà cung cấp",
+    "clientInfo": "Thông tin khách hàng",
+    "orderProductInfo": "Thông tin sản phẩm đặt hàng",
+    "purchaseMaterialInfo": "Thông tin nguyên vật liệu mua",
+    "quantity": "Số lượng",
+    "usageQuantity": "Định mức sử dụng",
+    "unitPrice": "Đơn giá",
+    "currentStock": "Tồn kho hiện tại",
+    "totalAmount": "Tổng tiền",
+    "amount": "Số tiền",
+    "supplyAmount": "Giá trị cung cấp",
+    "taxAmountVAT": "Tiền thuế (VAT 10%)",
+    "won": "KRW",
+    "manufacturingQuantity": "Số lượng",
+    "companyName": "Tên công ty",
+    "name": "Tên",
+    "email": "Địa chỉ email",
+    "phone": "Điện thoại",
+    "fax": "Số fax",
+    "role": "Vai trò",
+    "managerName": "Tên người phụ trách",
+    "sellerInfo": "Thông tin bên bán",
+    "buyerInfo": "Thông tin bên mua",
+    "writtenDate": "Ngày lập",
+    "issuedDate": "Ngày phát hành",
+    "registeredDate": "Ngày đăng ký",
+    "date": "Ngày",
+    "print": "In",
+    "add": "Thêm",
+    "note": "Ghi chú",
+    "preview": "Xem trước",
+    "required": "(Bắt buộc)",
+    "seconds": "giây",
+    "action": "Thao tác",
+    "product": "Sản phẩm",
+    "material": "Nguyên vật liệu",
+    "all": "Tất cả",
+    "warehouseLocation": "Vị trí",
+    "warehouseImage": "Ảnh kho",
+    "expirationDate": "Hạn dùng",
+    "expiryStatus": "Trạng thái hạn dùng",
+    "days": " ngày",
+    "inventoryStatus": {
+      "overstock": "Tồn kho dư",
+      "sufficient": "Đủ hàng",
+      "risk": "Rủi ro",
+      "shortage": "Thiếu hàng"
+    },
+    "listFormat": "{first} và thêm {count} mục",
+    "footer": {
+      "companyName": {
+        "title": "Tên công ty",
+        "content": "Amplab Inc."
+      },
+      "businessRegistrationNumber": {
+        "title": "Mã số đăng ký kinh doanh",
+        "content": "825-86-03341"
+      },
+      "representative": {
+        "title": "Người đại diện",
+        "content": "Kim Jin-young"
+      },
+      "privacyOfficer": {
+        "title": "Người phụ trách quản lý thông tin cá nhân",
+        "content": "Kim Jin-young"
+      },
+      "address": {
+        "title": "Địa chỉ",
+        "content": "Phòng 112, Daejeongjungang-ro 20, Sejong-si"
+      },
+      "phone": {
+        "title": "Số điện thoại",
+        "content": "0502-6823-5354"
+      },
+      "email": {
+        "title": "Email liên hệ",
+        "content": "ceo@amplab.us"
+      },
+      "telecomSalesReportNumber": {
+        "title": "Số khai báo bán hàng qua viễn thông",
+        "content": "2025-Sejong-0541"
+      },
+      "copyright": "© FactoryX 2024. Bảo lưu mọi quyền.",
+      "termsOfService": "Điều khoản dịch vụ",
+      "privacyPolicy": "Chính sách quyền riêng tư"
+    },
+    "deleteModal": {
+      "title": "Bạn có chắc muốn xóa không?",
+      "subtitle": "Hành động này không thể hoàn tác. Mục đã chọn sẽ bị xóa vĩnh viễn."
+    },
+    "moBottomNavigation": {
+      "confirm": "Xác nhận",
+      "depositComplete": "Hoàn tất nhận tiền",
+      "paymentComplete": "Hoàn tất thanh toán",
+      "deliveryComplete": "Hoàn tất giao hàng",
+      "nextScan": "Quét tiếp"
+    },
+    "relativeTime": {
+      "justNow": "Vừa xong",
+      "minutesAgo": "{minutes} phút trước",
+      "hoursAgo": "{hours} giờ trước",
+      "daysAgo": "{days} ngày trước",
+      "yesterday": "Hôm qua",
+      "monthDay": "{day}/{month}"
+    },
+    "excelParser": {
+      "noData": "Không có dữ liệu để tải lên.",
+      "parseFailed": "Không thể phân tích tệp Excel.",
+      "readFailed": "Không thể đọc tệp."
+    },
+    "sales": "Bán hàng",
+    "purchase": "Mua hàng",
+    "viewDetails": "Xem chi tiết"
+  },
+  "profileModal": {
+    "manageProfile": "Hồ sơ",
+    "logout": "Đăng xuất"
+  },
+  "topBar": {
+    "switchToProgress": "Chuyển sang trạng thái tiến độ",
+    "viewTaxInvoice": "Xem hóa đơn thuế",
+    "createTaxInvoice": "Tạo hóa đơn thuế",
+    "upgradeTooltip": "Nâng cấp lên gói Partners để sử dụng\ntính năng thuế/kế toán.",
+    "registerReturn": "Đăng ký trả hàng",
+    "moveToStorage": "Chuyển vào kho",
+    "aiAssistant": "Trợ lý AI",
+    "moveToDeliveryFailed": "Không thể chuyển sang bước giao hàng."
+  },
+  "cloudUpload": {
+    "subtitle": "Chọn vị trí tải lên để lưu tệp vào kho tài liệu tương ứng."
+  },
+  "dropzone": {
+    "dragAndDrop": "Bạn có thể kéo và thả tệp\nhoặc tải lên bằng nút bên dưới.",
+    "maxFiles": "(Tối đa {count} tệp)",
+    "selectFromComputer": "Chọn từ máy tính",
+    "fileTypes": {
+      "image": "Hình ảnh",
+      "excel": "Tệp Excel",
+      "other": "Khác"
+    },
+    "add": "Thêm",
+    "upload": "Tải lên",
+    "maxFilesError": "Bạn chỉ có thể tải lên tối đa {count} tệp."
+  },
+  "document": {
+    "title": "Kho tài liệu",
+    "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+    "editLog": "Nhật ký chỉnh sửa",
+    "documentTitleFormat": "[{clientName}] Tài liệu {title}",
+    "productionDocumentTitleFormat": "LSX-{date} {workInstruction}",
+    "memo": "Ghi chú",
+    "memoPlaceholder": "Nhập ghi chú.",
+    "noChangeHistory": "Chưa có lịch sử thay đổi.",
+    "noChangeHistoryDescription": "Khi lệnh sản xuất được thay đổi, bản ghi sẽ hiển thị tại đây.",
+    "noDocuments": "Chưa có tài liệu.",
+    "noDocumentsDescription": "Tài liệu sẽ hiển thị tại đây sau khi được tạo.",
+    "transactionStatement": "[{name}] Bảng kê giao dịch",
+    "finalDeliveryDate": "Hạn giao cuối cùng",
+    "actionAdded": "Đã thêm kế hoạch",
+    "type": {
+      "documentType": "Loại tài liệu",
+      "quotationRequest": "Báo giá",
+      "orderDocument": "Đơn hàng",
+      "productionInstruction": "Lệnh sản xuất",
+      "salesTaxInvoice": "Hóa đơn thuế bán ra",
+      "purchaseTaxInvoice": "Hóa đơn thuế mua vào",
+      "cashReceipt": "Biên nhận tiền mặt",
+      "transactionStatementTitle": "Bảng kê giao dịch",
+      "orderItemInfo": "Thông tin hạng mục đơn hàng",
+      "quotationItemInfo": "Thông tin hạng mục báo giá"
+    },
+    "actionRemoved": "Đã xóa kế hoạch",
+    "actionMemoUpdated": "Đã cập nhật ghi chú",
+    "productionPlanEditLog": "Nhật ký chỉnh sửa kế hoạch sản xuất",
+    "editDateTime": "Thời điểm chỉnh sửa",
+    "changedItem": "Hạng mục thay đổi",
+    "beforeChange": "Trước thay đổi",
+    "afterChange": "Sau thay đổi",
+    "responsiblePerson": "Người chỉnh sửa",
+    "memoEditLog": "Nhật ký chỉnh sửa ghi chú",
+    "updatedAt": "Đã cập nhật {time}",
+    "selectDropdown": {
+      "uploadQuotation": "Tải báo giá lên",
+      "uploadOrder": "Tải đơn hàng lên",
+      "directInput": "Nhập thủ công"
+    },
+    "excelUpload": {
+      "title": {
+        "hasFiles": "Vui lòng kiểm tra tệp đã tải lên.",
+        "noFiles": "Vui lòng tải lên tệp {documentTitle}."
+      },
+      "subtitle": {
+        "hasFiles": "Vui lòng xác nhận tệp đúng rồi nhấn tải lên.",
+        "noFiles": "Bạn có thể kéo thả hoặc tải lên tệp hình ảnh/PDF."
+      },
+      "errors": {
+        "ocrFailed": "Đã xảy ra lỗi khi xử lý OCR. Nếu tài liệu bị mờ hoặc có nhiều chữ viết tay, OCR có thể thất bại. Vui lòng kiểm tra tệp và thử lại.",
+        "uploadError": "Đã xảy ra lỗi khi tải lên OCR."
+      }
+    }
+  },
+  "tax": {
+    "sales": "Bán ra",
+    "purchase": "Mua vào",
+    "invoiceInfo": "Thông tin hóa đơn thuế",
+    "invoiceInfoNotFound": "Không tìm thấy thông tin hóa đơn thuế.",
+    "invoiceType": "Loại hóa đơn thuế",
+    "type": "Loại",
+    "receipt": "Biên nhận",
+    "request": "Yêu cầu",
+    "taxAmount": "Tiền thuế",
+    "sellerInfo": "Thông tin bên bán (nhà cung cấp)",
+    "buyerInfo": "Thông tin bên mua (bên nhận)",
+    "linkModal": {
+      "emptyText": "Sau khi hóa đơn thuế được tạo, bạn có thể kiểm tra tại đây và liên kết với dự án.",
+      "taxTableEmptyText": "Không có lịch sử mua nguyên vật liệu để liên kết.",
+      "purchaseDate": "Ngày mua",
+      "title": {
+        "project": "Chọn hóa đơn thuế bán ra để liên kết với dự án.",
+        "tax": "Liên kết nguyên vật liệu đã chọn từ hóa đơn thuế mua vào với lịch sử mua hàng.",
+        "receipt": "Liên kết nguyên vật liệu đã chọn từ biên nhận tiền mặt với lịch sử mua hàng."
+      },
+      "subtitle": {
+        "project": "Khi liên kết hóa đơn thuế với dự án, chi tiết giao dịch sẽ được tự động phản ánh.",
+        "tax": "Tên sản phẩm trên hóa đơn thuế có thể khác với tên nguyên vật liệu trong hệ thống. Việc liên kết giúp quản lý chính xác tồn kho, đơn giá và thông tin truy vết.",
+        "receipt": "Tên sản phẩm trên biên nhận tiền mặt có thể khác với tên nguyên vật liệu trong hệ thống. Việc liên kết giúp quản lý chính xác tồn kho, đơn giá và thông tin truy vết."
+      },
+      "selectedMaterialTitle": "Nguyên vật liệu đã chọn từ hóa đơn thuế mua vào",
+      "searchPlaceholder": {
+        "project": "Tìm theo tên khách hàng.",
+        "tax": "Tìm theo tên nguyên vật liệu."
+      },
+      "period": {
+        "1month": "1 tháng",
+        "6months": "6 tháng",
+        "12months": "12 tháng"
+      },
+      "buttons": {
+        "createTaxInvoice": "Tạo hóa đơn thuế",
+        "linkHistory": "Liên kết lịch sử"
+      },
+      "errors": {
+        "selectLineItem": "Vui lòng chọn sản phẩm hóa đơn thuế để liên kết."
+      }
+    },
+    "detailPanel": {
+      "buttons": {
+        "cancelPublish": "Hủy phát hành"
+      },
+      "salesTaxInvoiceTitle": "Hóa đơn thuế bán ra",
+      "purchaseTaxInvoiceTitle": "Hóa đơn thuế mua vào"
+    },
+    "notAllowed": {
+      "title": "Tính năng thuế/kế toán đang bị khóa.",
+      "messageWithFactory": "Nâng cấp lên gói Partners để\nsử dụng tính năng thuế/kế toán.",
+      "messageWithoutFactory": "Bạn cần tạo nhà máy thực tế hoặc được mời\nvà truy cập bằng quyền vận hành để sử dụng tính năng này",
+      "backToDashboard": "Quay lại bảng điều khiển",
+      "viewDetails": "Xem chi tiết"
+    },
+    "publishStatus": {
+      "temporary": "Bản nháp",
+      "pending": "Đang chờ gửi",
+      "processing": "Đang xử lý",
+      "published": "Đã phát hành",
+      "cancled": "Đã hủy",
+      "failed": "Thất bại"
+    },
+    "draft": {
+      "createButton": "Tạo hóa đơn thuế",
+      "tabs": {
+        "all": "Tất cả",
+        "temporary": "Bản nháp",
+        "pending": "Đang chờ"
+      },
+      "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+      "tableHeaders": {
+        "status": "Trạng thái"
+      },
+      "empty": {
+        "all": {
+          "title": "Không có hóa đơn thuế nháp hoặc đang chờ.",
+          "text": "Sau khi tạo hóa đơn thuế, bạn có thể xem tại đây."
+        },
+        "temporary": {
+          "title": "Chưa có hóa đơn thuế nháp.",
+          "text": "Sau khi tạo hóa đơn thuế, bạn có thể xem tại đây."
+        },
+        "pending": {
+          "title": "Chưa có hóa đơn thuế đang chờ.",
+          "text": "Sau khi tạo hóa đơn thuế, bạn có thể xem tại đây."
+        }
+      },
+      "errors": {
+        "partialFailure": "Không thể xử lý một số hóa đơn thuế.",
+        "processingError": "Đã xảy ra lỗi khi xử lý hóa đơn thuế."
+      }
+    },
+    "list": {
+      "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+      "status": {
+        "waiting": "Đang chờ",
+        "partial": "Một phần",
+        "completed": "Hoàn tất",
+        "overdue": "Quá hạn"
+      },
+      "tableHeader": {
+        "projectLink": {
+          "purchase": "Liên kết đơn mua",
+          "sales": "Liên kết dự án"
+        }
+      },
+      "buttons": {
+        "showHidden": "Hiện mục đã ẩn",
+        "restore": "Khôi phục",
+        "hide": "Ẩn",
+        "restoreAll": "Khôi phục tất cả mục",
+        "hideAll": "Ẩn tất cả mục",
+        "restoreItems": "Khôi phục {count} mục",
+        "hideItems": "Ẩn {count} mục"
+      },
+      "empty": {
+        "hiddenTitle": "Chưa có hóa đơn thuế bị ẩn.",
+        "hiddenDescription": "Hóa đơn thuế bị ẩn sẽ hiển thị tại đây.",
+        "hiddenStateTitle": "Hóa đơn thuế đang bị ẩn.",
+        "hiddenStateDescription": "Nhấn 'Hiện mục đã ẩn' ở phía trên để khôi phục hóa đơn thuế bị ẩn.",
+        "noTaxInvoicesTitle": "Chưa có hóa đơn thuế được đăng ký.",
+        "noTaxInvoicesDescription": "Hóa đơn thuế sẽ hiển thị tại đây sau khi được tạo.",
+        "noStatusPurchase": "Không có hóa đơn thuế với trạng thái phải trả này.",
+        "noStatusSales": "Không có hóa đơn thuế với trạng thái phải thu này."
+      },
+      "accountPayment": {
+        "title": {
+          "editPayment": "Sửa thông tin thanh toán",
+          "createPayment": "Thêm chi tiết thanh toán",
+          "editDeposit": "Sửa thông tin thu tiền",
+          "createDeposit": "Thêm chi tiết thu tiền"
+        },
+        "labels": {
+          "expectedPaymentDate": "Ngày thanh toán dự kiến",
+          "expectedDepositDate": "Ngày thu tiền dự kiến",
+          "paymentDate": "Ngày thanh toán",
+          "depositDate": "Ngày thu tiền",
+          "paymentAmount": "Số tiền thanh toán",
+          "receivedAmount": "Số tiền đã nhận",
+          "outstandingPayment": "Số tiền còn phải trả",
+          "outstandingDeposit": "Số tiền còn phải thu"
+        },
+        "placeholders": {
+          "paymentAmount": "Nhập số tiền thanh toán.",
+          "receivedAmount": "Nhập số tiền đã nhận."
+        },
+        "errors": {
+          "accountNotFound": "Không tìm thấy thông tin tài khoản.",
+          "paymentDateInvalid": "Vui lòng nhập định dạng ngày thanh toán hợp lệ.",
+          "depositDateInvalid": "Vui lòng nhập định dạng ngày thu tiền hợp lệ.",
+          "expectedPaymentDateInvalid": "Vui lòng nhập định dạng ngày thanh toán dự kiến hợp lệ.",
+          "expectedDepositDateInvalid": "Vui lòng nhập định dạng ngày thu tiền dự kiến hợp lệ.",
+          "dateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD.",
+          "paymentDateRequired": "Vui lòng nhập ngày thanh toán.",
+          "depositDateRequired": "Vui lòng nhập ngày thu tiền.",
+          "expectedPaymentDateRequired": "Vui lòng nhập ngày thanh toán dự kiến.",
+          "expectedDepositDateRequired": "Vui lòng nhập ngày thu tiền dự kiến.",
+          "paymentAmountRequired": "Vui lòng nhập số tiền thanh toán.",
+          "receivedAmountRequired": "Vui lòng nhập số tiền đã nhận.",
+          "paymentAmountInvalid": "Vui lòng nhập đúng số tiền thanh toán.",
+          "receivedAmountInvalid": "Vui lòng nhập đúng số tiền đã nhận.",
+          "paymentAmountMin": "Số tiền thanh toán phải lớn hơn 0.",
+          "receivedAmountMin": "Số tiền đã nhận phải lớn hơn 0.",
+          "paymentAmountExceeds": "Số tiền thanh toán vượt quá số tiền còn phải trả.",
+          "receivedAmountExceeds": "Số tiền đã nhận vượt quá số tiền còn phải thu.",
+          "paymentAmountMax": "Phải nhỏ hơn hoặc bằng {amount} KRW.",
+          "receivedAmountMax": "Phải nhỏ hơn hoặc bằng {amount} KRW.",
+          "updatePaymentFailed": "Không thể cập nhật thông tin thanh toán.",
+          "createPaymentFailed": "Không thể lưu thông tin thanh toán.",
+          "updateDepositFailed": "Không thể cập nhật thông tin thu tiền.",
+          "createDepositFailed": "Không thể lưu thông tin thu tiền.",
+          "unknownError": "Đã xảy ra lỗi không xác định.",
+          "documentIdNotFound": "Không tìm thấy ID hóa đơn thuế hoặc biên nhận tiền mặt."
+        }
+      },
+      "sendEmailModal": {
+        "title": "Gửi yêu cầu thanh toán qua email",
+        "subtitle": "Gửi email thông báo yêu cầu thanh toán cho người phụ trách.",
+        "labels": {
+          "recipient": "Người nhận",
+          "subject": "Tiêu đề",
+          "content": "Nội dung"
+        },
+        "placeholders": {
+          "recipient": "Nhập email.",
+          "subject": "Nhập tiêu đề.",
+          "content": "Nhập nội dung."
+        },
+        "errors": {
+          "recipientRequired": "Vui lòng nhập người nhận.",
+          "recipientInvalid": "Vui lòng nhập định dạng email hợp lệ.",
+          "subjectRequired": "Vui lòng nhập tiêu đề.",
+          "contentRequired": "Vui lòng nhập nội dung."
+        },
+        "emailTemplate": {
+          "greeting": "Xin chào, {clientName}.",
+          "body1": "Chúng tôi gửi email này để yêu cầu thanh toán số tiền đến hạn của tháng {month}.",
+          "body2": "Hóa đơn thuế cho khoản quyết toán này đã được phát hành. Chi tiết như sau.",
+          "settlementAmount": "Số tiền cần thanh toán: {amount} KRW",
+          "paymentDeadline": "Hạn thanh toán: {date}",
+          "body3": "Nếu bạn có thắc mắc hoặc dự kiến gặp khó khăn khi thanh toán đúng hạn,",
+          "body4": "vui lòng liên hệ với chúng tôi.",
+          "closing": "Xin cảm ơn."
+        },
+        "subjectTemplate": {
+          "withFactory": "[{factoryName}] Yêu cầu thanh toán cho tháng {month}",
+          "withoutFactory": "Yêu cầu thanh toán cho tháng {month}"
+        },
+        "sendButton": "Gửi email"
+      },
+      "linkProjectModal": {
+        "title": "Chọn dự án để liên kết với hóa đơn thuế.",
+        "subtitle": "Khi liên kết dự án với hóa đơn thuế, chi tiết giao dịch sẽ được tự động phản ánh.",
+        "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+        "linkButton": "Liên kết dự án",
+        "empty": {
+          "text": "Không có dự án để liên kết."
+        }
+      },
+      "errors": {
+        "taxInvoiceNotFound": "Không tìm thấy hóa đơn thuế.",
+        "hideRestoreFailed": "Không thể ẩn/khôi phục hóa đơn thuế.",
+        "hideRestoreError": "Đã xảy ra lỗi khi ẩn/khôi phục hóa đơn thuế: {error}",
+        "emailSendFailed": "Không thể gửi email.",
+        "emailSendSuccess": "Email đã được gửi thành công.",
+        "emailSendSuccessSubtext": "Thông báo yêu cầu thanh toán đã được gửi.",
+        "deletePaymentDetailFailed": "Không thể xóa chi tiết thanh toán/thu tiền.",
+        "invalidDueDate": "Vui lòng nhập hạn hợp lệ.",
+        "saveAccountFailed": "Không thể lưu thông tin phải thu/phải trả của hóa đơn thuế."
+      },
+      "receipt": {
+        "empty": {
+          "hiddenTitle": "Chưa có biên nhận tiền mặt bị ẩn.",
+          "hiddenDescription": "Biên nhận tiền mặt bị ẩn sẽ hiển thị tại đây.",
+          "noReceiptsTitle": "Chưa có biên nhận tiền mặt được phát hành.",
+          "noReceiptsDescription": "Bạn có thể kiểm tra chi tiết tại đây sau khi phát hành.",
+          "noStatusReceipts": "Không có biên nhận tiền mặt với trạng thái tài khoản này."
+        },
+        "errors": {
+          "hideRestoreFailed": "Không thể ẩn/khôi phục biên nhận tiền mặt."
+        },
+        "linkReceiptModal": {
+          "title": "Liên kết lịch sử mua hàng với biên nhận tiền mặt.",
+          "subtitle": "Biên nhận tiền mặt không hiển thị riêng tên nguyên vật liệu. Bằng cách liên kết trực tiếp nguyên vật liệu, bạn có thể quản lý chính xác truy vết và đơn giá.",
+          "searchPlaceholder": "Nhập tên nguyên vật liệu để tìm lịch sử cần liên kết.",
+          "empty": "Không có nguyên vật liệu để liên kết.",
+          "selectedCount": "Đã chọn {count}",
+          "buttons": {
+            "addSelected": "Thêm mục đã chọn",
+            "link": "Liên kết lịch sử"
+          },
+          "priceInfo": {
+            "title": "Số tiền giao dịch",
+            "selectedAmount": "Số tiền đã chọn",
+            "differenceAmount": "Chênh lệch"
+          }
+        },
+        "detailPanel": {
+          "transactionInfo": "Thông tin giao dịch",
+          "approvalNumber": "Số phê duyệt",
+          "transactionDate": "Ngày giao dịch",
+          "tradeType": "Loại giao dịch",
+          "tradeUsage": "Mục đích giao dịch",
+          "purchaseInfo": "Thông tin đối tác"
+        }
+      },
+      "info": {
+        "title": {
+          "purchase": "Thông tin phải trả",
+          "sales": "Thông tin phải thu"
+        },
+        "statusLabel": {
+          "purchase": "Trạng thái",
+          "sales": "Trạng thái"
+        },
+        "buttons": {
+          "viewTaxInvoice": "Xem hóa đơn thuế",
+          "viewCashReceipt": "Xem biên nhận tiền mặt",
+          "goToProject": "Đi tới dự án"
+        },
+        "labels": {
+          "invoiceSent": "Đã gửi yêu cầu thanh toán",
+          "totalBilledAmount": "Tổng số tiền đã lập hóa đơn",
+          "amountPayable": "Số tiền phải trả",
+          "amountReceivable": "Số tiền phải thu",
+          "collectionTerms": "Điều kiện thanh toán"
+        },
+        "placeholders": {
+          "collectionTerms": {
+            "purchase": {
+              "term": "điều kiện thanh toán",
+              "input": "Nhập ",
+              "select": "Chọn "
+            },
+            "sales": {
+              "term": "điều kiện thu tiền",
+              "input": "Nhập ",
+              "select": "Chọn "
+            }
+          }
+        },
+        "invoiceSent": {
+          "notSent": "Chưa gửi",
+          "sentCount": "Đã gửi {count} lần"
+        },
+        "terms": {
+          "invoice30": "Thanh toán trong vòng 30 ngày sau khi phát hành hóa đơn thuế",
+          "invoiceEomNext": "Thanh toán trước cuối tháng tiếp theo sau khi phát hành hóa đơn thuế",
+          "custom": "Tùy chỉnh"
+        }
+      },
+      "tableArea": {
+        "title": {
+          "payment": "Chi tiết thanh toán",
+          "deposit": "Chi tiết thu tiền"
+        },
+        "buttons": {
+          "sendEmail": "Gửi email",
+          "enterPayment": "Thêm chi tiết thanh toán",
+          "enterDeposit": "Thêm chi tiết thu tiền"
+        },
+        "table": {
+          "headers": {
+            "overdueDays": "Số ngày quá hạn",
+            "payableAmount": "Số tiền phải trả",
+            "receivableAmount": "Số tiền phải thu",
+            "scheduledPaymentDate": "Ngày dự kiến",
+            "scheduledDepositDate": "Ngày dự kiến"
+          },
+          "empty": {
+            "payment": "Không có chi tiết thanh toán.",
+            "deposit": "Không có chi tiết thu tiền.",
+            "loadFailed": {
+              "payment": "Không thể tải chi tiết thanh toán.",
+              "deposit": "Không thể tải chi tiết thu tiền."
+            }
+          },
+          "recentDate": {
+            "payment": "Ngày thanh toán gần nhất",
+            "deposit": "Ngày thu tiền gần nhất"
+          }
+        }
+      }
+    },
+    "createTaxPanel": {
+      "claimReceiptTaxModal": {
+        "title": "Tạo hóa đơn thuế theo phương thức {issueType}?",
+        "subtitle": "Hóa đơn thuế phát hành theo phương thức {issueType} sẽ được hiển thị là '{issueType}' trong chế độ xem tài liệu."
+      },
+      "addItemDropdown": {
+        "existing": "Thêm sản phẩm hiện có",
+        "new": "Thêm sản phẩm mới"
+      },
+      "clientInfo": {
+        "errors": {
+          "businessNumberRequired": "Mã số đăng ký kinh doanh là bắt buộc.",
+          "businessNumberInvalid": "Vui lòng nhập định dạng mã số đăng ký kinh doanh hợp lệ. (VD: 123-45-67890)",
+          "representativeNameRequired": "Tên người đại diện là bắt buộc.",
+          "businessTypeRequired": "Loại hình kinh doanh là bắt buộc.",
+          "businessCategoryRequired": "Ngành nghề là bắt buộc."
+        }
+      },
+      "productInfo": {
+        "empty": {
+          "title": "Chưa có sản phẩm được đăng ký.",
+          "text": "Sản phẩm có thể được thêm sau vào hóa đơn thuế phát hành trước."
+        }
+      },
+      "buttons": {
+        "selectIssueType": "Chọn loại phát hành"
+      },
+      "errors": {
+        "createTaxInvoiceFailed": "Không thể tạo hóa đơn thuế.",
+        "createTaxInvoiceError": "Không thể tạo hóa đơn thuế: ",
+        "factoryIdNotSet": "Chưa thiết lập ID nhà máy.",
+        "createClientFailed": "Không thể tạo khách hàng: ",
+        "updateClientFailed": "Không thể cập nhật thông tin khách hàng: ",
+        "unknownError": "Lỗi không xác định",
+        "saveError": "Đã xảy ra lỗi khi lưu: ",
+        "barobillCheckFailed": "Không thể xác minh người dùng hóa đơn thuế.",
+        "tryAgain": "Vui lòng thử lại."
+      },
+      "title": "Hóa đơn thuế"
+    }
+  },
+  "language": {
+    "setting": "Cài đặt ngôn ngữ",
+    "selectLanguage": "Chọn ngôn ngữ",
+    "korean": "Tiếng Hàn",
+    "english": "Tiếng Anh"
+  },
+  "navigation": {
+    "dashboard": "Bảng điều khiển",
+    "project": "Quản lý dự án",
+    "projectDropdown": {
+      "process": "Dự án đang tiến hành",
+      "completed": "Dự án đã lưu trữ"
+    },
+    "production": "Quản lý dự án",
+    "quotation": "Quản lý dự án",
+    "stock": "Quản lý tồn kho",
+    "product": "Sản phẩm",
+    "material": "Nguyên vật liệu",
+    "tax": "Quản lý thuế",
+    "taxDropdown": {
+      "draft": "Soạn hóa đơn thuế",
+      "list": "Quản lý phải thu/phải trả"
+    },
+    "document": "Kho tài liệu",
+    "setting": "Cài đặt"
+  },
+  "notification": {
+    "title": "Thông báo",
+    "markAsRead": "Đánh dấu đã đọc",
+    "markAllAsRead": "Đánh dấu tất cả đã đọc",
+    "noNotifications": "Chưa có thông báo."
+  },
+  "dashboard": {
+    "mainTitle": "Bảng điều khiển Factory X",
+    "summaryKPITitle": "KPI tổng hợp",
+    "widgetSettings": {
+      "title": "Cài đặt widget",
+      "reset": "Đặt lại"
+    },
+    "noSummaryData": "Không có dữ liệu để tổng hợp.",
+    "noSummaryDataDescription": "Các chỉ số chính sẽ được tự động tổng hợp khi bạn tiếp tục sử dụng hệ thống.",
+    "deliveryScheduleTitle": "Lịch giao hàng",
+    "onboardingToastText": "Bạn đã sẵn sàng bắt đầu với Factory X chưa?",
+    "onboardingToastSubtext": "Đăng ký hoàn tất!",
+    "deliverySchedule": {
+      "noSchedule": "Không có lịch giao hàng.",
+      "noScheduleDescription": "Lịch giao hàng được hiển thị theo thứ tự từ ngày gần nhất."
+    },
+    "pendingQuote": {
+      "title": "Trạng thái báo giá và đơn hàng",
+      "noQuote": "Không có báo giá đang chờ.",
+      "noQuoteDescription": "Báo giá đang chờ sẽ hiển thị tại đây khi được đăng ký."
+    },
+    "processProject": {
+      "title": "Dự án sản xuất",
+      "noProject": "Không có dự án đang tiến hành.",
+      "noProjectDescription": "Dự án sẽ hiển thị tại đây sau khi được tạo."
+    },
+    "profitGraph": {
+      "title": "Biểu đồ lợi nhuận sản xuất",
+      "thisYear": "Năm nay",
+      "lastYear": "Năm trước",
+      "month": "Tháng {month}",
+      "noData": "Không có dữ liệu lợi nhuận sản xuất.",
+      "noDataDescription": "Khi sản xuất và bán sản phẩm, thông tin hiệu suất sẽ được tự động tổng hợp."
+    },
+    "summaryKPI": {
+      "activeProjects": "Dự án đang tiến hành",
+      "comparedToLastMonth": "So với tháng trước",
+      "productionRevenue": "Doanh thu sản xuất",
+      "tenThousandWon": "10 nghìn KRW",
+      "shortageMaterials": "Nguyên vật liệu thiếu",
+      "checkShortageMaterials": "Kiểm tra thiếu hụt",
+      "case": "trường hợp",
+      "cases": "trường hợp",
+      "item": "mục",
+      "items": "mục"
+    },
+    "tax": {
+      "title": "Trạng thái hóa đơn thuế",
+      "noInvoice": "Chưa có hóa đơn thuế được phát hành.",
+      "noInvoiceDescription": "Hóa đơn thuế đã phát hành được hiển thị theo thứ tự mới nhất.",
+      "issued": "Đã phát hành",
+      "received": "Đã nhận",
+      "invoiceText": "[{company}] Hóa đơn thuế {action}",
+      "publishStatus": {
+        "temporary": "Bản nháp",
+        "pending": "Đang chờ gửi",
+        "processing": "Đang xử lý",
+        "published": "Đã phát hành",
+        "cancled": "Đã hủy phát hành",
+        "failed": "Phát hành thất bại"
+      }
+    },
+    "account": {
+      "title": "Phải thu và phải trả",
+      "chips": {
+        "receivable": "Phải thu",
+        "payable": "Phải trả"
+      },
+      "empty": {
+        "title": "Không có khoản phải thu/phải trả chưa hoàn tất",
+        "description": "Các mục được hiển thị theo ngày dự kiến gần nhất."
+      },
+      "labels": {
+        "receivable": "Khoản phải thu",
+        "payable": "Khoản phải trả"
+      }
+    },
+    "todayProductionSchedule": {
+      "title": "Lịch sản xuất hôm nay",
+      "noHistory": "Chưa có lịch sử.",
+      "noHistoryDescription": "Bạn có thể kiểm tra các sản phẩm cần sản xuất hôm nay tại đây.",
+      "printButton": "In lệnh sản xuất",
+      "printConfirmTitle": "Bạn có muốn in lệnh sản xuất không?",
+      "printConfirmDescription": "Vui lòng kiểm tra lại nội dung lệnh sản xuất trước khi in."
+    }
+  },
+  "project": {
+    "status": {
+      "quotation": "Yêu cầu báo giá",
+      "confirmed": "Đơn hàng đã xác nhận",
+      "pending": "Chờ sản xuất",
+      "production": "Đang sản xuất",
+      "manufactured": "Sản xuất hoàn tất",
+      "delivery": "Giao hàng",
+      "completed": "Dự án hoàn tất",
+      "suspended": "Tạm dừng"
+    },
+    "process": {
+      "title": "Dự án đang tiến hành",
+      "createButton": "Tạo dự án",
+      "filters": {
+        "all": "Tất cả"
+      },
+      "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+      "empty": {
+        "title": "Chưa có dự án đang tiến hành.",
+        "description": "Dự án sẽ hiển thị tại đây sau khi được tạo."
+      },
+      "errors": {
+        "selectProject": "Vui lòng chọn dự án cần xóa.",
+        "deleteError": "Đã xảy ra lỗi khi xóa dự án.",
+        "cloneFailed": "Không thể sao chép dự án: {error}"
+      },
+      "tooltip": {
+        "cloneProject": "Nếu cùng khách hàng yêu cầu lại,\nhãy sao chép dự án này để bắt đầu ngay."
+      },
+      "cloneModal": {
+        "title": "Nhập hạn giao hàng",
+        "subtitle": "Vui lòng nhập hạn giao hàng cho dự án này.",
+        "cloneButton": "Sao chép",
+        "errors": {
+          "invalidDate": "Vui lòng nhập định dạng ngày hợp lệ.",
+          "invalidDateSubtext": "Vui lòng nhập theo định dạng YYYY-MM-DD."
+        }
+      },
+      "tableHeaders": {
+        "status": "Trạng thái",
+        "productionDate": "Ngày bắt đầu",
+        "completionDate": "Ngày kết thúc",
+        "linkTaxInvoice": "Liên kết hóa đơn thuế",
+        "issuedStatus": "Trạng thái phát hành"
+      }
+    },
+    "completed": {
+      "title": "Dự án đã lưu trữ",
+      "filters": {
+        "all": "Tất cả",
+        "completed": "Hoàn tất",
+        "suspended": "Tạm dừng"
+      },
+      "searchPlaceholder": "Tìm theo tên khách hàng hoặc tên sản phẩm.",
+      "empty": {
+        "title": "Chưa có dự án đã lưu trữ.",
+        "description": "Dự án sẽ hiển thị tại đây sau khi được tạo."
+      },
+      "deleteSuccess": "Dự án đã được xóa.",
+      "errors": {
+        "selectProject": "Vui lòng chọn dự án cần xóa.",
+        "deleteError": "Đã xảy ra lỗi khi xóa dự án."
+      }
+    }
+  },
+  "production": {
+    "tabs": {
+      "delivery": "Giao hàng",
+      "productionStatus": "Bảng sản xuất",
+      "productionPlan": "Kế hoạch sản xuất",
+      "productionHistory": "Lịch sử sản xuất",
+      "orderDocument": "Đơn hàng",
+      "taxInvoice": "Hóa đơn thuế",
+      "transactionStatement": "Bảng kê giao dịch"
+    },
+    "loadError": "Lỗi khi tải trạng thái dự án",
+    "reloadError": "Không thể tải lại trạng thái dự án",
+    "noTaxInvoice": "Chưa liên kết hóa đơn thuế",
+    "linkTaxInvoice": "Vui lòng liên kết hóa đơn thuế",
+    "linkTaxInvoiceButton": "Liên kết hóa đơn thuế",
+    "operationStatus": {
+      "pending": "Chờ vận hành",
+      "production": "Đang vận hành",
+      "completed": "Hoàn tất vận hành"
+    },
+    "returnModal": {
+      "title": "Đăng ký sản phẩm trả lại",
+      "subtitle": "Nhập tên sản phẩm và số lượng cần trả lại.",
+      "productNamePlaceholder": "Chọn sản phẩm",
+      "returnQuantity": "Số lượng trả lại",
+      "returnQuantityPlaceholder": "Nhập số lượng cần trả lại",
+      "returnQuantityError": "Vui lòng nhập số lượng trả lại",
+      "returnDate": "Ngày trả lại",
+      "returnDatePlaceholder": "Nhập ngày trả lại",
+      "returnDateError": "Vui lòng nhập ngày trả lại",
+      "register": "Đăng ký trả lại",
+      "selectProductError": "Vui lòng chọn sản phẩm",
+      "inputError": "Vui lòng nhập số lượng và ngày trả lại",
+      "registerError": "Không thể đăng ký trả lại",
+      "productionStatusTab": "Trạng thái sản xuất",
+      "noItems": "Không có hạng mục."
+    },
+    "returnInfo": {
+      "title": "Thông tin trả lại",
+      "registerProductionButton": "Đăng ký sản xuất",
+      "returnProduct": "Sản phẩm trả lại",
+      "returnDate": "Ngày trả lại",
+      "returnQuantity": "SL trả lại",
+      "productionQuantity": "SL sản xuất",
+      "productionPlanTab": "Kế hoạch sản xuất"
+    },
+    "registerProductionModal": {
+      "title": "Đã đăng ký vào hàng đợi sản xuất.",
+      "subtitle": "Sản xuất bổ sung cho sản phẩm trả lại đã được đăng ký.\nBạn có muốn bắt đầu sản xuất ngay không?",
+      "startButton": "Bắt đầu sản xuất",
+      "error": {
+        "registerFailed": "Đã xảy ra lỗi khi đăng ký sản xuất.",
+        "materialShortage": "Vui lòng đăng ký nguyên vật liệu trước.",
+        "retry": "Vui lòng thử lại sau."
+      }
+    },
+    "planChange": {
+      "title": "Thay đổi kế hoạch"
+    },
+    "productionPlanSaveModal": {
+      "title": "Lưu và tiếp tục?",
+      "subtitle": "Bạn có muốn lưu thay đổi và chuyển sang bước tiếp theo không?\nThông tin đã lưu sẽ được phản ánh vào lịch sản xuất và quy trình làm việc."
+    },
+    "productionPlan": {
+      "errors": {
+        "parentPlanNotFound": "Không tìm thấy kế hoạch cha.",
+        "addPlanFailed": "Đã xảy ra lỗi khi tạo kế hoạch sản xuất bổ sung.",
+        "operationStatusPlanNotFound": "Không tìm thấy kế hoạch cần thay đổi trạng thái vận hành.",
+        "operationStatusChangeFailed": "Không thể thay đổi trạng thái vận hành.",
+        "operationStatusChangeError": "Đã xảy ra lỗi khi thay đổi trạng thái vận hành.",
+        "deletePlanFailed": "Không thể xóa kế hoạch sản xuất.",
+        "deleteError": "Đã xảy ra lỗi khi xóa.",
+        "saveFailed": "Không thể lưu.",
+        "dateFormatError": "Lỗi định dạng ngày",
+        "timeConflict": "Trùng khung giờ",
+        "equipmentConflict": "Trùng thiết bị",
+        "saveError": "Đã xảy ra lỗi khi lưu kế hoạch sản xuất.",
+        "statusChangeError": "Đã xảy ra lỗi khi thay đổi trạng thái dự án.",
+        "saveGeneralError": "Đã xảy ra lỗi khi lưu."
+      },
+      "tableHeaders": {
+        "operationStatus": "Trạng thái vận hành",
+        "materialStatus": "Trạng thái nguyên vật liệu"
+      },
+      "toast": {
+        "equipmentConflict": {
+          "text": "Thiết bị này đang được sử dụng trong dự án khác.",
+          "subtext": "Vui lòng đổi thiết bị để tránh đăng ký trùng."
+        },
+        "timeConflict": {
+          "text": "Thiết bị này đã được đăng ký trong cùng khung giờ.",
+          "subtext": "Vui lòng đổi sang khung giờ hoặc thiết bị khác."
+        },
+        "deleteFailed": {
+          "text": "Không thể xóa kế hoạch sản xuất.",
+          "subtext": "Số lượng sản xuất không đủ. Vui lòng tăng số lượng để xóa."
+        },
+        "saveSuccess": {
+          "text": "Các thay đổi đã được lưu.",
+          "subtext": "Sản xuất sẽ tiến hành theo nội dung đã lưu."
+        },
+        "invalidDate": {
+          "text": "Vui lòng nhập ngày sản xuất hoặc ngày hoàn tất dự kiến hợp lệ.",
+          "subtext": "Vui lòng nhập theo định dạng YYYY-MM-DD 00:00."
+        }
+      }
+    },
+    "delivery": {
+      "company": "Khách hàng giao",
+      "quantity": "Số lượng",
+      "title": "Phiếu giao hàng",
+      "printConfirmTitle": "Bạn có muốn in phiếu giao hàng không?",
+      "printConfirmDescription": "Vui lòng kiểm tra lại nội dung phiếu giao hàng trước khi in.",
+      "printButton": "In phiếu giao hàng",
+      "printAllButton": "In tất cả phiếu giao hàng",
+      "titleWithNumber": "Phiếu giao hàng {number}",
+      "transactionStatementPrintTitle": "Bạn có muốn in bảng kê giao dịch không?",
+      "transactionStatementPrintDescription": "Vui lòng kiểm tra lại nội dung bảng kê giao dịch trước khi in.",
+      "transactionStatementPrintButton": "In bảng kê giao dịch",
+      "statusLabel": "Trạng thái giao hàng",
+      "viewDeliveryNote": "Xem phiếu giao hàng",
+      "errors": {
+        "statusChangeFailed": "Không thể thay đổi trạng thái giao hàng.",
+        "enterDeliveryDate": "Vui lòng nhập ngày giao hàng.",
+        "dateChangeFailed": "Không thể thay đổi ngày giao hàng.",
+        "invalidDateFormat": "Định dạng ngày giao hàng không hợp lệ",
+        "invalidDateFormatDescription": "Vui lòng nhập theo định dạng YYYY-MM-DD.",
+        "retry": "Vui lòng thử lại.",
+        "enterValidDate": "Vui lòng nhập ngày giao hàng hợp lệ.",
+        "partialStatusChangeFailed": "Không thể thay đổi trạng thái của một số sản phẩm."
+      },
+      "validation": {
+        "deliveryDateRequired": "Vui lòng nhập ngày giao hàng",
+        "deliveryDateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD"
+      },
+      "moveToStorage": {
+        "title": "Bạn có muốn lưu trữ dự án này không?",
+        "subtitle": "Tất cả sản phẩm đang chờ giao sẽ được đánh dấu hoàn tất, và dự án sẽ được chuyển vào kho lưu trữ.",
+        "button": "Chuyển vào lưu trữ"
+      },
+      "status": {
+        "pending": "Đang chờ",
+        "completed": "Hoàn tất"
+      }
+    },
+    "defectRate": {
+      "title": "Thông tin lỗi",
+      "totalProductionQuantity": "Tổng số lượng sản xuất",
+      "totalProductionQuantityPlaceholder": "Nhập số lượng sản xuất",
+      "defectQuantity": "Số lượng lỗi",
+      "defectQuantityPlaceholder": "Nhập số lượng lỗi",
+      "goodQuantity": "Số lượng đạt",
+      "defectRate": "Tỷ lệ lỗi (%)",
+      "errors": {
+        "defectQuantityCheck": "Vui lòng kiểm tra số lượng lỗi.",
+        "defectQuantityExceedsTotal": "Số lượng lỗi phải nhỏ hơn tổng số lượng sản xuất"
+      }
+    },
+    "productionResultPanel": {
+      "title": "Nhập kết quả sản xuất",
+      "errors": {
+        "invalidDate": "Vui lòng nhập ngày bắt đầu hoặc ngày hoàn tất sản xuất hợp lệ.",
+        "invalidDateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD 00:00.",
+        "quantityRequired": "Vui lòng nhập số lượng sản xuất.",
+        "lotNumberRequired": "Vui lòng chọn số LOT.",
+        "actualInputRequired": "Vui lòng nhập số lượng thực tế đã đưa vào.",
+        "materialUsageSaveFailed": "Không thể lưu thông tin sử dụng nguyên vật liệu.",
+        "saveFailed": "Không thể lưu.",
+        "saveError": "Đã xảy ra lỗi khi lưu."
+      }
+    },
+    "lossRate": {
+      "title": "Thông tin lượng nguyên vật liệu đầu vào"
+    },
+    "lotDropdown": {
+      "noAvailableLots": "Không có LOT khả dụng."
+    },
+    "materialUsage": {
+      "materialName": "Tên nguyên vật liệu (thay thế)",
+      "lotNumber": "Số LOT",
+      "lotNumberMessage": "LOT được gán khi nhập kho",
+      "actualInput": "Đầu vào thực tế",
+      "actualInputPlaceholder": "Nhập số lượng đầu vào",
+      "actualInputMessage": "Số lượng thực tế đưa vào công đoạn",
+      "cannotDeleteFirst": "Không thể xóa thông tin sử dụng nguyên vật liệu đầu tiên."
+    },
+    "productionInfo": {
+      "title": "Chi tiết sản xuất",
+      "orderQuantity": "SL đơn hàng",
+      "productionQuantity": "SL sản xuất",
+      "timePerUnit": "Thời gian mỗi đơn vị",
+      "startDate": "Ngày bắt đầu",
+      "endDate": "Ngày kết thúc",
+      "validation": {
+        "quantityRequired": "Vui lòng nhập số lượng sản xuất",
+        "startDateRequired": "Vui lòng nhập ngày bắt đầu sản xuất",
+        "endDateRequired": "Vui lòng nhập ngày kết thúc sản xuất"
+      }
+    },
+    "result": {
+      "theoreticalUsage": "Mức dùng lý thuyết",
+      "totalInput": "Tổng đầu vào",
+      "lossRate": "Tỷ lệ hao hụt (tự động)",
+      "lossRateMessage": "(Tổng - Lý thuyết) ÷ Thực tế"
+    },
+    "substituteMaterial": {
+      "label": "Thay thế"
+    },
+    "productionLog": {
+      "tableHeader": {
+        "materialStatus": "Trạng thái nguyên vật liệu",
+        "completionDate": "Ngày kết thúc"
+      },
+      "buttons": {
+        "viewDetails": "Xem chi tiết",
+        "enterResult": "Nhập kết quả"
+      },
+      "memo": {
+        "title": "Ghi chú",
+        "writeButton": "Viết ghi chú",
+        "create": {
+          "title": "Vui lòng đăng ký ghi chú sản xuất.",
+          "subtitle": "Ghi chú đã nhập có thể xem trong trạng thái sản xuất.",
+          "titlePlaceholder": "Nhập tiêu đề.",
+          "contentPlaceholder": "Nhập ghi chú.",
+          "titleRequired": "Vui lòng nhập tiêu đề.",
+          "contentRequired": "Vui lòng nhập nội dung.",
+          "createButton": "Tạo ghi chú",
+          "projectNotFound": "Không tìm thấy thông tin dự án.",
+          "createFailed": "Không thể tạo ghi chú: {error}",
+          "unknownError": "Đã xảy ra lỗi không xác định."
+        },
+        "updateFailed": "Không thể cập nhật ghi chú: {error}",
+        "updateError": "Đã xảy ra lỗi khi cập nhật ghi chú.",
+        "toast": {
+          "saveSuccess": "Các thay đổi đã được lưu.",
+          "saveSuccessSubtext": "Nội dung ghi chú đã cập nhật được áp dụng."
+        }
+      },
+      "errors": {
+        "saveFailed": "Không thể lưu.",
+        "saveError": "Đã xảy ra lỗi khi lưu."
+      },
+      "toast": {
+        "saveSuccess": "Kế hoạch sản xuất đã được lưu.",
+        "saveSuccessSubtext": "Các thay đổi đã được áp dụng.",
+        "invalidDate": "Vui lòng nhập ngày sản xuất hoặc ngày hoàn tất hợp lệ.",
+        "invalidDateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD 00:00."
+      },
+      "empty": {
+        "title": "Chưa có nhật ký sản xuất được đăng ký.",
+        "description": "Nhật ký sẽ tự động được ghi khi bạn đổi thiết bị sản xuất hoặc thêm ghi chú."
+      },
+      "noSelectedLog": {
+        "title": "Chưa chọn nhật ký.",
+        "description": "Nhấp vào nhật ký để xem chi tiết."
+      }
+    }
+  },
+  "stock": {
+    "title": "Quản lý tồn kho",
+    "excelDownloadButton": "Tải mẫu Excel",
+    "addProductButton": "Thêm sản phẩm",
+    "addMaterialButton": "Thêm nguyên vật liệu",
+    "tabs": {
+      "product": "Sản phẩm",
+      "material": "Nguyên vật liệu"
+    },
+    "errors": {
+      "downloadFailed": "Không thể tải tệp."
+    },
+    "toast": {
+      "duplicateMaterialCode": {
+        "text": "Mã nguyên vật liệu này đã tồn tại.",
+        "subtext": "Vui lòng đổi sang mã nguyên vật liệu khác."
+      },
+      "duplicateCodeNotRegistered": {
+        "product": "Mã sản phẩm trùng lặp không được đăng ký.",
+        "material": "Mã nguyên vật liệu trùng lặp không được đăng ký."
+      }
+    },
+    "downloadFileName": {
+      "product": "Mau_dang_ky_san_pham.xlsx",
+      "material": "Mau_dang_ky_nguyen_vat_lieu.xlsx"
+    },
+    "manualAddButton": "Thêm thủ công",
+    "productionQuantity": "SL sản xuất",
+    "deliveryQuantity": "SL giao hàng",
+    "connectButton": {
+      "material": "Liên kết nguyên vật liệu",
+      "product": "Liên kết sản phẩm"
+    },
+    "material": {
+      "searchPlaceholder": "Tìm theo tên hoặc mã nguyên vật liệu.",
+      "empty": {
+        "title": "Chưa có nguyên vật liệu.",
+        "description": "Nguyên vật liệu sẽ hiển thị tại đây sau khi được tạo."
+      },
+      "tableHeader": {
+        "name": "Tên",
+        "code": "Mã",
+        "materialStatus": "Trạng thái nguyên vật liệu",
+        "expirationDateStatus": "Trạng thái hạn dùng"
+      },
+      "expiryStatus": {
+        "risk": "Rủi ro",
+        "safe": "An toàn"
+      },
+      "packaging": {
+        "title": "Lịch sử tách nguyên vật liệu",
+        "orderBy": {
+          "expirationDate": "Theo hạn dùng",
+          "lotNumber": "Theo nhập kho"
+        },
+        "tableHeader": {
+          "masterLotNumber": "LOT cha",
+          "subLotNumber": "LOT tách"
+        },
+        "empty": {
+          "title": "Chưa có nguyên vật liệu được tách.",
+          "description": "Khi bạn tách nguyên vật liệu chính, dữ liệu sẽ hiển thị tại đây."
+        }
+      },
+      "stockIn": {
+        "title": "Nhập kho nguyên vật liệu và theo dõi LOT",
+        "repackagingButton": "Tách LOT",
+        "tableHeader": {
+          "lotNumber": "Số LOT",
+          "stockInQuantity": "SL nhập kho",
+          "remainingQuantity": "Tồn còn lại"
+        },
+        "empty": {
+          "title": "Chưa có lịch sử nhập kho.",
+          "description": "Lịch sử nhập kho sẽ hiển thị tại đây sau khi được đăng ký."
+        },
+        "errors": {
+          "factoryIdNotSet": "Chưa thiết lập ID nhà máy."
+        }
+      },
+      "stockOut": {
+        "title": "Lịch sử sử dụng nguyên vật liệu",
+        "tableHeader": {
+          "processDate": "Ngày tiêu thụ",
+          "appliedLot": "LOT áp dụng",
+          "usage": "Mức sử dụng"
+        },
+        "empty": {
+          "title": "Chưa có lịch sử sử dụng.",
+          "description": "Lịch sử sử dụng sẽ hiển thị tại đây khi nguyên vật liệu được dùng."
+        }
+      },
+      "quotationHistory": {
+        "tableHeader": {
+          "recentTransactionDate": "Ngày giao dịch"
+        },
+        "empty": {
+          "title": "Chưa có thông tin khách hàng cho nguyên vật liệu này.",
+          "description": "Khi nhập thông tin khách hàng đã mua nguyên vật liệu này, đơn giá sẽ hiển thị."
+        }
+      },
+      "subMaterials": {
+        "title": "Nguyên vật liệu thay thế",
+        "connectButton": "Liên kết nguyên vật liệu",
+        "tableHeader": {
+          "stockQuantity": "SL tồn kho",
+          "stockStatus": "Trạng thái"
+        },
+        "empty": {
+          "title": "Chưa có nguyên vật liệu được liên kết.",
+          "description": "Bạn có thể đăng ký nguyên vật liệu có thể dùng thay cho nguyên vật liệu hiện tại."
+        }
+      },
+      "priceComparison": {
+        "title": "So sánh đơn giá theo nhà cung cấp"
+      },
+      "productRequiringMaterial": {
+        "title": "Sản phẩm sử dụng nguyên vật liệu này",
+        "empty": {
+          "title": "Chưa có sản phẩm liên kết với nguyên vật liệu này.",
+          "description": "Khi liên kết sản phẩm, nguyên vật liệu được sử dụng trong sản phẩm sẽ hiển thị tại đây."
+        }
+      },
+      "detail": {
+        "materialInfoTitle": "Thông tin nguyên vật liệu",
+        "title": "Quản lý nguyên vật liệu",
+        "info": {
+          "labels": {
+            "materialName": "Tên",
+            "materialCode": "Mã",
+            "standardStock": "Tồn kho an toàn",
+            "rop": "Điểm ROP",
+            "maxStock": "Tồn kho tối đa",
+            "stockStatus": "Trạng thái tồn kho"
+          },
+          "placeholders": {
+            "materialName": "(Bắt buộc) Nhập tên nguyên vật liệu.",
+            "materialCode": "(Bắt buộc) Nhập mã nguyên vật liệu.",
+            "specification": "(Bắt buộc) Nhập quy cách.",
+            "unit": "Nhập đơn vị.",
+            "currentStock": "Nhập tồn kho hiện tại.",
+            "standardStock": "Nhập tồn kho an toàn.",
+            "rop": "Nhập ROP.",
+            "maxStock": "Nhập tồn kho tối ưu.",
+            "expiryDays": "Nhập số ngày cảnh báo hạn dùng."
+          }
+        },
+        "errors": {
+          "updateFailed": "Không thể cập nhật thông tin nguyên vật liệu.",
+          "repackagingDeleteFailed": "Không thể xóa lịch sử tách.",
+          "duplicateProductCode": "Mã sản phẩm đã tồn tại.",
+          "duplicateProductCodeSubtext": "Vui lòng đổi sang mã sản phẩm khác.",
+          "duplicateMaterialCode": "Mã nguyên vật liệu đã tồn tại.",
+          "duplicateMaterialCodeSubtext": "Vui lòng đổi sang mã nguyên vật liệu khác."
+        },
+        "validation": {
+          "reenterValues": "Vui lòng nhập lại các giá trị.",
+          "maxStockGreaterThanRop": "Tồn kho tối đa phải luôn lớn hơn ROP.",
+          "ropGreaterThanStandardStock": "ROP phải luôn lớn hơn tồn kho an toàn.",
+          "maxStockGreaterThanStandardStock": "Tồn kho tối đa phải luôn lớn hơn tồn kho an toàn."
+        }
+      },
+      "modals": {
+        "materialAddDropdown": {
+          "addIndividual": "Thêm thủ công",
+          "addByExcel": "Thêm hàng loạt bằng Excel"
+        },
+        "createSubstitute": {
+          "title": "Liên kết nguyên vật liệu có thể thay thế",
+          "searchPlaceholder": "Tìm theo tên hoặc mã nguyên vật liệu.",
+          "empty": "Không có nguyên vật liệu để liên kết.",
+          "errors": {
+            "fetchFailed": "Không thể tải danh sách nguyên vật liệu:"
+          },
+          "modal": {
+            "title": "Nguyên vật liệu thay thế"
+          }
+        },
+        "clientInfo": {
+          "title": "Nhập thông tin khách hàng.",
+          "subtitle": "Thông tin đã đăng ký sẽ tự động được tải khi tạo tài liệu.",
+          "placeholders": {
+            "clientName": "Nhập hoặc tìm tên khách hàng."
+          }
+        },
+        "manualAdd": {
+          "placeholders": {
+            "materialName": "VD) Màng trong suốt"
+          },
+          "toast": {
+            "duplicateCode": {
+              "text": "Mã nguyên vật liệu này đã tồn tại.",
+              "subtext": "Vui lòng dùng mã nguyên vật liệu khác."
+            },
+            "alreadyAdded": {
+              "text": "Mã nguyên vật liệu này đã được thêm.",
+              "subtext": "Vui lòng dùng mã nguyên vật liệu khác."
+            }
+          },
+          "errors": {
+            "duplicateCode": "Mã nguyên vật liệu này đã tồn tại.",
+            "alreadyAdded": "Mã nguyên vật liệu này đã được thêm."
+          }
+        },
+        "excelUpload": {
+          "title": {
+            "hasFiles": "Vui lòng kiểm tra tệp đã tải lên.",
+            "noFiles": {
+              "product": "Tải tệp Excel lên để đăng ký tồn kho.",
+              "material": "Đăng ký danh sách nguyên vật liệu hàng loạt bằng tệp Excel."
+            }
+          },
+          "subtitle": {
+            "hasFiles": "Vui lòng xác nhận tệp rồi nhấn tải lên.",
+            "noFiles": "Vui lòng điền theo mẫu tệp rồi tải lên."
+          },
+          "toast": {
+            "productRegistrationFailed": "Đăng ký sản phẩm thất bại.",
+            "materialRegistrationFailed": "Đăng ký nguyên vật liệu thất bại."
+          },
+          "errors": {
+            "tryAgain": "Vui lòng thử lại.",
+            "checkFileAndRetry": "Vui lòng kiểm tra tệp và thử lại.",
+            "noDataToUpload": "Không có dữ liệu để tải lên.",
+            "parseFailed": "Không thể phân tích tệp Excel.",
+            "fileReadFailed": "Không thể đọc tệp.",
+            "requiredFields": {
+              "product": "Tên sản phẩm, mã sản phẩm, quy cách và đơn vị là bắt buộc. Vui lòng kiểm tra tất cả trường bắt buộc.",
+              "material": "Tên nguyên vật liệu, mã nguyên vật liệu, quy cách và đơn vị là bắt buộc. Vui lòng kiểm tra tất cả trường bắt buộc."
+            },
+            "codeAlreadyExists": "{code} {type} đã tồn tại. Vui lòng kiểm tra tệp và thử lại.",
+            "unknownError": "Đã xảy ra lỗi."
+          },
+          "excelColumns": {
+            "productName": "Tên sản phẩm",
+            "materialName": "Tên nguyên vật liệu",
+            "productCode": "Mã sản phẩm",
+            "materialCode": "Mã nguyên vật liệu",
+            "specification": "Quy cách",
+            "unit": "Đơn vị",
+            "currentStock": "Tồn kho hiện tại",
+            "minStock": "Tồn kho tối thiểu",
+            "avgProductionTime": "Thời gian chu kỳ trung bình (giây)",
+            "note": "Ghi chú"
+          },
+          "duplicateCheck": {
+            "keyword": "trùng lặp",
+            "alreadyExists": "đã tồn tại"
+          }
+        },
+        "stockInDetail": {
+          "detailInfo": "Chi tiết",
+          "labels": {
+            "stockInQuantity": "SL nhập kho",
+            "remainingQuantity": "SL còn lại"
+          },
+          "errors": {
+            "historyIdNotFound": {
+              "text": "Không tìm thấy ID lịch sử.",
+              "subtext": "Vui lòng chọn lịch sử hợp lệ."
+            },
+            "invalidExpirationDate": {
+              "text": "Vui lòng nhập hạn dùng hợp lệ.",
+              "subtext": "Vui lòng nhập theo định dạng YYYY-MM-DD."
+            },
+            "updateFailed": {
+              "text": "Cập nhật thất bại.",
+              "subtext": "Vui lòng thử lại sau."
+            }
+          }
+        },
+        "materialEnrollment": {
+          "title": {
+            "success": "Nguyên vật liệu đã được thêm.",
+            "default": "Đăng ký nguyên vật liệu đã mua từ khách hàng này."
+          },
+          "subtitle": {
+            "success": "Nguyên vật liệu đã thêm có thể xem ngay trong danh sách.",
+            "default": "Vui lòng nhập thông tin về nguyên vật liệu thực tế đã mua từ khách hàng đã nhập."
+          },
+          "searchPlaceholder": "Tìm theo tên nguyên vật liệu.",
+          "tableHeader": {
+            "name": "Tên",
+            "total": "Tổng"
+          },
+          "errors": {
+            "factoryNotFound": "Không tìm thấy thông tin nhà máy. Vui lòng thử lại sau.",
+            "createFailed": "Không thể tạo lịch sử nguyên vật liệu."
+          }
+        },
+        "productEnrollment": {
+          "title": "Đăng ký sản phẩm để liên kết với nguyên vật liệu này.",
+          "subtitle": "Chọn hoặc thêm sản phẩm, sau đó thiết lập lượng nguyên vật liệu cần để sản xuất mỗi sản phẩm.",
+          "searchPlaceholder": "Tìm theo tên sản phẩm.",
+          "toast": {
+            "alreadyConnected": "Sản phẩm này đã được liên kết.",
+            "quantityNotEntered": {
+              "text": "Chưa nhập số lượng sử dụng.",
+              "subtext": "Vui lòng nhập số lượng sử dụng."
+            }
+          },
+          "errors": {
+            "factoryNotFound": "Không tìm thấy thông tin nhà máy. Vui lòng thử lại sau."
+          }
+        },
+        "manualAddProduct": {
+          "labels": {
+            "materialInputQuantity": "Số lượng nguyên vật liệu đầu vào"
+          },
+          "errors": {
+            "duplicateCode": "Mã sản phẩm này đã tồn tại."
+          }
+        },
+        "packagingDetail": {
+          "detailInfo": "Chi tiết",
+          "deleteWarning": "Khi xóa, bản ghi và phần trừ tồn kho không thể khôi phục.",
+          "toast": {
+            "updateSuccess": {
+              "text": "Cập nhật hoàn tất.",
+              "subtext": "Các thay đổi đã được lưu."
+            },
+            "createSuccess": {
+              "text": "Lịch sử tách đã được tạo",
+              "subtext": "Bạn có thể xem lịch sử tách trong phần lịch sử tách nguyên vật liệu."
+            }
+          },
+          "inputArea": {
+            "placeholders": {
+              "quantity": "(Bắt buộc) Nhập số lượng cần tách.",
+              "expirationDate": "Nhập hạn dùng"
+            },
+            "errors": {
+              "invalidExpirationDate": {
+                "text": "Vui lòng nhập hạn dùng hợp lệ.",
+                "subtext": "Vui lòng nhập theo định dạng YYYY-MM-DD."
+              },
+              "quantityCheck": {
+                "text": "Vui lòng kiểm tra lại số lượng.",
+                "subtext": "Số lượng còn lại trong lịch sử cha không đủ."
+              },
+              "createFailed": {
+                "text": "Đã xảy ra lỗi khi tạo lịch sử tách."
+              },
+              "updateFailed": {
+                "text": "Đã xảy ra lỗi khi cập nhật lịch sử tách."
+              },
+              "retryLater": "Vui lòng thử lại sau."
+            }
+          },
+          "usageHistory": {
+            "title": "Lịch sử sử dụng nguyên vật liệu đã tách",
+            "tableHeader": {
+              "usage": "Mức sử dụng nguyên vật liệu"
+            },
+            "empty": {
+              "title": "Chưa có lịch sử sử dụng.",
+              "description": "Lịch sử sử dụng sẽ hiển thị tại đây khi nguyên vật liệu đã tách được dùng."
+            }
+          }
+        }
+      }
+    },
+    "product": {
+      "searchPlaceholder": "Tìm theo tên hoặc mã sản phẩm.",
+      "empty": {
+        "title": "Chưa có sản phẩm.",
+        "description": "Sản phẩm sẽ hiển thị tại đây sau khi được tạo."
+      },
+      "bom": {
+        "title": "BOM/Công thức đóng gói",
+        "tooltip": "Số lượng sử dụng là lượng nguyên vật liệu cần để tạo một thành phẩm",
+        "tableHeader": {
+          "usageQuantity": "SL sử dụng",
+          "substituteMaterials": "Thay thế",
+          "stockStatus": "Tồn kho"
+        },
+        "stockStatus": {
+          "empty": {
+            "title": "Chưa có nguyên vật liệu liên kết với sản phẩm này.",
+            "description": "Khi liên kết nguyên vật liệu, bạn có thể kiểm tra trạng thái tồn kho tại đây."
+          }
+        },
+        "stockStatusItem": {
+          "errors": {
+            "quantityNotEntered": {
+              "text": "Chưa nhập số lượng sử dụng.",
+              "subtext": "Vui lòng nhập số lượng sử dụng."
+            }
+          }
+        }
+      },
+      "modals": {
+        "productAddDropdown": {
+          "addIndividual": "Thêm thủ công",
+          "addByExcel": "Thêm hàng loạt bằng Excel"
+        },
+        "connectMaterial": {
+          "title": "Chọn hoặc thêm nguyên vật liệu để liên kết với sản phẩm.",
+          "subtitle": "Sau khi chọn hoặc thêm nguyên vật liệu, hãy thiết lập số lượng sử dụng.",
+          "searchPlaceholder": "Tìm theo tên nguyên vật liệu.",
+          "toast": {
+            "alreadyConnected": "Nguyên vật liệu này đã được liên kết.",
+            "quantityNotEntered": {
+              "text": "Chưa nhập số lượng sử dụng.",
+              "subtext": "Vui lòng nhập số lượng sử dụng."
+            },
+            "factoryNotFound": "Không có thông tin nhà máy.",
+            "createFailed": "Không thể tạo nguyên vật liệu mới.",
+            "cannotGetId": "Không thể lấy ID nguyên vật liệu mới.",
+            "connectFailed": "Không thể liên kết nguyên vật liệu.",
+            "connectError": "Đã xảy ra lỗi khi liên kết nguyên vật liệu."
+          }
+        }
+      },
+      "detail": {
+        "title": "Quản lý sản phẩm",
+        "infoTitle": "Thông tin sản phẩm",
+        "labels": {
+          "productName": "Tên",
+          "productCode": "Mã"
+        },
+        "placeholders": {
+          "currentStock": "Nhập số lượng tồn kho hiện tại."
+        },
+        "errors": {
+          "updateFailed": "Không thể cập nhật sản phẩm.",
+          "createFailed": "Không thể tạo sản phẩm.",
+          "saveError": "Đã xảy ra lỗi khi lưu.",
+          "factoryIdNotSet": "Chưa thiết lập ID nhà máy.",
+          "quantitySaveFailed": "Không thể lưu thay đổi số lượng.",
+          "connectionDeleteFailed": "Không thể xóa liên kết:",
+          "connectionDeleteError": "Đã xảy ra lỗi khi xóa liên kết.",
+          "unknownError": "Lỗi không xác định"
+        }
+      },
+      "productHistory": {
+        "title": "Lịch sử biến động tồn kho",
+        "tooltip": "Khi không ảnh hưởng đến tồn kho hiện tại, đây là xử lý hủy xuất kho trước đó do trả hàng.",
+        "empty": {
+          "title": "Chưa có lịch sử tồn kho được đăng ký.",
+          "text": "Khi lịch sử tồn kho liên quan đến nhập kho hoặc xuất kho được đăng ký, bạn có thể kiểm tra tại đây."
+        },
+        "tableHeader": {
+          "processDate": "Ngày",
+          "movementLog": "Nhật ký biến động"
+        },
+        "projectStockHistoryModal": {
+          "title": "Lịch sử biến động tồn kho",
+          "tableHeader": {
+            "processDate": "Ngày"
+          },
+          "empty": {
+            "text": "Khi lịch sử tồn kho được chỉnh sửa, bạn có thể kiểm tra tại đây."
+          }
+        }
+      }
+    },
+    "stockLocation": {
+      "title": {
+        "material": "Vị trí kho nguyên vật liệu",
+        "product": "Vị trí kho sản phẩm"
+      },
+      "modal": {
+        "title": {
+          "add": "Thêm vị trí kho",
+          "update": "Vị trí kho"
+        },
+        "labels": {
+          "warehouseLocationName": "Vị trí kho",
+          "detailLocation": "Vị trí chi tiết",
+          "memo": "Ghi chú",
+          "warehousePhotos": "Ảnh kho"
+        },
+        "placeholders": {
+          "warehouseLocationName": "Tòa A, tầng 3, kệ B-12",
+          "detailLocation": "Kệ thứ 2 từ bên trái, tầng thứ 3 từ sàn",
+          "memo": "Cấm xe nâng vào, khu vực tách nguyên vật liệu, v.v."
+        },
+        "errors": {
+          "warehouseLocationNameRequired": "Vui lòng nhập tên vị trí kho."
+        },
+        "imageAlt": "Ảnh kho {index}"
+      },
+      "empty": {
+        "title": "Chưa có vị trí kho được đăng ký.",
+        "description": {
+          "material": "Nhấn nút [Thêm] để đăng ký kho lưu trữ nguyên vật liệu.",
+          "product": "Nhấn nút [Thêm] để đăng ký kho lưu trữ sản phẩm."
+        }
+      },
+      "placeholders": {
+        "warehouseLocation": "Nhập vị trí kho."
+      }
+    }
+  },
+  "quotation": {
+    "errors": {
+      "factoryNotFound": "Không tìm thấy thông tin nhà máy.",
+      "unknownError": "Lỗi không xác định",
+      "invalidDateFormat": "Định dạng ngày không hợp lệ",
+      "saveDraftFailed": "Không thể lưu bản nháp",
+      "startProductionFailed": "Không thể bắt đầu sản xuất.",
+      "startProductionFailedSubtext": "Nội dung hiện tại đã được lưu dưới dạng bản nháp. Vui lòng thử lại.",
+      "noAvailableEquipment": "Không có thiết bị khả dụng.",
+      "noAvailableEquipmentSubtext": "Vui lòng đăng ký thiết bị rồi thử bắt đầu sản xuất lại.",
+      "equipmentQueryError": "Đã xảy ra lỗi khi truy vấn thiết bị.",
+      "equipmentQueryErrorSubtext": "Vui lòng thử lại.",
+      "invalidDateFormatError": "Định dạng ngày không hợp lệ.",
+      "invalidDateFormatSubtext": "Vui lòng nhập ngày theo định dạng YYYY-MM-DD.",
+      "validDueDateRequired": "Vui lòng nhập hạn giao hàng hợp lệ.",
+      "dueDateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD.",
+      "allProductsRequired": "Để xác nhận đơn hàng, tất cả sản phẩm phải có số lượng và đơn giá."
+    },
+    "emailView": {
+      "pdfGenerationError": "Đã xảy ra lỗi khi tạo PDF.",
+      "emailNotEntered": "Email khách hàng chưa được nhập. Vui lòng kiểm tra email trong thông tin khách hàng.",
+      "emailSendFailed": "Không thể gửi email.",
+      "sendEmailTitle": "Bạn có muốn gửi {documentTitle} qua email không?",
+      "sendEmailDescription": "Vui lòng kiểm tra người nhận và tiêu đề rồi gửi email.",
+      "sendButton": "Gửi {documentTitle}"
+    },
+    "enlargeImage": {
+      "alt": "Hình ảnh phóng to"
+    },
+    "needInfoModal": {
+      "title": "Cần thông tin công ty để gửi email",
+      "subtitle": "Thông tin công ty của bạn chưa được đăng ký nên thông tin người gửi trên báo giá đang trống. Vui lòng nhập thông tin công ty trước.",
+      "goToCompanyInfo": "Đi tới thông tin công ty"
+    },
+    "printView": {
+      "printTitle": "Bạn có muốn in {documentTitle} không?",
+      "printDescription": "Vui lòng kiểm tra lại nội dung {documentTitle} trước khi in.",
+      "printButton": "In {documentTitle}"
+    },
+    "productEnrollment": {
+      "addExistingProduct": "Thêm sản phẩm hiện có",
+      "addNewProduct": "Thêm sản phẩm mới"
+    },
+    "startProductionModal": {
+      "title": "Bạn có muốn bắt đầu sản xuất với đơn hàng này không?",
+      "subtitle": "Nếu đây là đơn hàng đã xác nhận, vui lòng nhấn 'Bắt đầu sản xuất'.",
+      "startButton": "Bắt đầu sản xuất"
+    },
+    "buttonSection": {
+      "viewTaxInvoice": "Xem hóa đơn thuế",
+      "createTaxInvoice": "Tạo hóa đơn thuế",
+      "sendEmail": "Gửi email",
+      "saveDraft": "Lưu bản nháp",
+      "confirmOrder": "Xác nhận đơn hàng",
+      "tooltip": {
+        "upgradeToPartners": "Nâng cấp lên gói Partners\nđể sử dụng tính năng thuế và kế toán.",
+        "confirmOrderFirst": "Bạn có thể tạo hóa đơn thuế sau khi xác nhận đơn hàng."
+      }
+    },
+    "history": {
+      "title": "Lịch sử yêu cầu",
+      "empty": {
+        "title": "Chưa có lịch sử.",
+        "description": "Đây là sản phẩm mới đăng ký,\nnên chưa có lịch sử đơn giá hoặc số lượng trước đó."
+      }
+    },
+    "inputSection": {
+      "placeholders": {
+        "dueDate": "Nhập hạn giao hàng.",
+        "managerName": "Nhập tên người phụ trách."
+      },
+      "errors": {
+        "invalidBusinessRegistrationNumber": "Định dạng mã số đăng ký kinh doanh không hợp lệ.",
+        "invalidDateFormat": "Vui lòng nhập theo định dạng YYYY-MM-DD.",
+        "invalidEmail": "Định dạng email không hợp lệ.",
+        "invalidPhone": "Định dạng số điện thoại không hợp lệ.",
+        "invalidFax": "Định dạng số fax không hợp lệ."
+      }
+    },
+    "productItem": {
+      "searchProductName": "Tìm tên sản phẩm"
+    },
+    "toast": {
+      "emailSent": "Email đã được gửi thành công.",
+      "ocrNotice": {
+        "text": "Nội dung này được đọc bằng OCR. Vui lòng kiểm tra lại số và văn bản.",
+        "subtext": "Đặc biệt hãy đối chiếu kỹ số lượng, đơn giá, tổng tiền và hạn giao hàng với tài liệu gốc."
+      }
+    },
+    "requestInfo": {
+      "title": "Thông tin yêu cầu",
+      "orderTitle": "Thông tin đơn hàng",
+      "addProduct": "Thêm sản phẩm",
+      "empty": {
+        "title": "Chưa có thông tin yêu cầu.",
+        "description": "Thêm sản phẩm để đo lường đơn giá."
+      },
+      "toast": {
+        "ocrUnmatchedProducts": "Một số mục chưa khớp với sản phẩm.",
+        "ocrUnmatchedProductsSubtext": "Tìm theo tên sản phẩm để điền các dòng còn trống."
+      }
+    },
+    "tabArea": {
+      "history": "Lịch sử"
+    },
+    "titleSec": {
+      "enterClientName": "Vui lòng nhập tên khách hàng.",
+      "toast": {
+        "cannotSaveDraft": "Không thể lưu bản nháp.",
+        "clientNameRequired": "Cần nhập tên khách hàng để lưu bản nháp."
+      }
+    }
+  },
+  "setting": {
+    "title": "Cài đặt",
+    "tabs": {
+      "system": "Cài đặt hệ thống",
+      "master": "Quản lý dữ liệu master"
+    },
+    "masterData": {
+      "chips": {
+        "facility": "Quản lý thiết bị",
+        "client": "Thông tin khách hàng",
+        "unit": "Quản lý chuyển đổi đơn vị"
+      },
+      "placeholders": {
+        "clientSearch": "Tìm theo tên khách hàng, người đại diện, liên hệ, v.v.",
+        "facilitySearch": "Tìm theo tên thiết bị."
+      },
+      "errors": {
+        "equipmentDeleteFailed": "Đã xảy ra lỗi khi xóa thiết bị.",
+        "factoryNotFound": "Không tìm thấy thông tin nhà máy. Vui lòng thử lại sau.",
+        "clientDeleteFailed": "Đã xảy ra lỗi khi xóa khách hàng."
+      },
+      "client": {
+        "accountInfo": {
+          "title": "Thông tin tài khoản thanh toán",
+          "bankName": "Tên ngân hàng",
+          "bankNamePlaceholder": "Nhập tên ngân hàng.",
+          "accountNumber": "Số tài khoản",
+          "accountNumberPlaceholder": "Nhập số tài khoản.",
+          "holder": "Chủ tài khoản",
+          "holderPlaceholder": "Nhập tên chủ tài khoản."
+        },
+        "clientInfo": {
+          "title": "Thông tin khách hàng",
+          "clientType": "Loại khách hàng"
+        },
+        "depositorInfo": {
+          "title": "Thông tin xác nhận người gửi tiền",
+          "depositorName": "Người gửi tiền",
+          "depositorNamePlaceholder": "Nhập tên người gửi tiền."
+        },
+        "empty": {
+          "title": "Chưa có thông tin khách hàng.",
+          "description": "Thông tin khách hàng sẽ hiển thị tại đây sau khi được tạo."
+        },
+        "tableHeader": {
+          "clientType": "Loại"
+        },
+        "documents": {
+          "title": "Kho tài liệu"
+        }
+      },
+      "facility": {
+        "empty": {
+          "title": "Chưa có thiết bị.",
+          "description": "Thiết bị sẽ hiển thị tại đây sau khi được thêm."
+        },
+        "toast": {
+          "priorityConflict": {
+            "text": "Thứ tự ưu tiên bị trùng với thiết bị khác.",
+            "subtext": "Vui lòng chỉnh sửa thứ tự ưu tiên."
+          }
+        },
+        "detailPanel": {
+          "title": "Quản lý thiết bị",
+          "facilityInfo": "Thông tin thiết bị",
+          "facilityName": "Tên thiết bị",
+          "facilityNamePlaceholder": "(Bắt buộc) Nhập tên thiết bị.",
+          "operationStatus": "Trạng thái vận hành",
+          "status": {
+            "standby": "Chờ vận hành",
+            "running": "Đang vận hành"
+          },
+          "priority": "Thứ tự ưu tiên",
+          "priorityPlaceholder": "(Bắt buộc) Nhập thứ tự ưu tiên.",
+          "location": "Vị trí",
+          "locationPlaceholder": "Nhập vị trí.",
+          "productionHistory": "Lịch sử sản xuất",
+          "unitTime": "Thời gian mỗi đơn vị",
+          "empty": {
+            "title": "Chưa có bản ghi sản xuất.",
+            "description": "Danh sách sẽ hiển thị khi sản xuất bắt đầu bằng thiết bị này."
+          },
+          "errors": {
+            "invalidPriority": "Vui lòng nhập số lớn hơn hoặc bằng 1.",
+            "updateFailed": "Không thể cập nhật thông tin thiết bị: ",
+            "createFailed": "Không thể tạo thiết bị: ",
+            "factoryNotFound": "Không tìm thấy thông tin nhà máy. Vui lòng đăng nhập lại.",
+            "unknownError": "Lỗi không xác định"
+          }
+        }
+      },
+      "unit": {
+        "title": "Chuyển đổi đơn vị",
+        "standardUnit": "Đơn vị chuẩn",
+        "conversionUnit": "Đơn vị chuyển đổi",
+        "conversionFormula": "Công thức chuyển đổi",
+        "convert": "Chuyển đổi đơn vị",
+        "placeholders": {
+          "standardUnit": "Nhập đơn vị chuẩn.",
+          "conversionUnit": "Nhập đơn vị chuyển đổi.",
+          "search": "Tìm theo tên nguyên vật liệu hoặc tên sản phẩm."
+        },
+        "errors": {
+          "enterConversionValue": "Vui lòng nhập giá trị chuyển đổi.",
+          "enterConversionUnit": "Vui lòng nhập đơn vị chuyển đổi.",
+          "addFailed": "Không thể thêm đơn vị."
+        },
+        "preview": {
+          "autoCalculateDescription": "Giá trị chuyển đổi sẽ được tự động tính khi nhập đầy đủ các giá trị.",
+          "materialQuestion": "Khi nhập kho, 1 {standardUnit} được tính là bao nhiêu {conversionUnit}?",
+          "productQuestion": "Khi giao hàng, bao nhiêu {standardUnit} được tính là 1 {conversionUnit}?",
+          "unitDirection": "Đơn vị chuẩn → Đơn vị chuyển đổi"
+        },
+        "empty": {
+          "title": "Chưa có đơn vị.",
+          "description": "Đơn vị sẽ hiển thị tại đây sau khi được thêm.",
+          "noConversionInfo": "Không có thông tin chuyển đổi đơn vị cho mục này."
+        },
+        "tableHeader": {
+          "name": "Tên",
+          "standardUnit": "Đơn vị chuẩn",
+          "conversionUnit": "Đơn vị chuyển đổi",
+          "conversionFormula": "Công thức chuyển đổi"
+        }
+      }
+    },
+    "systemSetting": {
+      "chips": {
+        "general": "Chung",
+        "permission": "Quyền",
+        "subscription": "Gói đăng ký"
+      },
+      "general": {
+        "editPhoto": {
+          "changePhoto": "Thay đổi ảnh hồ sơ",
+          "deletePhoto": "Xóa ảnh hồ sơ"
+        },
+        "deleteAccountModal": {
+          "title": "Bạn có muốn xóa tài khoản không?",
+          "subtitle": "Tất cả thông tin sẽ bị xóa vĩnh viễn và không thể khôi phục."
+        },
+        "photoUploadModal": {
+          "title": {
+            "hasFiles": "Vui lòng kiểm tra tệp đã tải lên.",
+            "noFiles": "Vui lòng tải lên ảnh hồ sơ mới."
+          },
+          "subtitle": {
+            "hasFiles": "Vui lòng xác nhận tệp rồi nhấn tải lên.",
+            "noFiles": "Chỉ có thể tải lên tệp hình ảnh JPG và PNG."
+          }
+        },
+        "companyInfo": {
+          "title": "Thông tin công ty",
+          "errors": {
+            "companyNameRequired": "Vui lòng nhập tên công ty."
+          },
+          "toast": {
+            "saveSuccess": "Đã lưu thành công.",
+            "saveSuccessSubtext": "Thông tin công ty của bạn đã được cập nhật."
+          }
+        },
+        "deleteAccount": {
+          "title": "Xóa tài khoản",
+          "description": "Không thể hoàn tác việc xóa tài khoản. Sau khi xóa, toàn bộ thông tin cá nhân và lịch sử sử dụng sẽ bị xóa ngay và không thể khôi phục. Bạn có muốn tiếp tục không?",
+          "buttonText": "Xóa tài khoản"
+        },
+        "languageSetting": {
+          "title": "Cài đặt ngôn ngữ",
+          "selectLanguage": "Chọn ngôn ngữ",
+          "errors": {
+            "changeFailed": "Không thể thay đổi ngôn ngữ",
+            "tryAgain": "Vui lòng thử lại sau."
+          }
+        },
+        "profile": {
+          "title": "Thông tin hồ sơ",
+          "toast": {
+            "saveSuccess": "Đã lưu thành công.",
+            "saveSuccessSubtext": "Thông tin hồ sơ của bạn đã được cập nhật."
+          },
+          "errors": {
+            "imageUploadFailed": "Không thể tải ảnh lên.",
+            "updateFailed": "Không thể cập nhật thông tin hồ sơ.",
+            "updateError": "Đã xảy ra lỗi khi cập nhật thông tin hồ sơ."
+          }
+        }
+      },
+      "permission": {
+        "roles": {
+          "admin": "Quản trị viên hệ thống",
+          "manager": "Người vận hành",
+          "prod_manager": "Quản lý sản xuất",
+          "viewer": "Người xem"
+        },
+        "descriptions": {
+          "admin": "Có thể truy cập tất cả menu và cài đặt.\nCó thể quản lý người dùng, tạo tài liệu và cấu hình quyền.",
+          "manager": "Có thể truy cập các tính năng chính (báo giá, quản lý sản xuất, v.v.).\nCó thể thực hiện hầu hết công việc trừ cài đặt hệ thống.",
+          "prod_manager": "Có thể truy cập các tính năng liên quan đến sản xuất như kế hoạch sản xuất và lệnh làm việc.\nCó thể thực hiện hầu hết công việc liên quan đến quản lý tiến độ sản xuất.",
+          "viewer": "Chỉ có thể xem dữ liệu. Không có quyền tạo, sửa hoặc xóa."
+        },
+        "inviteModal": {
+          "title": "Mời thành viên vào Factory X.",
+          "subtitle": "Nhập email và thiết lập quyền cho người bạn muốn mời.",
+          "authButton": "Quyền",
+          "memberTitle": "Thành viên",
+          "inviteButton": "Mời",
+          "successTitle": "Đã hoàn tất lời mời.",
+          "successSubtitle": "Liên kết mời đã được gửi đến email đã nhập.\nQuyền sẽ tự động được áp dụng khi thành viên hoàn tất đăng ký.",
+          "errors": {
+            "emailRequired": "Vui lòng nhập email.",
+            "emailInvalid": "Vui lòng nhập định dạng email hợp lệ.",
+            "cannotInvite": "Không thể mời người dùng này.",
+            "cannotInviteSubtext": "Người này là quản trị viên hoặc đã thuộc nhà máy khác.",
+            "inviteFailed": "Mời thất bại.",
+            "inviteError": "Đã xảy ra lỗi khi xử lý lời mời.",
+            "tryAgain": "Vui lòng thử lại sau.",
+            "factoryNotFound": "Không tìm thấy thông tin nhà máy.",
+            "serverConnectionFailed": "Không thể kết nối đến máy chủ."
+          }
+        },
+        "deleteTeamMemberModal": {
+          "title": "Bạn có muốn xóa thành viên này không?",
+          "subtitle": "Nếu bị xóa, thành viên này sẽ không thể sử dụng Factory X nữa."
+        },
+        "title": "Quyền thành viên nhóm",
+        "tooltip": {
+          "completeCompanyInfo": "Vui lòng nhập thông tin công ty (các trường bắt buộc) trước khi mời thành viên."
+        },
+        "empty": {
+          "title": "Chưa có thành viên nào được mời.",
+          "description": "Thành viên được mời sẽ hiển thị tại đây."
+        },
+        "errors": {
+          "deleteFailed": "Không thể xóa thành viên"
+        },
+        "tableHeader": {
+          "registrationStatus": "Trạng thái đăng ký",
+          "name": "Tên",
+          "email": "Địa chỉ email",
+          "permission": "Quyền",
+          "inviteDate": "Ngày mời"
+        },
+        "tableItem": {
+          "registrationStatus": {
+            "completed": "Hoàn tất"
+          },
+          "errors": {
+            "changeFailed": "Không thể thay đổi quyền.",
+            "changeError": "Đã xảy ra lỗi khi thay đổi quyền."
+          }
+        }
+      },
+      "subscription": {
+        "title": "Gói thành viên",
+        "refundPolicyButton": "Chính sách hoàn tiền và đăng ký",
+        "paymentHistory": {
+          "title": "Lịch sử thanh toán",
+          "empty": {
+            "title": "Chưa có lịch sử thanh toán.",
+            "description": "Lịch sử thanh toán sẽ hiển thị tại đây."
+          },
+          "table": {
+            "date": "Ngày",
+            "card": "Thẻ",
+            "amount": "Số tiền",
+            "planName": "Loại gói"
+          }
+        },
+        "errors": {
+          "adminOnly": "Chỉ quản trị viên hệ thống mới có thể quản lý đăng ký.",
+          "cardAdminOnly": "Chỉ quản trị viên hệ thống mới có thể quản lý thẻ.",
+          "paymentInfoLoadFailed": "Không thể tải thông tin thanh toán. Vui lòng làm mới trang và thử lại.",
+          "selectFactory": "Vui lòng chọn nhà máy.",
+          "paymentConfigIncomplete": "Cấu hình thanh toán chưa hoàn tất. Thiếu client key.",
+          "cardRegistrationFailed": "Không thể bắt đầu đăng ký thẻ. Vui lòng thử lại.",
+          "cardDeleteFailed": "Không thể xóa thẻ.",
+          "paymentNotFound": "Không tìm thấy khoản thanh toán cần hủy.",
+          "cancelFailed": "Không thể hủy gói đăng ký.",
+          "cancelScheduledFailed": "Không thể hủy lịch đăng ký dự kiến."
+        },
+        "cancelModal": {
+          "title": "Bạn có muốn hủy đăng ký gói {planTitle} không?",
+          "subtitle": "Nếu hủy, việc tính phí sẽ dừng từ ngày thanh toán tiếp theo,\nvà tất cả tính năng sẽ bị hạn chế.",
+          "unsubscribeButton": "Hủy đăng ký"
+        },
+        "cardChangeModal": {
+          "title": "Bạn có muốn thay đổi thẻ thanh toán không?",
+          "subtitle": "Thẻ đã thay đổi sẽ được tự động sử dụng từ lần thanh toán tiếp theo.",
+          "changeButton": "Thay đổi thẻ thanh toán"
+        },
+        "cardDeleteModal": {
+          "title": "Bạn có muốn xóa thẻ này không?",
+          "subtitle": "Nếu xóa, bạn sẽ không thể thanh toán bằng thẻ này trong tương lai.\nBạn cần đăng ký lại để sử dụng."
+        },
+        "subscribeModal": {
+          "title": {
+            "change": "Bạn có muốn chuyển sang {planTitle} không?",
+            "start": "Bạn có muốn bắt đầu {planTitle} ngay bây giờ không?"
+          },
+          "subtitle": {
+            "trialEndsPartners": "Thời gian dùng thử miễn phí kết thúc và {planTitle} sẽ được áp dụng từ bây giờ.",
+            "trialEnds": "Dùng thử miễn phí khả dụng đến {endDate},\nvà {planTitle} sẽ được áp dụng từ {nextDate}.",
+            "currentPlanEnds": "Gói hiện tại khả dụng đến {endDate},\nvà {planTitle} sẽ được áp dụng từ {nextDate}.",
+            "basic": "Bạn có thể sử dụng tất cả tính năng cơ bản cần thiết cho dịch vụ.",
+            "partners": "Bạn có thể sử dụng tất cả tính năng, bao gồm thuế và kế toán."
+          },
+          "subscribeButton": "Đăng ký"
+        },
+        "freePlan": {
+          "title": "Đang dùng thử miễn phí",
+          "daysUntilEnd": "Còn {days} ngày",
+          "description": "Bạn có thể sử dụng tất cả tính năng cơ bản. \nBao gồm các tính năng cốt lõi như quản lý người dùng, soạn tài liệu và thiết lập quyền."
+        },
+        "planItem": {
+          "buttons": {
+            "subscribe": "Đăng ký",
+            "unsubscribe": "Hủy đăng ký",
+            "cancelCancellation": "Hủy việc hủy đăng ký",
+            "cancelScheduled": "Hủy đăng ký dự kiến"
+          },
+          "monthlyPrice": "₩{price}/tháng",
+          "cancelReason": "Hủy gói đăng ký",
+          "plans": {
+            "FREE": {
+              "title": "Dùng thử miễn phí",
+              "description": "Bạn có thể sử dụng tất cả tính năng cơ bản.\nBao gồm các tính năng cốt lõi như quản lý người dùng, soạn tài liệu và thiết lập quyền."
+            },
+            "BASIC": {
+              "title": "Gói Basic",
+              "description": "Bạn có thể sử dụng tất cả tính năng cơ bản.\nBao gồm các tính năng cốt lõi như quản lý người dùng, soạn tài liệu và thiết lập quyền."
+            },
+            "PARTNERS": {
+              "title": "Gói Partners",
+              "description": "Tự động hoàn tất các công việc kế toán lặp lại hằng tháng.\nBạn có thể xử lý mọi việc từ quản lý thuế, bao gồm phí ghi sổ, đến cộng tác thời gian thực với đại lý thuế."
+            }
+          }
+        },
+        "registerCard": {
+          "title": "Cài đặt thẻ thanh toán",
+          "changeCard": "Thay đổi thẻ",
+          "addCard": "Thêm thẻ",
+          "delete": "Xóa",
+          "noCard": "Chưa đăng ký thẻ thanh toán."
+        },
+        "refundPolicyModal": {
+          "title": "Chính sách hoàn tiền và đăng ký",
+          "freeTrial": {
+            "title": "Dùng thử miễn phí",
+            "items": {
+              "firstMonth": "Cung cấp 1 tháng dùng thử miễn phí khi đăng ký lần đầu",
+              "cancelDuringTrial": "Không tính phí nếu hủy trong thời gian dùng thử miễn phí"
+            }
+          },
+          "paidSubscription": {
+            "title": "Hoàn tiền gói trả phí",
+            "items": {
+              "noRefundAfterPayment": "Không hoàn tiền sau khi đã thanh toán gói trả phí",
+              "cancelStopsBilling": "Tuy nhiên, khi yêu cầu hủy, việc tính phí sẽ dừng từ ngày thanh toán tiếp theo",
+              "noPartialRefund": "Không cung cấp hoàn tiền một phần cho thời gian còn lại chưa sử dụng khi hủy giữa kỳ"
+            }
+          },
+          "partialRefund": {
+            "title": "Không hỗ trợ hoàn tiền một phần",
+            "items": {
+              "monthlySubscription": "Do đặc tính của sản phẩm đăng ký theo tháng, không hỗ trợ hoàn tiền một phần khi hủy giữa kỳ",
+              "serviceUntilMonthEnd": "Dịch vụ có thể sử dụng đến cuối tháng dựa trên ngày thanh toán"
+            }
+          },
+          "specialRefund": {
+            "title": "Hoàn tiền trong trường hợp đặc biệt",
+            "items": {
+              "serviceInterruption": "Khi dịch vụ bị gián đoạn do tình huống bất khả kháng như sự cố dịch vụ hoặc vấn đề từ đơn vị vận hành: có thể hoàn tiền toàn bộ hoặc một phần sau khi xem xét thời gian sử dụng"
+            }
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "topbar": {
+      "accountStatus": "Trạng thái thanh toán",
+      "scanResult": "Kết quả quét",
+      "orderConfirmationRequired": "Đơn hàng cần xác nhận",
+      "deliveryDetail": "Chi tiết giao hàng",
+      "notification": "Thông báo",
+      "barcodeScan": "Quét mã vạch"
+    },
+    "deliveryInfo": {
+      "title": "Thông tin giao hàng",
+      "deliveryMethod": "Phương thức giao hàng",
+      "parcel": "Bưu kiện",
+      "cargo": "Hàng hóa",
+      "direct": "Trực tiếp",
+      "trackingNumber": "Số vận đơn",
+      "trackingNumberPlaceholder": "Nhập số vận đơn.",
+      "vehicleNumber": "Biển số xe",
+      "vehicleNumberPlaceholder": "Nhập biển số xe."
+    },
+    "delivery": {
+      "scan": {
+        "title": "Quét",
+        "button": "Quét",
+        "barcodeScanTitle": "Quét mã vạch",
+        "barcodeRecognitionFailed": "Không thể nhận dạng mã vạch. Vui lòng thử lại.",
+        "productLotNumber": "Số LOT sản phẩm",
+        "viewDetail": "Xem chi tiết"
+      },
+      "projectInfo": {
+        "title": "Thông tin dự án",
+        "projectName": "Tên dự án (Tên khách hàng)",
+        "quantity": "Số lượng",
+        "orderQuantity": "SL đơn hàng",
+        "scannedQuantity": "SL đã quét",
+        "dueDate": "Hạn giao"
+      },
+      "detail": {
+        "title": "Thông tin LOT đã quét",
+        "scannedPrefix": "Đã quét: ",
+        "packagingQuantity": "Số lượng đóng gói"
+      }
+    },
+    "dashboard": {
+      "todayTasks": "Việc hôm nay",
+      "workList": {
+        "title": "Danh sách công việc",
+        "honorific": " ",
+        "possessive": " "
+      },
+      "memo": "Ghi chú",
+      "salesStatus": {
+        "todayTotal": "Tổng cộng {count} mục đã quá hạn"
+      }
+    },
+    "orderInfo": {
+      "totalTotalAmount": "Tổng số tiền",
+      "productDetailInfo": "Bạn có thể xem thông tin sản phẩm chi tiết trên PC."
+    },
+    "account": {
+      "sendPaymentRequest": "Gửi yêu cầu"
+    },
+    "orderConfirmModal": {
+      "title": "Xác nhận đơn hàng",
+      "description1": "Bạn có thể gửi email và phát hành hóa đơn trên PC.",
+      "description2": "Ngoài ra, khách hàng có thể kiểm tra chi tiết qua xác nhận đơn hàng, giúp trao đổi nội dung đơn hàng rõ ràng hơn!",
+      "confirm": "Xác nhận",
+      "confirmOrder": "Xác nhận đơn hàng"
+    },
+    "stockInfo": {
+      "title": "Thông tin tồn kho"
+    },
+    "barcodeScanner": {
+      "defaultTitle": "Quét mã vạch",
+      "barcodeNotFound": "Không tìm thấy mã vạch.",
+      "barcodeRecognitionFailed": "Không thể nhận dạng mã vạch.\nVui lòng chụp lại.\n\n• Đảm bảo mã vạch hiển thị rõ\n• Đảm bảo mã vạch nằm giữa ảnh\n• Đảm bảo ánh sáng đầy đủ",
+      "cameraPermissionRequired": "Cần quyền camera.\nVui lòng cho phép truy cập camera trong cài đặt.",
+      "cameraNotFound": "Không tìm thấy camera.\nVui lòng kiểm tra camera đã được kết nối chưa.",
+      "scanError": "Đã xảy ra lỗi khi quét mã vạch.\n{error}",
+      "unknownError": "Lỗi không xác định",
+      "videoFormatNotSupported": "Định dạng video không được hỗ trợ.",
+      "retry": "Thử lại",
+      "alignBarcode": "Căn mã vạch vào giữa camera.",
+      "autoRecognition": "Hệ thống sẽ tự động nhận dạng.",
+      "processing": "Đang nhận dạng...",
+      "takePhotoWithCamera": "Chụp bằng camera"
+    },
+    "alarm": {
+      "filter": {
+        "today": "Hôm nay",
+        "delayed": "Chậm",
+        "scheduled": "Dự kiến"
+      },
+      "tabs": {
+        "all": "Tất cả",
+        "deliveryStatus": "Giao hàng",
+        "accountStatus": "Thanh toán",
+        "rop": "Điểm ROP",
+        "expiry": "Hạn dùng",
+        "confirmationRequired": "Cần xác nhận"
+      },
+      "noRopNotifications": "Không có thông báo ROP.",
+      "materialShortage": "Thiếu nguyên vật liệu!",
+      "noExpiryNotifications": "Không có thông báo rủi ro hạn dùng.",
+      "expiryRisk": "Hạn dùng đang đến gần!",
+      "noDeliveryNotifications": "Không có thông báo trạng thái giao hàng.",
+      "dueDateNotSpecified": "Chưa chỉ định hạn giao",
+      "dueDatePast": "Hạn giao đã quá {days} ngày!",
+      "todayIsDeliveryDate": "Hôm nay là ngày giao hàng!",
+      "daysRemaining": "Còn {days} ngày",
+      "noConfirmationNotifications": "Không có thông báo cần xác nhận.",
+      "checkConfirmationStatus": "Vui lòng kiểm tra trạng thái xác nhận.",
+      "orderConfirmedForDays": "Đơn hàng đã được xác nhận trong {days} ngày!",
+      "viewMore": "Xem thêm",
+      "viewMoreNotifications": "Xem thêm thông báo",
+      "paymentDue": {
+        "empty": {
+          "noAlerts": "Không có cảnh báo thanh toán."
+        },
+        "chip": {
+          "clientPaymentDelayed": "Khoản thanh toán của khách hàng đã chậm {days} ngày!",
+          "ourPaymentOverdue": "Khoản phải trả của chúng ta đã quá hạn {days} ngày!"
+        },
+        "errors": {
+          "fetchFailed": "Không thể tải tài liệu đã phát hành."
+        }
+      }
+    }
+  }
+}

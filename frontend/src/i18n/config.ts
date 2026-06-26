@@ -2,7 +2,7 @@ import { notFound } from 'next/navigation';
 import { getRequestConfig } from 'next-intl/server';
 
 // 지원하는 언어 목록
-export const locales = ['ko', 'en'] as const;
+export const locales = ['ko', 'en', 'vi'] as const;
 export type LocaleType = (typeof locales)[number];
 
 // 기본 언어 (브라우저 언어가 한국어가 아닐 때 사용)
@@ -36,6 +36,12 @@ export default getRequestConfig(async ({ requestLocale }) => {
       baseMessages = (await import('../messages/en.json')).default;
       withoutLayoutMessages = (
         await import('../messages/without-layout-en.json')
+      ).default;
+      break;
+    case 'vi':
+      baseMessages = (await import('../messages/vi.json')).default;
+      withoutLayoutMessages = (
+        await import('../messages/without-layout-vi.json')
       ).default;
       break;
     default:

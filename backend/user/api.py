@@ -395,6 +395,14 @@ async def get_me(request):
 async def update_user(request, payload: UserUpdateIn):
     user = request.auth
     data = payload.dict(exclude_unset=True)
+    language_map = {
+        "korean": "ko",
+        "english": "en",
+        "vietnamese": "vi",
+    }
+    if data.get("language") in language_map:
+        data["language"] = language_map[data["language"]]
+
     for attr, value in data.items():
         setattr(user, attr, value)
     await user.asave()

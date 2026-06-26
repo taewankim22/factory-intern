@@ -10,10 +10,11 @@ import { useToast } from '@/hooks';
 import Toast from '@/ui/toast';
 import { WarningCircle } from '@phosphor-icons/react';
 import { useTranslations } from 'next-intl';
+import type { UserLanguageType } from '@/types/data-model';
 
 // 언어 정보 타입
 interface LanguageInfoModel {
-  code: string;
+  code: UserLanguageType;
   nativeName: string;
   flag: string;
 }
@@ -22,6 +23,7 @@ interface LanguageInfoModel {
 const AVAILABLE_LANGUAGES: LanguageInfoModel[] = [
   { code: 'ko', nativeName: '한국어', flag: '🇰🇷' },
   { code: 'en', nativeName: 'English', flag: '🇺🇸' },
+  { code: 'vi', nativeName: 'Tiếng Việt', flag: '🇻🇳' },
   // 나중에 추가할 수 있는 언어들 (주석 처리)
   // { code: 'ja', nativeName: '日本語', flag: '🇯🇵' },
   // { code: 'zh', nativeName: '中文', flag: '🇨🇳' },
@@ -43,9 +45,11 @@ const LanguageSetting = () => {
   ): LanguageInfoModel => {
     if (languageCode) {
       // languageCode가 'korean' 또는 'english'인 경우 코드로 변환
-      const codeMap: Record<string, string> = {
+      const codeMap: Record<string, UserLanguageType> = {
         korean: 'ko',
         english: 'en',
+        vietnamese: 'vi',
+        vi: 'vi',
       };
       const mappedCode = codeMap[languageCode] || languageCode;
 
@@ -69,7 +73,7 @@ const LanguageSetting = () => {
   }, [userInfo?.language]);
 
   const handleLanguageSelect = async (language: LanguageInfoModel) => {
-    // ISO 639-1 코드(ko/en) 그대로 전송
+    // ISO 639-1 코드(ko/en/vi) 그대로 전송
     const result = await updateMe({ language: language.code });
 
     if (result.success) {

@@ -90,6 +90,8 @@ export interface LogoutResponseModel {
   detail: string;
 }
 
+export type UserLanguageType = 'ko' | 'en' | 'vi';
+
 // 내 정보 조회
 export interface UserInfoModel {
   email: string;
@@ -99,7 +101,7 @@ export interface UserInfoModel {
   profile_image?: string | null;
   member_id: number;
   barobill_user_id?: string | null;
-  language: string | 'ko' | 'en';
+  language: UserLanguageType;
 }
 
 // 회원 정보 수정
@@ -107,7 +109,7 @@ export interface UpdateUserInfoModel {
   username?: string;
   phone_number?: string | null;
   profile_image?: string | null;
-  language?: string;
+  language?: UserLanguageType;
 }
 
 //////////////////////

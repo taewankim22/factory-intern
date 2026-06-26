@@ -36,8 +36,10 @@ const LocaleSync = () => {
     const languageMap: Record<string, string> = {
       korean: 'ko',
       english: 'en',
+      vietnamese: 'vi',
       ko: 'ko',
       en: 'en',
+      vi: 'vi',
     };
     const userLocale = languageMap[userInfo.language] || 'en';
 

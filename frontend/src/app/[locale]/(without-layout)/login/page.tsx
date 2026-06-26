@@ -56,8 +56,10 @@ const LoginPage = () => {
         const languageMap: Record<string, string> = {
           korean: 'ko',
           english: 'en',
+          vietnamese: 'vi',
           ko: 'ko',
           en: 'en',
+          vi: 'vi',
         };
         const userLocale = languageMap[result.userInfo.language] || 'en';
 

@@ -26,16 +26,18 @@ const WorkList = ({ data }: WorkListProps) => {
 
   // 오늘 날짜 생성
   const today = new Date();
+  const localeMap: Record<string, string> = {
+    ko: 'ko-KR',
+    en: 'en-US',
+    vi: 'vi-VN',
+  };
 
   // // 선택된 날짜 포맷팅
-  const formattedDate = today.toLocaleDateString(
-    locale === 'ko' ? 'ko-KR' : 'en-US',
-    {
-      year: 'numeric',
-      month: 'long',
-      day: 'numeric',
-    }
-  );
+  const formattedDate = today.toLocaleDateString(localeMap[locale] ?? 'en-US', {
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric',
+  });
 
   // // 오늘 포함 5일의 날짜 생성
   // const getRecentDates = () => {
@@ -44,7 +46,7 @@ const WorkList = ({ data }: WorkListProps) => {
   //     const date = new Date(today);
   //     date.setDate(today.getDate() + i);
   //     const formatted = date.toLocaleDateString(
-  //       locale === 'ko' ? 'ko-KR' : 'en-US',
+  //       localeMap[locale] ?? 'en-US',
   //       {
   //         month: 'long',
   //         day: 'numeric',
