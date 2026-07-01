@@ -1,48 +1,60 @@
 import { notFound } from 'next/navigation';
 import { getRequestConfig } from 'next-intl/server';
+import { defaultLocale, locales, type LocaleType } from './supported-languages';
 
-// 지원하는 언어 목록
-export const locales = ['ko', 'en'] as const;
-export type LocaleType = (typeof locales)[number];
+export { defaultLocale, locales, type LocaleType } from './supported-languages';
 
-// 기본 언어 (브라우저 언어가 한국어가 아닐 때 사용)
-export const defaultLocale: LocaleType = 'en';
+type MessagesType = Record<string, unknown>;
 
-// 라우팅 설정
+const messageLoaders: Record<
+  LocaleType,
+  () => Promise<{
+    baseMessages: MessagesType;
+    withoutLayoutMessages: MessagesType;
+  }>
+> = {
+  ko: async () => ({
+    baseMessages: (await import('../messages/ko.json')).default,
+    withoutLayoutMessages: (await import('../messages/without-layout-ko.json'))
+      .default,
+  }),
+  en: async () => ({
+    baseMessages: (await import('../messages/en.json')).default,
+    withoutLayoutMessages: (await import('../messages/without-layout-en.json'))
+      .default,
+  }),
+  vi: async () => ({
+    baseMessages: (await import('../messages/vi.json')).default,
+    withoutLayoutMessages: (await import('../messages/without-layout-vi.json'))
+      .default,
+  }),
+  id: async () => ({
+    baseMessages: (await import('../messages/id.json')).default,
+    withoutLayoutMessages: (await import('../messages/without-layout-id.json'))
+      .default,
+  }),
+};
+
 export const routing = {
   locales,
   defaultLocale,
 } as const;
 
 export default getRequestConfig(async ({ requestLocale }) => {
-  // requestLocale이 없으면 기본 언어 사용
   let locale = await requestLocale;
 
   if (!locale || !locales.includes(locale as LocaleType)) {
     locale = defaultLocale;
   }
 
-  // 정적 import로 변경 (Next.js 빌드 타임에 해결)
-  let baseMessages;
-  let withoutLayoutMessages;
-  switch (locale) {
-    case 'ko':
-      baseMessages = (await import('../messages/ko.json')).default;
-      withoutLayoutMessages = (
-        await import('../messages/without-layout-ko.json')
-      ).default;
-      break;
-    case 'en':
-      baseMessages = (await import('../messages/en.json')).default;
-      withoutLayoutMessages = (
-        await import('../messages/without-layout-en.json')
-      ).default;
-      break;
-    default:
-      notFound();
+  const loadMessages = messageLoaders[locale as LocaleType];
+
+  if (!loadMessages) {
+    notFound();
   }
 
-  // 메시지 병합
+  const { baseMessages, withoutLayoutMessages } = await loadMessages();
+
   const messages = {
     ...baseMessages,
     ...withoutLayoutMessages,

@@ -9,6 +9,7 @@ class UserMeOut(Schema):
     username: Optional[str] = None
     phone_number: Optional[str] = None
     profile_image: Optional[str] = None
+    language: str
 
 
 class UserLoginOut(Schema):

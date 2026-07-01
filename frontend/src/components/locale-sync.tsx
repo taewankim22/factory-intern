@@ -4,6 +4,7 @@ import { useEffect, useRef } from 'react';
 import { useRouter, usePathname } from '@/i18n/navigation';
 import { useLocale } from 'next-intl';
 import useAuthStore from '@/store/auth-store';
+import { normalizeLanguageCode } from '@/i18n/supported-languages';
 
 const LocaleSync = () => {
   const router = useRouter();
@@ -33,13 +34,7 @@ const LocaleSync = () => {
     }
 
     // userInfo.language를 locale로 변환 ('korean'/'english' 또는 'ko'/'en' 모두 처리)
-    const languageMap: Record<string, string> = {
-      korean: 'ko',
-      english: 'en',
-      ko: 'ko',
-      en: 'en',
-    };
-    const userLocale = languageMap[userInfo.language] || 'en';
+    const userLocale = normalizeLanguageCode(userInfo.language);
 
     // userInfo.language가 실제로 변경되었을 때만 실행
     if (previousUserLanguage.current === userInfo.language) {

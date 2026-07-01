@@ -1,0 +1,670 @@
+{
+  "login": {
+    "title": "Đăng nhập",
+    "errors": {
+      "errors": {
+        "serverConnectionFailedRetry": "Không thể kết nối với máy chủ. Vui lòng thử lại."
+      },
+      "userInfoFetchFailed": "Không thể tải thông tin người dùng.",
+      "loginFailed": "Đăng nhập thất bại. Vui lòng thử lại.",
+      "accountNotFound": "Không tìm thấy tài khoản với email đã nhập.",
+      "accountWithdrawn": "Tài khoản này đã bị hủy.",
+      "serverConnectionFailedRetry": "Không thể kết nối với máy chủ. Vui lòng thử lại."
+    },
+    "email": {
+      "placeholder": "Vui lòng nhập email.",
+      "required": "Vui lòng nhập email.",
+      "invalidFormat": "Định dạng email không hợp lệ."
+    },
+    "password": {
+      "label": "Mật khẩu",
+      "placeholder": "Vui lòng nhập mật khẩu.",
+      "required": "Vui lòng nhập mật khẩu."
+    },
+    "button": "Đăng nhập",
+    "signup": "Đăng ký",
+    "findPassword": "Tìm mật khẩu"
+  },
+  "findPassword": {
+    "email": {
+      "label": "Địa chỉ email",
+      "placeholder": "Vui lòng nhập email.",
+      "required": "Vui lòng nhập email."
+    },
+    "verificationCode": {
+      "label": "Mã xác minh",
+      "placeholder": "Vui lòng nhập mã xác minh gồm 6 chữ số."
+    },
+    "title": {
+      "resetPassword": "Đặt lại mật khẩu"
+    },
+    "subtitle": {
+      "emailVerification": "Xác minh email",
+      "setPassword": "Thiết lập mật khẩu"
+    },
+    "password": {
+      "newPassword": {
+        "label": "Mật khẩu mới",
+        "placeholder": "Vui lòng nhập mật khẩu mới.",
+        "required": "Vui lòng nhập mật khẩu mới."
+      },
+      "confirmPassword": {
+        "label": "Xác nhận mật khẩu mới",
+        "placeholder": "Vui lòng nhập lại mật khẩu mới.",
+        "required": "Vui lòng xác nhận mật khẩu mới."
+      },
+      "errors": {
+        "passwordMismatch": "Mật khẩu không khớp."
+      },
+      "buttons": {
+        "changePassword": "Đổi mật khẩu"
+      }
+    },
+    "errors": {
+      "verificationExpired": "Thời gian xác minh đã hết hạn."
+    },
+    "buttons": {
+      "sendVerification": "Xác minh email",
+      "complete": "Hoàn tất xác minh",
+      "resend": "Gửi lại"
+    }
+  },
+  "onboarding": {
+    "choosingRole": {
+      "title": "Bạn muốn bắt đầu như thế nào?",
+      "subtitle": "Đăng ký nhà máy của bạn hoặc tham gia nhà máy đã được mời để bắt đầu!",
+      "owner": {
+        "title": "Bắt đầu với vai trò chủ nhà máy",
+        "description": "Đăng ký và vận hành nhà máy của riêng bạn."
+      },
+      "employee": {
+        "title": "Bắt đầu với vai trò nhân viên",
+        "description": "Nếu bạn đã được mời vào một nhà máy, bạn sẽ được kết nối tự động."
+      }
+    },
+    "firstStep": {
+      "title": "Vui lòng nhập thông tin sản phẩm cần đăng ký.",
+      "spec": {
+        "placeholder": "VD) 100x300mmc"
+      },
+      "unit": {
+        "placeholder": "VD) EA"
+      },
+      "errors": {
+        "productListLoadFailed": "Không thể tải danh sách sản phẩm: ",
+        "productCreateFailed": "Không thể tạo sản phẩm: ",
+        "productUpdateFailed": "Không thể cập nhật sản phẩm: ",
+        "productCreateError": "Đã xảy ra lỗi khi tạo sản phẩm."
+      },
+      "buttons": {
+        "previous": "Trước"
+      }
+    },
+    "secondStep": {
+      "title": "Vui lòng thêm nguyên vật liệu cần thiết để sản xuất sản phẩm này.",
+      "validation": {
+        "materialNameRequired": "Vui lòng nhập tên nguyên vật liệu.",
+        "materialCodeRequired": "Vui lòng nhập mã nguyên vật liệu.",
+        "specRequired": "Vui lòng nhập quy cách.",
+        "unitRequired": "Vui lòng nhập đơn vị.",
+        "usageQuantityRequired": "Vui lòng nhập định mức sử dụng.",
+        "usageQuantityPositive": "Định mức sử dụng phải là số dương.",
+        "usageQuantityDecimal": "Chỉ được nhập tối đa một chữ số thập phân."
+      },
+      "errors": {
+        "productNotFound": "Không tìm thấy thông tin sản phẩm. Vui lòng quay lại và đăng ký lại sản phẩm.",
+        "assignFailed": "Không thể tạo và liên kết nguyên vật liệu: ",
+        "assignError": "Đã xảy ra lỗi khi tạo và liên kết nguyên vật liệu."
+      },
+      "toast": {
+        "duplicateCode": "Mã nguyên vật liệu này đã tồn tại.",
+        "duplicateCodeSubtext": "Vui lòng đổi sang mã nguyên vật liệu khác."
+      },
+      "placeholders": {
+        "spec": "VD) 100x300mm",
+        "unit": "VD) EA",
+        "usageQuantity": "VD) 1,000"
+      }
+    },
+    "welcome": {
+      "title": "Bạn đã sẵn sàng bắt đầu vận hành nhà máy chưa?",
+      "description": "Để bắt đầu, trước tiên bạn cần đăng ký sản phẩm và thiết bị.\nSau khi đăng ký xong, bạn có thể quản lý mọi thứ từ sản xuất đến tồn kho trong một màn hình!",
+      "errors": {
+        "factoryCreateFailed": "Không thể tạo nhà máy.",
+        "factoryCheckError": "Đã xảy ra lỗi khi kiểm tra/tạo nhà máy."
+      }
+    },
+    "thirdStep": {
+      "title": "Chào mừng đến với Factory X!",
+      "description": {
+        "part1": "Giờ đây bạn có thể dễ dàng quản lý mọi thứ từ sản xuất đến tồn kho tại một nơi.",
+        "part2": "Bạn có thể quản lý toàn bộ quy trình ở một nơi một cách dễ dàng.",
+        "part3": "Hãy bắt đầu vận hành nhà máy ngay!",
+        "part4": "Bằng cách",
+        "highlight": "đăng ký trước sản phẩm và nguyên vật liệu",
+        "part5": "mà bạn đang sử dụng,",
+        "part6": "bạn có thể sử dụng Factory X hiệu quả hơn."
+      },
+      "buttons": {
+        "start": "Bắt đầu"
+      }
+    }
+  },
+  "signup": {
+    "termsOfService": {
+      "title": "Điều khoản dịch vụ",
+      "header": {
+        "announcementDate": "Ngày thông báo",
+        "announcementDateValue": "[2025-11-04]",
+        "effectiveDate": "Ngày có hiệu lực",
+        "effectiveDateValue": "[2025-11-11] (7 ngày sau ngày thông báo)",
+        "documentVersion": "Phiên bản tài liệu",
+        "documentVersionValue": "v1.1 (Tương thích B2C/B2B·Toàn cầu·Giá trị dữ liệu·Bao gồm B2G)"
+      },
+      "article1": {
+        "title": "Điều 1 (Mục đích)",
+        "paragraph1": "Các điều khoản và điều kiện này (\"Điều khoản\") quy định việc sử dụng <strong>FactoryX</strong> và các dịch vụ liên quan (web/di động/API/tác nhân/plugin, sau đây gọi là \"Dịch vụ\") do <strong>Amplab Inc.</strong> (sau đây gọi là \"Công ty\") cung cấp, đồng thời xác lập quyền, nghĩa vụ, trách nhiệm, việc xử lý thông tin cá nhân và dữ liệu, phí và hoàn tiền, cũng như giải quyết tranh chấp giữa Công ty và <strong>Người dùng</strong> (cá nhân/hộ kinh doanh/công ty/cơ quan công)."
+      },
+      "article2": {
+        "title": "Điều 2 (Định nghĩa)",
+        "item1": "\"Người dùng\" là mọi cá nhân hoặc tổ chức (cá nhân/hộ kinh doanh/công ty/cơ quan công) truy cập Dịch vụ và được cung cấp dịch vụ theo các Điều khoản này.",
+        "item2": "\"Quản trị viên/Thành viên\" là các vai trò có quyền trong tài khoản doanh nghiệp/cơ quan.",
+        "item3": "\"Dữ liệu khách hàng\" là toàn bộ thông tin (bao gồm thông tin cá nhân/tín dụng/doanh nghiệp) và kết quả xử lý mà Người dùng tải lên/tạo/liên kết với Dịch vụ.",
+        "item4": "\"Bên xử lý phụ\" là các nhà thầu phụ được Công ty ủy thác (đám mây/IaaS, truyền gửi/thông báo, nhà cung cấp mô hình, v.v.).",
+        "item5": "\"Dịch vụ AI\" bao gồm toàn bộ AI tạo sinh/phân tích, tự động hóa, OCR/STT/thị giác, v.v.",
+        "item6": "\"Chương trình giá trị dữ liệu\" (phần thưởng/tín dụng/coin, v.v.) là hệ thống quyền lợi có thể được cung cấp để bù đắp cho việc cung cấp thống kê/thông tin chuyên sâu đã ẩn danh/giả danh.",
+        "item7": "\"B2G\" là giao dịch/cung cấp với cơ quan công/chính phủ/doanh nghiệp nhà nước, v.v.",
+        "item8": "\"Dùng thử miễn phí\" là hình thức cho phép sử dụng chức năng miễn phí trong một khoảng thời gian nhất định.",
+        "item9": "\"Workspace\" là không gian theo đơn vị tổ chức (bao gồm dự án, tài liệu, nhật ký, thanh toán, quyền hạn).",
+        "item10": "\"Dịch vụ API\" là quyền truy cập theo chương trình thông qua OpenAPI của Công ty."
+      },
+      "article3": {
+        "title": "Điều 3 (Hiệu lực·Sửa đổi·Thông báo)",
+        "item1": "Các Điều khoản này có hiệu lực khi Người dùng đồng ý với điều khoản trên web/app và việc đăng ký thành viên được chấp thuận.",
+        "item2": "Công ty đăng các Điều khoản trên màn hình đầu của dịch vụ và trung tâm chính sách.",
+        "item3": "Khi sửa đổi, Công ty sẽ thông báo <strong>trước 7 ngày</strong>, nêu rõ ngày có hiệu lực và lý do sửa đổi; đối với thay đổi bất lợi cho Người dùng, Công ty sẽ thông báo <strong>trước 30 ngày</strong>.",
+        "item4": "Nếu không có từ chối rõ ràng cho đến ngày có hiệu lực sau khi thông báo, Người dùng được xem là đã đồng ý. Người dùng có thể chấm dứt nếu không đồng ý."
+      },
+      "article4": {
+        "title": "Điều 4 (Điều khoản·Chính sách riêng)",
+        "item1": "Chính sách quyền riêng tư, Chính sách bảo mật, Điều khoản API, Danh sách công khai bên xử lý phụ, Chính sách mức dịch vụ (SLA, chỉ áp dụng gói trả phí), Chính sách Chương trình giá trị dữ liệu, Chính sách nhận thông tin marketing, v.v. sẽ được áp dụng.",
+        "item2": "Trong trường hợp mâu thuẫn, <strong>điều khoản riêng/hợp đồng bằng văn bản</strong> sẽ được ưu tiên hơn các Điều khoản này."
+      },
+      "article5": {
+        "title": "Điều 5 (Đăng ký·Tư cách·Bảo mật tài khoản)",
+        "item1": "Việc đăng ký được thực hiện theo thủ tục do Công ty quy định (email/mạng xã hội/điện thoại di động/xác thực hai yếu tố, v.v.).",
+        "item2": "Người chưa thành niên cần có sự đồng ý của người đại diện theo pháp luật.",
+        "item3": "Người dùng chịu trách nhiệm quản lý tài khoản và mật khẩu, đồng thời bị cấm chia sẻ với bên thứ ba (cấm chia sẻ tài khoản kể cả trong cùng một pháp nhân)."
+      },
+      "article6": {
+        "title": "Điều 6 (Nội dung dịch vụ)",
+        "item1Part1": "Cung cấp các chức năng ",
+        "item1Strong": "tự động thu thập (camera/CCTV/cảm biến/đồng hồ thông minh/OCR/STT, v.v.) → chuẩn hóa → phân tích AI → hỗ trợ ra quyết định quản trị tập trung vào lợi nhuận",
+        "item1Part2": " cho dữ liệu hiện trường nhà máy.",
+        "item2": "Kiến trúc MES/ERP dạng mô-đun cho phép chỉ chọn và kết hợp các chức năng cần thiết, sử dụng trên PC/máy tính bảng/di động dựa trên đám mây.",
+        "item3": "Có thể bao gồm API, tích hợp bên thứ ba, tác nhân/plugin, dashboard, tài liệu/hóa đơn thuế điện tử/quyết toán, nhật ký/bản ghi kiểm toán, v.v."
+      },
+      "article7": {
+        "title": "Điều 7 (Dùng thử miễn phí·Beta)",
+        "item1": "Dùng thử miễn phí và dịch vụ beta có thể được cung cấp/ngừng theo quyết định của Công ty; việc chuyển giao/bảo toàn/tính khả dụng của dữ liệu không được bảo đảm.",
+        "item2Part1": "Các tính năng beta có thể thường xuyên phát sinh lỗi/thay đổi và không thuộc phạm vi ",
+        "item2Strong": "SLA·bồi thường",
+        "item2Part2": "."
+      },
+      "article8": {
+        "title": "Điều 8 (Phí·Thanh toán·Hoàn tiền)",
+        "item1": "Các gói giá (tháng/năm, theo người dùng/theo mức sử dụng), điểm API, dung lượng lưu trữ bổ sung, v.v.; giá/phương thức thanh toán/thuế/tự động gia hạn tuân theo <strong>Chính sách giá</strong>.",
+        "item2": "Việc hủy đăng ký/hoàn tiền tuân theo pháp luật liên quan và <strong>Chính sách hoàn tiền</strong> (bao gồm quy định riêng cho thanh toán định kỳ/giảm giá năm/điểm API).",
+        "item3": "Khi không thanh toán, sau các lần thử thanh toán lại, dịch vụ có thể bị tạm ngừng/chấm dứt/xóa dữ liệu (sau khi thông báo).",
+        "item4": "Đối với B2G/Enterprise, <strong>điều kiện hợp đồng riêng</strong> sẽ được ưu tiên."
+      },
+      "article9": {
+        "title": "Điều 9 (Lưu trữ dữ liệu·Bảo mật·Tính khả dụng)",
+        "item1": "Dữ liệu khách hàng được lưu trữ trên hạ tầng đám mây, và <strong>Region</strong> tuân theo chính sách/hợp đồng.",
+        "item2": "Công ty áp dụng các biện pháp bảo vệ kỹ thuật và quản lý theo tiêu chuẩn ngành, đồng thời công khai/cập nhật <strong>Danh sách bên xử lý phụ</strong>.",
+        "item3": "Tính khả dụng chỉ được nêu trong SLA đối với người dùng trả phí, bao gồm <strong>mục tiêu khả dụng hằng tháng (ví dụ: 99,9%)</strong> và tiêu chí bồi hoàn tín dụng.",
+        "item4": "Dịch vụ có thể bị tạm ngừng vì lý do bất khả kháng như bảo trì định kỳ/sự cố/bất khả kháng, kèm thông báo trước hoặc sau."
+      },
+      "article10": {
+        "title": "Điều 10 (Bảo vệ thông tin cá nhân và thông tin tín dụng/doanh nghiệp)",
+        "item1": "Tuân thủ pháp luật liên quan (PIPA, Đạo luật Thông tin tín dụng, v.v.) và <strong>Chính sách quyền riêng tư</strong>.",
+        "item2": "Người dùng phải bảo đảm có thẩm quyền hợp pháp và đã thông báo khi nhập thông tin cá nhân của bên thứ ba.",
+        "item3": "Việc thực hiện quyền của chủ thể dữ liệu (truy cập/chỉnh sửa/xóa/tạm ngừng xử lý/từ chối nhận, v.v.) tuân theo chính sách."
+      },
+      "article11": {
+        "title": "Điều 11 (Xử lý dữ liệu·Huấn luyện AI·Nhật ký)",
+        "item1": "Công ty có thể xử lý Dữ liệu khách hàng trong phạm vi các mục đích: <strong>cung cấp·duy trì·cải thiện·bảo mật·hỗ trợ khách hàng·lập hóa đơn/quyết toán·phát triển tính năng mới·thống kê/nghiên cứu</strong>.",
+        "item2": "<strong>Huấn luyện mô hình AI</strong> chỉ sử dụng <strong>dữ liệu đã được ẩn danh/giả danh</strong> và bảo đảm <strong>không thể nhận dạng cá nhân hoặc công ty cụ thể</strong>.",
+        "item3": "Khi Người dùng cho phép rõ ràng (nút phản hồi, chương trình opt-in, v.v.), một phần mẫu đầu vào/đầu ra có thể được xem xét giới hạn cho mục đích cải thiện mô hình.",
+        "item4": "Lịch sử truy cập và xử lý được lưu dưới dạng <strong>nhật ký kiểm toán</strong> (thời hạn lưu giữ theo chính sách/hợp đồng)."
+      },
+      "article12": {
+        "title": "Điều 12 (Chương trình giá trị dữ liệu·Giao dịch dữ liệu)",
+        "item1": "Công ty có thể vận hành <strong>Chương trình giá trị dữ liệu</strong>, và việc tham gia được tiến hành sau khi có thông báo và đồng ý riêng (bồi hoàn: tín dụng/coin/hiện vật, v.v.).",
+        "item2": "Việc cung cấp insight/báo cáo B2B/B2G chỉ được thực hiện với <strong>xử lý ẩn danh/giả danh</strong>. <strong>Về nguyên tắc, cấm cung cấp dữ liệu thô</strong>, và ngoại lệ cần có hợp đồng/sự đồng ý/cơ sở pháp lý.",
+        "item3": "Trách nhiệm xử lý thuế và kế toán đối với phần thưởng tuân theo chính sách."
+      },
+      "article13": {
+        "title": "Điều 13 (Sử dụng hợp lý dịch vụ AI·Lưu ý về kết quả đầu ra)",
+        "item1": "<strong>Chính sách sử dụng hợp lý</strong>: Có thể yêu cầu hạn chế/chặn tạm thời/nâng cấp gói giá đối với lệnh gọi quá mức/lạm dụng tự động hóa/tải hệ thống; vi phạm lặp lại có thể bị hạn chế vĩnh viễn.",
+        "item2": "Người dùng cần lưu ý khả năng kết quả không duy nhất/ảo giác, và <strong>các quyết định quan trọng cần được xác minh riêng</strong>. Công ty không bảo đảm tính chính xác/phù hợp/không xâm phạm."
+      },
+      "article14": {
+        "title": "Điều 14 (Hành vi bị cấm)",
+        "item1": "Cấm vi phạm pháp luật/điều khoản, xâm phạm quyền của người khác, đảo ngược kỹ thuật/scraping/crawling trái phép, chia sẻ/chuyển nhượng tài khoản, phát tán spam/mã độc, lạm dụng để xây dựng mô hình/cơ sở dữ liệu cạnh tranh, xử lý hàng loạt tự động trái phép, v.v.",
+        "item2": "Vi phạm có thể dẫn đến cảnh báo/tạm ngừng/chấm dứt/hành động pháp lý."
+      },
+      "article15": {
+        "title": "Điều 15 (Quyền sở hữu trí tuệ·Giấy phép·Phản hồi)",
+        "item1": "Quyền sở hữu trí tuệ đối với Dịch vụ và tài liệu được cung cấp thuộc về Công ty.",
+        "item2": "Quyền đối với Dữ liệu khách hàng thuộc về Người dùng, nhưng việc <strong>sử dụng·xử lý giả danh/ẩn danh</strong> được cho phép trong phạm vi các Điều khoản và chính sách này.",
+        "item3": "Các đề xuất/phản hồi do Người dùng cung cấp trao cho Công ty <strong>giấy phép toàn cầu miễn phí bản quyền</strong>.",
+        "item4": "<strong>Sử dụng làm tham chiếu</strong>: Công ty có thể hiển thị tên/logo công ty của Người dùng làm tham chiếu và sẽ dừng nếu Người dùng từ chối."
+      },
+      "article16": {
+        "title": "Điều 16 (Bên thứ ba·API·Tích hợp)",
+        "item1": "Khi tích hợp dịch vụ/phần cứng/API mở bên ngoài, Người dùng cũng phải tuân thủ điều khoản/chính sách của nhà cung cấp liên quan.",
+        "item2": "Công ty không chịu trách nhiệm đối với thiệt hại do lỗi/thay đổi của bên thứ ba gây ra (trừ trường hợp có hợp đồng riêng).",
+        "item3": "Khóa API/khóa bí mật được quản lý dưới trách nhiệm của Người dùng."
+      },
+      "article17": {
+        "title": "Điều 17 (Điều khoản đặc biệt B2G)",
+        "item1": "Đối với giao dịch B2G, <strong>hợp đồng riêng</strong> được ưu tiên về cấp độ bảo mật, lưu trữ/xuất dữ liệu, giám sát/kiểm toán, tính khả dụng, bàn giao/kiểm tra, chính sách của bên đặt hàng, v.v.",
+        "item2": "Hợp tác với <strong>chứng nhận bảo mật/kiểm soát vật lý/nộp dữ liệu</strong> theo yêu cầu của pháp luật/chính sách."
+      },
+      "article18": {
+        "title": "Điều 18 (Nhận thông tin quảng cáo)",
+        "item1": "Người dùng có thể đồng ý nhận <strong>thông tin quảng cáo vì mục đích lợi nhuận</strong> khi đồng ý với điều khoản/chính sách quyền riêng tư.",
+        "item2": "Có thể từ chối nhận bất cứ lúc nào (không ảnh hưởng đến các thông tin đã gửi trước khi rút lại)."
+      },
+      "article19": {
+        "title": "Điều 19 (Chấm dứt hợp đồng·Rút tư cách thành viên·Bảo quản/Hủy dữ liệu)",
+        "item1": "Người dùng có thể chấm dứt/rút tư cách thành viên bất cứ lúc nào.",
+        "item2": "Khi chấm dứt, dữ liệu sẽ được <strong>hủy không chậm trễ</strong> ngoại trừ nghĩa vụ lưu giữ theo pháp luật/chính sách liên quan.",
+        "item3": "Đối với Enterprise/B2G, quy định xuất/lưu giữ/hủy dữ liệu trong hợp đồng được ưu tiên áp dụng."
+      },
+      "article20": {
+        "title": "Điều 20 (Từ chối bảo đảm)",
+        "item1": "Dịch vụ được cung cấp \"nguyên trạng\". Công ty không đưa ra bảo đảm ngụ ý về tính phù hợp cho mục đích cụ thể, không xâm phạm, tính khả dụng không gián đoạn, v.v. (trừ phạm vi được nêu trong SLA trả phí).",
+        "item2": "Các tính năng beta/miễn phí không thuộc đối tượng bồi thường."
+      },
+      "article21": {
+        "title": "Điều 21 (Bồi thường thiệt hại·Giới hạn trách nhiệm·Miễn trừ)",
+        "item1": "Ngoại trừ <strong>cố ý hoặc sơ suất nghiêm trọng</strong> của Công ty, Công ty không chịu trách nhiệm đối với thiệt hại gián tiếp/đặc biệt/hệ quả, lợi nhuận bị mất hoặc mất dữ liệu.",
+        "item2": "Đối với người dùng trả phí, tổng trách nhiệm của Công ty được giới hạn ở <strong>mức phí sử dụng thực tế đã thanh toán trong 12 tháng gần nhất</strong> (trừ hợp đồng riêng).",
+        "item3": "Các sự kiện bất khả kháng như thiên tai/chiến tranh/mất điện/sự cố nhà mạng viễn thông/sự cố đám mây/IaaS được miễn trừ.",
+        "item4": "Nếu phát sinh tranh chấp với bên thứ ba do vi phạm/sơ suất của Người dùng, Người dùng phải miễn trừ trách nhiệm cho Công ty và bồi thường thiệt hại."
+      },
+      "article22": {
+        "title": "Điều 22 (Giải quyết tranh chấp·Luật điều chỉnh·Thẩm quyền)",
+        "item1": "Các Điều khoản này được điều chỉnh bởi <strong>pháp luật Đại Hàn Dân Quốc</strong>.",
+        "item2": "Tranh chấp thuộc thẩm quyền riêng của <strong>Tòa án Quận Trung tâm Seoul</strong> với tư cách tòa sơ thẩm.",
+        "item3": "Đối với tranh chấp với Người dùng cư trú ở nước ngoài, <strong>Trọng tài quốc tế KCAB</strong> có thể được lựa chọn theo thỏa thuận của các bên (Seoul, quy tắc trọng tài, tiếng Hàn hoặc tiếng Anh)."
+      },
+      "article23": {
+        "title": "Điều 23 (Xuất khẩu·Trừng phạt·Chống tham nhũng)",
+        "item1": "Người dùng phải tuân thủ pháp luật liên quan như kiểm soát xuất khẩu/trừng phạt (ví dụ: EAR, OFAC của Hoa Kỳ) và chống tham nhũng (ví dụ: FCPA).",
+        "item2": "Cấm cung cấp/sử dụng cho cá nhân/quốc gia thuộc diện trừng phạt/cấm vận."
+      },
+      "article24": {
+        "title": "Điều 24 (Ngôn ngữ)",
+        "item1": "Thông báo/thông tin của Công ty được thực hiện bằng tiếng Hàn. Bản dịch tiếng Anh có thể được cung cấp để thuận tiện, và <strong>nếu có khác biệt, bản tiếng Hàn được ưu tiên</strong>.",
+        "item2": "Người dùng ở nước ngoài chỉ có thể chọn tiếng Hàn/tiếng Anh khi trao đổi với Công ty."
+      },
+      "supplementary": {
+        "title": "Điều khoản bổ sung",
+        "item1": "Các Điều khoản này có hiệu lực sau 7 ngày kể từ ngày thông báo.",
+        "item2": "Lịch sử thay đổi so với các phiên bản trước được đăng tại Trung tâm chính sách."
+      }
+    },
+    "marketingInfo": {
+      "title": "Đồng ý thu thập thông tin marketing và nhận thông tin quảng cáo",
+      "section1": {
+        "title": "1. Mục đích thu thập và sử dụng",
+        "description": "Công ty có thể tùy chọn sử dụng thông tin cá nhân của người dùng cho các mục đích sau.",
+        "item1": "Tin tức liên quan đến dịch vụ, sản phẩm mới/tính năng mới/sự kiện/khuyến mãi",
+        "item2": "Bản tin, webinar, xu hướng ngành và báo cáo",
+        "item3": "Gửi nội dung và quảng cáo được cá nhân hóa, phân tích thống kê sử dụng",
+        "note": "Đây là mục tùy chọn; việc không đồng ý không làm hạn chế việc sử dụng dịch vụ."
+      },
+      "section2": {
+        "title": "2. Hạng mục được thu thập và sử dụng",
+        "item1": "Tên, chức danh, tên công ty",
+        "item2": "Địa chỉ email, số điện thoại di động",
+        "item3": "Lịch sử sử dụng dịch vụ, nhật ký truy cập, cookie (chỉ cho mục đích phân tích marketing)"
+      },
+      "section3": {
+        "title": "3. Thời hạn lưu giữ và sử dụng",
+        "item1": "Được lưu giữ và sử dụng trong 2 năm kể từ ngày đồng ý hoặc cho đến khi người dùng từ chối nhận.",
+        "item2": "Khi từ chối nhận hoặc rút lại đồng ý, thông tin liên quan sẽ được xóa ngay và không được gửi về sau."
+      },
+      "section4": {
+        "title": "4. Cách từ chối nhận",
+        "item1": "Nhấp nút \"Hủy đăng ký\" ở cuối email",
+        "item2": "Hoặc [Trang của tôi → Cài đặt thông báo → Từ chối nhận thông tin marketing]",
+        "item3": "Hoặc yêu cầu qua email (ceo@amplab.us)",
+        "note": "Ngay cả sau khi từ chối nhận, các thông báo bắt buộc như thông báo giao dịch/hợp đồng, thanh toán/bảo mật/thay đổi chính sách vẫn có thể được gửi."
+      },
+      "section5": {
+        "title": "5. Không cung cấp cho bên thứ ba",
+        "description": "Công ty không cung cấp thông tin cá nhân cho bên thứ ba nhằm gửi thông tin quảng cáo nếu không có sự đồng ý trước của người dùng."
+      },
+      "section6": {
+        "title": "6. Rút lại đồng ý",
+        "description": "Người dùng có thể rút lại đồng ý bất cứ lúc nào thông qua thông tin liên hệ nêu trên; việc này không ảnh hưởng đến lịch sử gửi trước khi rút lại."
+      }
+    },
+    "title": "Đăng ký",
+    "steps": {
+      "emailVerification": "Xác minh email",
+      "passwordSetup": "Thiết lập mật khẩu"
+    },
+    "links": {
+      "login": "Đăng nhập",
+      "findPassword": "Tìm mật khẩu"
+    },
+    "emailStep": {
+      "email": {
+        "label": "Địa chỉ email",
+        "placeholder": "Vui lòng nhập email.",
+        "required": "Vui lòng nhập email.",
+        "invalidFormat": "Định dạng email không hợp lệ."
+      },
+      "verificationCode": {
+        "label": "Mã xác minh",
+        "placeholder": "Vui lòng nhập mã xác minh gồm 6 chữ số được gửi đến email của bạn."
+      },
+      "errors": {
+        "verificationExpired": "Thời gian xác minh đã hết hạn. Vui lòng yêu cầu xác minh lại.",
+        "sendFailed": "Không thể gửi mã xác minh email."
+      },
+      "buttons": {
+        "resend": "Gửi lại",
+        "complete": "Hoàn tất xác minh",
+        "sendVerification": "Xác minh email"
+      }
+    },
+    "agreeArea": {
+      "agreeAll": "Đồng ý tất cả",
+      "termsOfService": {
+        "label": "Điều khoản dịch vụ (Bắt buộc)",
+        "viewButton": "Xem chính sách"
+      },
+      "privacyPolicy": {
+        "label": "Chính sách quyền riêng tư (Bắt buộc)",
+        "viewButton": "Xem chính sách"
+      },
+      "marketingAgreement": {
+        "label": "Đồng ý nhận thông tin marketing (Tùy chọn)",
+        "viewButton": "Xem chính sách"
+      }
+    },
+    "privacyPolicy": {
+      "title": "Chính sách quyền riêng tư",
+      "header": {
+        "effectiveDate": "Ngày có hiệu lực",
+        "effectiveDateValue": "2025-11-20",
+        "firstPublishedDate": "Ngày công bố đầu tiên",
+        "firstPublishedDateValue": "[2025-11-12]",
+        "documentVersion": "Phiên bản tài liệu",
+        "documentVersionValue": "v1.0 (song ngữ KOR / ENG)",
+        "companyName": "Tên công ty",
+        "companyNameValue": "Amplab Inc. (Công ty Amplab)",
+        "businessRegistrationNumber": "Mã số đăng ký kinh doanh",
+        "businessRegistrationNumberValue": "825-86-03341",
+        "address": "Địa chỉ",
+        "addressValue": "[Thành phố tự trị đặc biệt Sejong, Dajeongjungang-ro 20, Phòng 112]",
+        "contact": "Liên hệ",
+        "contactValue": "0502-6823-5354",
+        "email": "Địa chỉ email",
+        "emailValue": "ceo@amplab.us",
+        "privacyOfficer": "Người phụ trách bảo vệ thông tin cá nhân",
+        "privacyOfficerValue": "Jinyoung Kim (Giám đốc dữ liệu, CDO)"
+      },
+      "article1": {
+        "title": "Điều 1 (Quy định chung và phạm vi áp dụng)",
+        "paragraph1": "Chính sách quyền riêng tư này áp dụng cho",
+        "factoryX": "FactoryX",
+        "paragraph1Continued": "và toàn bộ dịch vụ liên quan (web, di động, API, đám mây, tác nhân trên thiết bị, v.v.) do Amplab Inc. (sau đây gọi là \"Công ty\") cung cấp.",
+        "paragraph2": "Công ty tuân thủ các luật và quy định liên quan như Đạo luật Bảo vệ thông tin cá nhân và nỗ lực bảo vệ an toàn thông tin cá nhân của người dùng."
+      },
+      "article2": {
+        "title": "Điều 2 (Hạng mục thông tin cá nhân được xử lý và phương thức thu thập)",
+        "section1Title": "1. Kênh thu thập",
+        "section1Item1": "Đăng ký dịch vụ, thanh toán trả phí và phát hành hóa đơn thuế",
+        "section1Item2": "Đăng ký tài khoản cho khách hàng (công ty/hộ kinh doanh), nhập thông tin người phụ trách",
+        "section1Item3": "Tích hợp đám mây, nhập dashboard, gọi API và tự động tạo nhật ký",
+        "section1Item4": "Yêu cầu hỗ trợ khách hàng, email, khảo sát và đồng ý nhận marketing, v.v.",
+        "section2Title": "2. Hạng mục xử lý",
+        "section2Item1": "(Bắt buộc) Tên, chức danh, email, số điện thoại di động, tên công ty, mã số đăng ký kinh doanh, ID tài khoản, mật khẩu",
+        "section2Item2": "(Tùy chọn) Bộ phận, vị trí, thông tin thanh toán (tên công ty thẻ/địa chỉ thanh toán, v.v.), nội dung yêu cầu hỗ trợ, thông tin nhật ký/thiết bị (IP, trình duyệt, lịch sử truy cập)",
+        "section2Item3": "(Hệ thống thu thập) Dữ liệu đầu vào AI·OCR·STT, metadata tài liệu/tệp, lịch sử gọi API, nhật ký lỗi",
+        "section2Item4": "Không thu thập thông tin nhạy cảm",
+        "section2Item4Continued": ", và dữ liệu video/âm thanh chỉ được sử dụng như dữ liệu sản xuất nội bộ của doanh nghiệp."
+      },
+      "article3": {
+        "title": "Điều 3 (Mục đích xử lý thông tin cá nhân)",
+        "paragraph": "Công ty xử lý thông tin đã thu thập cho các mục đích sau:",
+        "item1": "Thực hiện hợp đồng và cung cấp dịch vụ – quản lý tài khoản, xác thực, cấu hình dashboard tùy chỉnh",
+        "item2": "Quản lý tính phí và thanh toán – phát hành hóa đơn thuế, quyết toán, xử lý hoàn tiền",
+        "item3": "Bảo trì dịch vụ và nâng cao chất lượng – xử lý sự cố, phân tích nhật ký lỗi, thống kê R&D",
+        "item4": "Bảo mật và kiểm soát truy cập – phát hiện bất thường, xác thực, bảo vệ tài khoản",
+        "item5": "Hỗ trợ và tư vấn khách hàng – trả lời yêu cầu, gửi thông báo",
+        "item6": "Cung cấp báo cáo B2B·B2G – phân tích dữ liệu doanh nghiệp và insight dựa trên xử lý giả danh",
+        "item7": "Thông báo marketing và sự kiện (tùy chọn) – quảng bá dịch vụ mới/khuyến mãi (có thể từ chối nhận bất cứ lúc nào)"
+      },
+      "article4": {
+        "title": "Điều 4 (Thời hạn lưu giữ và sử dụng thông tin cá nhân)",
+        "paragraph1": "Về nguyên tắc, thông tin cá nhân được hủy không chậm trễ khi việc sử dụng dịch vụ kết thúc hoặc thành viên rút khỏi dịch vụ.",
+        "paragraph2": "Tuy nhiên, các hạng mục sau được lưu giữ ngoại lệ theo pháp luật hoặc chính sách nội bộ.",
+        "table": {
+          "header": {
+            "item": "Hạng mục",
+            "basis": "Cơ sở lưu giữ",
+            "period": "Thời hạn lưu giữ"
+          },
+          "row1": {
+            "item": "Hồ sơ hợp đồng và thanh toán",
+            "basis": "Đạo luật Thương mại điện tử",
+            "period": "5 năm"
+          },
+          "row2": {
+            "item": "Hóa đơn thuế, tài liệu kế toán",
+            "basis": "Luật Khung về Thuế quốc gia",
+            "period": "5 năm"
+          },
+          "row3": {
+            "item": "Nhật ký truy cập, IP, v.v.",
+            "basis": "Đạo luật Bảo vệ bí mật thông tin liên lạc",
+            "period": "3 tháng"
+          },
+          "row4": {
+            "item": "Bản sao lưu hệ thống",
+            "basis": "Mục đích ổn định dịch vụ",
+            "period": "Tự động xóa sau 90 ngày"
+          }
+        }
+      },
+      "article5": {
+        "title": "Điều 5 (Cung cấp cho bên thứ ba và ủy thác xử lý thông tin cá nhân)",
+        "paragraph1": "Về nguyên tắc, Công ty không cung cấp thông tin cá nhân cho bên thứ ba nếu không có sự đồng ý của người dùng.",
+        "paragraph2": "Tuy nhiên, để vận hành dịch vụ, Công ty thực hiện",
+        "processing": "ủy thác xử lý",
+        "paragraph2Continued": "như sau.",
+        "paragraph3": "Khi chuyển ra nước ngoài, Công ty áp dụng các biện pháp bảo vệ theo Điều khoản hợp đồng tiêu chuẩn của EU (SCC).",
+        "table": {
+          "header": {
+            "trustee": "Bên nhận ủy thác",
+            "task": "Công việc được ủy thác",
+            "country": "Quốc gia chuyển giao",
+            "retentionPeriod": "Thời hạn lưu giữ",
+            "protection": "Biện pháp bảo vệ"
+          },
+          "row1": {
+            "trustee": "Amazon Web Services (AWS)",
+            "task": "Vận hành hạ tầng đám mây (IaaS)",
+            "country": "Khu vực Singapore/Seoul",
+            "retentionPeriod": "Trong thời hạn hợp đồng",
+            "protection": "Truyền mã hóa dựa trên SCC"
+          },
+          "row2": {
+            "trustee": "Google Cloud / Firebase",
+            "task": "Nhật ký lỗi, xác thực, phân tích",
+            "country": "Hoa Kỳ/Singapore",
+            "retentionPeriod": "Trong thời hạn hợp đồng",
+            "protection": "Mã hóa dữ liệu"
+          },
+          "row3": {
+            "trustee": "SendGrid / Mailgun",
+            "task": "Gửi email thông báo",
+            "country": "Hoa Kỳ",
+            "retentionPeriod": "30 ngày sau khi gửi",
+            "protection": "Truyền qua SSL/TLS"
+          },
+          "row4": {
+            "trustee": "Stripe / Bootpay, v.v.",
+            "task": "Cổng thanh toán (PG)",
+            "country": "Trong nước/Nước ngoài",
+            "retentionPeriod": "5 năm",
+            "protection": "Tuân thủ tiêu chuẩn bảo mật thanh toán"
+          },
+          "row5": {
+            "trustee": "Intercom / Slack",
+            "task": "Hỗ trợ khách hàng/giao tiếp",
+            "country": "Hoa Kỳ",
+            "retentionPeriod": "Trong thời hạn hợp đồng",
+            "protection": "Áp dụng kiểm soát truy cập"
+          }
+        }
+      },
+      "article6": {
+        "title": "Điều 6 (Quyền của người dùng và phương thức thực hiện)",
+        "paragraph1": "Người dùng có thể yêu cầu",
+        "rights": "truy cập, chỉnh sửa, xóa, tạm ngừng xử lý và từ chối nhận",
+        "paragraph1Continued": "đối với thông tin cá nhân của mình bất cứ lúc nào. Người dùng có thể yêu cầu từ chối nhận.",
+        "paragraph2": "Khi yêu cầu qua email(",
+        "emailLink": "ceo@amplab.us",
+        "paragraph2Continued": "), yêu cầu sẽ được xử lý",
+        "processingTime": "không chậm trễ, trong vòng 10 ngày làm việc",
+        "paragraph2Continued2": ".",
+        "paragraph3": "Đối với cư dân EU/EEA và California, các quyền theo GDPR và CPRA cũng được bảo đảm bổ sung.",
+        "item1": "Quyền truy cập và chuyển dữ liệu (Điều 20), quyền phản đối ra quyết định tự động (Điều 22), quyền xóa dữ liệu (Điều 17)",
+        "item2": "Quyền Do Not Sell / Share và cung cấp liên kết Opt-out"
+      },
+      "article7": {
+        "title": "Điều 7 (Vận hành cookie và nhật ký)",
+        "paragraph1": "Dịch vụ sử dụng cookie thiết yếu để duy trì phiên đăng nhập và phân tích.",
+        "paragraph2": "Cookie cho mục đích marketing chỉ được lưu sau khi có sự đồng ý trước và có thể bị từ chối trong cài đặt trình duyệt.",
+        "paragraph3": "Dữ liệu nhật ký (IP, thời gian truy cập, loại trình duyệt, v.v.) chỉ được lưu cho mục đích bảo mật và thống kê."
+      },
+      "article8": {
+        "title": "Điều 8 (Quy trình và phương thức hủy thông tin cá nhân)",
+        "paragraph1": "Thông tin cá nhân được hủy không chậm trễ sau khi mục đích thu thập đạt được hoặc thời hạn lưu giữ hết hạn.",
+        "paragraph2": "Tệp điện tử được xóa vĩnh viễn theo cách không thể khôi phục, còn tài liệu in được cắt hủy hoặc tiêu hủy.",
+        "paragraph3": "Dữ liệu sao lưu tự động được xóa tuần tự theo chu kỳ 90 ngày."
+      },
+      "article9": {
+        "title": "Điều 9 (Biện pháp bảo đảm an toàn thông tin cá nhân)",
+        "paragraph": "Công ty thực hiện các biện pháp kỹ thuật, quản lý và vật lý sau:",
+        "item1": "Biện pháp kỹ thuật",
+        "item1Description": ": mã hóa AES-256, truyền SSL/TLS, vận hành firewall·IDS/IPS, kiểm soát truy cập",
+        "item2": "Biện pháp quản lý",
+        "item2Description": ": nguyên tắc quyền tối thiểu, đào tạo bảo mật định kỳ, kiểm tra lỗ hổng hằng năm",
+        "item3": "Biện pháp vật lý",
+        "item3Description": ": kiểm soát truy cập phòng máy chủ, quản lý CCTV, quản lý ra vào bảo mật",
+        "item4": "Ứng phó sự cố xâm phạm",
+        "item4Description": ": cô lập ngay khi phát hiện dấu hiệu bất thường → báo cáo DPO → thông báo trong 72 giờ (tuân thủ GDPR)"
+      },
+      "article10": {
+        "title": "Điều 10 (Bảo vệ thông tin cá nhân của trẻ em)",
+        "paragraph1": "FactoryX không cung cấp dịch vụ cho trẻ em dưới 14 tuổi.",
+        "paragraph2": "Khi xác nhận, việc hạn chế sử dụng và xóa thông tin cá nhân sẽ được thực hiện ngay."
+      },
+      "article11": {
+        "title": "Điều 11 (Ra quyết định tự động và lập hồ sơ)",
+        "paragraph1": "Các mô hình AI dùng cho thống kê và đề xuất dựa trên dữ liệu vận hành doanh nghiệp,",
+        "noPersonalDecision": "và không ảnh hưởng đến quyết định ở cấp cá nhân.",
+        "paragraph2": "Người dùng có thể yêu cầu giải thích và thực hiện quyền phản đối đối với kết quả mô hình (phản hồi khi yêu cầu qua email)."
+      },
+      "article12": {
+        "title": "Điều 12 (Chuyển ra nước ngoài và khu vực dữ liệu)",
+        "paragraph1": "Kho lưu trữ dữ liệu chính đặt tại",
+        "awsRegions": "các khu vực AWS Seoul và Singapore",
+        "paragraph1Continued": ".",
+        "paragraph2": "Khi chuyển ra nước ngoài, Công ty áp dụng Điều khoản hợp đồng tiêu chuẩn (SCC) và các biện pháp bảo vệ bổ sung (mã hóa/kiểm soát truy cập)."
+      },
+      "article13": {
+        "title": "Điều 13 (Người phụ trách quyền riêng tư và thông tin liên hệ)",
+        "dpo": "Người phụ trách quyền riêng tư (DPO)",
+        "dpoValue": ": Jinyoung Kim / CDO (Giám đốc dữ liệu)",
+        "contact": "Liên hệ",
+        "contactValue": ": 0502-6823-5354 /",
+        "emailLink": "ceo@amplab.us",
+        "address": "Địa chỉ",
+        "addressValue": ": [Địa chỉ trụ sở sẽ được điền]",
+        "paragraph": "Trung tâm báo cáo xâm phạm thông tin cá nhân(",
+        "kisaLink": "privacy.kisa.or.kr",
+        "paragraphContinued": "), có thể báo cáo cho các cơ quan bên ngoài như Viện Kiểm sát Tối cao và Cơ quan Cảnh sát Quốc gia"
+      },
+      "article14": {
+        "title": "Điều 14 (Nghĩa vụ thông báo và ngày có hiệu lực)",
+        "paragraph1": "Chính sách này có hiệu lực từ ngày 20 tháng 11 năm 2025.",
+        "paragraph2": "Khi nội dung thay đổi, việc thông báo được thực hiện qua **thông báo trên website và thông báo email (trước 30 ngày)**.",
+        "paragraph3": "Chính sách này dựa trên bản tiếng Hàn, và bản dịch tiếng Anh chỉ dùng để tham khảo."
+      },
+      "supplementary": {
+        "title": "Điều khoản bổ sung",
+        "item1": "Các điều khoản này có hiệu lực sau 7 ngày kể từ ngày thông báo.",
+        "item2": "Lịch sử thay đổi so với các phiên bản trước được đăng tại Trung tâm chính sách."
+      }
+    },
+    "passwordStep": {
+      "password": {
+        "label": "Mật khẩu",
+        "placeholder": "Vui lòng nhập mật khẩu.",
+        "required": "Vui lòng nhập mật khẩu.",
+        "length": "Mật khẩu phải có từ 8 đến 20 ký tự.",
+        "uppercase": "Phải bao gồm chữ cái in hoa tiếng Anh (A-Z).",
+        "lowercase": "Phải bao gồm chữ cái thường tiếng Anh (a-z).",
+        "number": "Phải bao gồm số (0-9).",
+        "consecutive": "Không được dùng chữ cái hoặc số liên tiếp."
+      },
+      "passwordConfirm": {
+        "label": "Xác nhận mật khẩu",
+        "placeholder": "Vui lòng nhập lại mật khẩu.",
+        "required": "Vui lòng nhập xác nhận mật khẩu.",
+        "mismatch": "Mật khẩu không khớp."
+      },
+      "buttons": {
+        "complete": "Hoàn tất đăng ký"
+      }
+    }
+  },
+  "billing": {
+    "loading": {
+      "processing": "Đang xử lý thanh toán",
+      "registering": "Đang đăng ký thẻ"
+    },
+    "success": {
+      "subscriptionStarted": "Gói đăng ký đã bắt đầu",
+      "cardRegistered": "Đăng ký thẻ hoàn tất"
+    },
+    "error": {
+      "paymentFailed": "Thanh toán thất bại",
+      "cardRegistrationFailed": "Đăng ký thẻ thất bại"
+    },
+    "messages": {
+      "subscriptionStarted": "Gói đăng ký đã bắt đầu.",
+      "cardRegistrationCompleted": "Đăng ký thẻ đã hoàn tất."
+    },
+    "errors": {
+      "paymentInfoLoadFailed": "Không thể tải thông tin thanh toán. Vui lòng thử lại.",
+      "paymentFailed": "Thanh toán thất bại. Vui lòng thử lại.",
+      "cardRegistrationFailed": "Đăng ký thẻ thất bại.",
+      "cardRegistrationError": "Đã xảy ra lỗi khi đăng ký thẻ."
+    },
+    "buttons": {
+      "retry": "Thử lại"
+    }
+  }
+}

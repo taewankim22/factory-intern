@@ -20,6 +20,9 @@ import {
   AccountsStatusType,
   CollectionTermsType,
 } from './status-type';
+import type { UserLanguageType } from '@/i18n/supported-languages';
+
+export type { UserLanguageType } from '@/i18n/supported-languages';
 
 // 공통
 export interface PaginationModel {
@@ -99,7 +102,7 @@ export interface UserInfoModel {
   profile_image?: string | null;
   member_id: number;
   barobill_user_id?: string | null;
-  language: string | 'ko' | 'en';
+  language: UserLanguageType;
 }
 
 // 회원 정보 수정
@@ -107,7 +110,7 @@ export interface UpdateUserInfoModel {
   username?: string;
   phone_number?: string | null;
   profile_image?: string | null;
-  language?: string;
+  language?: UserLanguageType;
 }
 
 //////////////////////

@@ -1,6 +1,6 @@
 from ninja import Schema, Field, ModelSchema
 from user.models import User
-from typing import Optional
+from typing import Literal, Optional
 
 
 class UserSignupIn(Schema):
@@ -38,6 +38,18 @@ class UserUpdateIn(Schema):
     username: Optional[str] = Field(None, description="사용자명")
     phone_number: Optional[str] = Field(None, description="전화번호")
     profile_image: Optional[str] = Field(None, description="프로필 이미지")
+    language: Optional[
+        Literal[
+            "ko",
+            "en",
+            "vi",
+            "id",
+            "korean",
+            "english",
+            "vietnamese",
+            "indonesian",
+        ]
+    ] = Field(None, description="User language")
     marketing_agreement: Optional[bool] = Field(
         None, description="마케팅 정보 수신 동의 여부"
     )

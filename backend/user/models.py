@@ -90,6 +90,12 @@ class User(AbstractUser):
         admin = ("관리자", "관리자")  # 관리자
         withdraw = ("탈퇴유저", "탈퇴유저")  # 탈퇴
 
+    class LanguageChoice(models.TextChoices):
+        KO = ("ko", "Korean")
+        EN = ("en", "English")
+        VI = ("vi", "Vietnamese")
+        ID = ("id", "Indonesian")
+
     objects = CustomUserManager()
     USERNAME_FIELD = "email"
     REQUIRED_FIELDS = []
@@ -166,6 +172,12 @@ class User(AbstractUser):
         null=True,
         blank=True,
         help_text="바로빌 사용자 ID",
+    )
+    language = models.CharField(
+        max_length=2,
+        choices=LanguageChoice.choices,
+        default=LanguageChoice.KO,
+        help_text="User language",
     )
 
 
