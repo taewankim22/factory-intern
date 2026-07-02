@@ -51,6 +51,7 @@ const MainTitleSec = ({
         en: '-en',
         vi: '-vi',
         id: '-id',
+        ne: '-ne',
       };
       const filename = `${selectedTab}-excel${localeSuffixMap[locale] ?? ''}.xlsx`;
 

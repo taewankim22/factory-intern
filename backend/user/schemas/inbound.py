@@ -44,10 +44,12 @@ class UserUpdateIn(Schema):
             "en",
             "vi",
             "id",
+            "ne",
             "korean",
             "english",
             "vietnamese",
             "indonesian",
+            "nepali",
         ]
     ] = Field(None, description="User language")
     marketing_agreement: Optional[bool] = Field(

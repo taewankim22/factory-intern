@@ -23,6 +23,12 @@ export const SUPPORTED_LANGUAGES = [
     countryCode: 'ID',
     backendAliases: ['indonesian'],
   },
+  {
+    code: 'ne',
+    nativeName: 'नेपाली',
+    countryCode: 'NP',
+    backendAliases: ['nepali'],
+  },
 ] as const;
 
 export type LocaleType = (typeof SUPPORTED_LANGUAGES)[number]['code'];

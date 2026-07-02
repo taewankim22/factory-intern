@@ -95,6 +95,7 @@ class User(AbstractUser):
         EN = ("en", "English")
         VI = ("vi", "Vietnamese")
         ID = ("id", "Indonesian")
+        NE = ("ne", "Nepali")
 
     objects = CustomUserManager()
     USERNAME_FIELD = "email"

@@ -33,6 +33,11 @@ const messageLoaders: Record<
     withoutLayoutMessages: (await import('../messages/without-layout-id.json'))
       .default,
   }),
+  ne: async () => ({
+    baseMessages: (await import('../messages/ne.json')).default,
+    withoutLayoutMessages: (await import('../messages/without-layout-ne.json'))
+      .default,
+  }),
 };
 
 export const routing = {

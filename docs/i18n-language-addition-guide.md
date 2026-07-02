@@ -60,6 +60,8 @@ frontend/src/messages/without-layout-{locale}.json
 ```text
 frontend/src/messages/id.json
 frontend/src/messages/without-layout-id.json
+frontend/src/messages/ne.json
+frontend/src/messages/without-layout-ne.json
 ```
 
 `{locale}.json`은 로그인 후 레이아웃이 있는 화면의 메시지를 담당하고, `without-layout-{locale}.json`은 로그인, 회원가입, 비밀번호 찾기처럼 레이아웃 없는 화면의 메시지를 담당합니다.

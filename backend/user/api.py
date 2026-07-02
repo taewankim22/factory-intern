@@ -400,6 +400,7 @@ async def update_user(request, payload: UserUpdateIn):
         "english": "en",
         "vietnamese": "vi",
         "indonesian": "id",
+        "nepali": "ne",
     }
     if data.get("language") in language_map:
         data["language"] = language_map[data["language"]]

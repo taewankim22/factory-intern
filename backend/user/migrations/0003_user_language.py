@@ -19,6 +19,7 @@ class Migration(migrations.Migration):
                     ("en", "English"),
                     ("vi", "Vietnamese"),
                     ("id", "Indonesian"),
+                    ("ne", "Nepali"),
                 ],
                 default="ko",
                 help_text="User language",
