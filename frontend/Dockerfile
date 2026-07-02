@@ -18,5 +18,5 @@ RUN npm run build
 
 # 환경 변수나 기타 설정이 필요하다면 여기에 추가
 
-# Next.js 앱 실행 (로컬 개발환경 모드)
-CMD ["npm", "run", "dev"]
+# Next.js 앱 실행 (프로덕션 모드)
+CMD ["npm", "start"]
