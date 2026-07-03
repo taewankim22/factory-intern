@@ -13,6 +13,7 @@ import { LoginFormDataModel } from '@/types/data-model';
 import { useLogin } from '@/hooks/users/use-login';
 import useAuthStore from '@/store/auth-store';
 import Spinner from '@/ui/spinner';
+import { normalizeLanguageCode } from '@/i18n/supported-languages';
 
 const LoginPage = () => {
   const t = useTranslations('login');
@@ -53,15 +54,7 @@ const LoginPage = () => {
       // 사용자 언어 설정 확인 및 locale 변경
       if (result.userInfo?.language) {
         // 백엔드 언어 형식을 locale로 변환 ('korean'/'english' 또는 'ko'/'en' 모두 처리)
-        const languageMap: Record<string, string> = {
-          korean: 'ko',
-          english: 'en',
-          vietnamese: 'vi',
-          ko: 'ko',
-          en: 'en',
-          vi: 'vi',
-        };
-        const userLocale = languageMap[result.userInfo.language] || 'en';
+        const userLocale = normalizeLanguageCode(result.userInfo.language);
 
         // 로그인 성공 후 이동할 경로 결정
         const targetPath =

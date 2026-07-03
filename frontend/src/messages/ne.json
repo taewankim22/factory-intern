@@ -1,0 +1,2220 @@
+{
+  "common": {
+    "close": "बन्द गर्नुहोस्",
+    "save": "सुरक्षित गर्नुहोस्",
+    "cancel": "रद्द गर्नुहोस्",
+    "upload": "अपलोड गर्नुहोस्",
+    "next": "अर्को",
+    "previous": "अघिल्लो",
+    "delete": "मेटाउनुहोस्",
+    "deleteAll": "सबै मेटाउनुहोस्",
+    "deleteItems": "{count} वस्तुहरू मेटाउनुहोस्",
+    "edit": "सम्पादन गर्नुहोस्",
+    "search": "खोज्नुहोस्",
+    "confirm": "पुष्टि गर्नुहोस्",
+    "loading": "लोड हुँदै...",
+    "error": "त्रुटि भयो",
+    "success": "सफलतापूर्वक सम्पन्न भयो",
+    "errors": {
+      "serverConnectionFailed": "सर्भरमा जडान गर्न असफल भयो।",
+      "factoryIdNotSet": "कारखाना ID सेट गरिएको छैन।"
+    },
+    "clientName": "ग्राहकको नाम",
+    "client": "ग्राहक",
+    "productName": "उत्पादनको नाम",
+    "productCode": "उत्पादन कोड",
+    "specification": "विशेषता",
+    "productionQuantity": "मात्रा",
+    "productionQty": "उत्पादन मात्रा",
+    "productionEquipment": "उपकरण",
+    "equipment": "उपकरण",
+    "productionTime": "उत्पादन समय",
+    "averageProductionTime": "औसत चक्र",
+    "productionDate": "सुरु मिति",
+    "expectedCompletionDate": "समाप्ति मिति",
+    "deliveryDate": "डेलिभरी मिति",
+    "dueDate": "म्याद मिति",
+    "lotNumber": "LOT नं.",
+    "status": "स्थिति",
+    "more": "थप",
+    "businessRegistrationNumber": "दर्ता नं.",
+    "representativeName": "प्रतिनिधि",
+    "businessType": "प्रकार",
+    "businessCategory": "वर्ग",
+    "businessAddress": "ठेगाना",
+    "count": "",
+    "unit": "एकाइ",
+    "link": "लिंक गर्नुहोस्",
+    "materialName": "सामग्रीको नाम",
+    "materialCode": "सामग्री कोड",
+    "placeholders": {
+      "materialName": "सामग्रीको नाम प्रविष्ट गर्नुहोस्।",
+      "materialCode": "सामग्री कोड प्रविष्ट गर्नुहोस्।",
+      "productName": "उत्पादनको नाम प्रविष्ट गर्नुहोस्।",
+      "productCode": "उत्पादन कोड प्रविष्ट गर्नुहोस्।",
+      "specification": "विशेषता प्रविष्ट गर्नुहोस्।",
+      "unit": "एकाइ प्रविष्ट गर्नुहोस्।",
+      "enterNumber": "संख्या प्रविष्ट गर्नुहोस्।",
+      "name": "नाम प्रविष्ट गर्नुहोस्।",
+      "phone": "फोन नम्बर प्रविष्ट गर्नुहोस्।",
+      "note": "-",
+      "clientName": "ग्राहकको नाम प्रविष्ट गर्नुहोस्।",
+      "businessRegistrationNumber": "व्यवसाय दर्ता नम्बर प्रविष्ट गर्नुहोस्।",
+      "representativeName": "प्रतिनिधिको नाम प्रविष्ट गर्नुहोस्।",
+      "businessType": "व्यवसाय प्रकार प्रविष्ट गर्नुहोस्।",
+      "businessCategory": "व्यवसाय वर्ग प्रविष्ट गर्नुहोस्।",
+      "businessAddress": "व्यवसाय ठेगाना प्रविष्ट गर्नुहोस्।",
+      "email": "इमेल प्रविष्ट गर्नुहोस्।",
+      "fax": "फ्याक्स नम्बर प्रविष्ट गर्नुहोस्।",
+      "companyName": "कम्पनीको नाम प्रविष्ट गर्नुहोस्।"
+    },
+    "customer": "ग्राहक",
+    "supplier": "आपूर्तिकर्ता",
+    "clientInfo": "ग्राहक जानकारी",
+    "orderProductInfo": "अर्डर उत्पादन जानकारी",
+    "purchaseMaterialInfo": "खरिद सामग्री जानकारी",
+    "quantity": "मात्रा",
+    "usageQuantity": "प्रयोग मात्रा",
+    "unitPrice": "एकाइ मूल्य",
+    "currentStock": "हालको मौज्दात",
+    "totalAmount": "कुल मूल्य",
+    "amount": "मूल्य",
+    "supplyAmount": "आपूर्ति मूल्य",
+    "taxAmountVAT": "कर रकम (VAT 10%)",
+    "won": "KRW",
+    "manufacturingQuantity": "मात्रा",
+    "companyName": "कम्पनीको नाम",
+    "name": "नाम",
+    "email": "इमेल",
+    "phone": "फोन",
+    "fax": "फ्याक्स",
+    "role": "भूमिका",
+    "managerName": "प्रबन्धकको नाम",
+    "sellerInfo": "बिक्रेता जानकारी",
+    "buyerInfo": "खरिदकर्ता जानकारी",
+    "writtenDate": "लेखिएको मिति",
+    "issuedDate": "जारी मिति",
+    "registeredDate": "दर्ता मिति",
+    "date": "मिति",
+    "print": "प्रिन्ट गर्नुहोस्",
+    "add": "थप्नुहोस्",
+    "note": "टिप्पणी",
+    "preview": "पूर्वावलोकन",
+    "required": "(आवश्यक)",
+    "seconds": "सेकेन्ड",
+    "action": "कार्य",
+    "product": "उत्पादन",
+    "material": "सामग्री",
+    "all": "सबै",
+    "warehouseLocation": "स्थान",
+    "warehouseImage": "गोदाम छवि",
+    "expirationDate": "समाप्ति मिति",
+    "expiryStatus": "समाप्ति स्थिति",
+    "days": " दिन",
+    "inventoryStatus": {
+      "overstock": "अधिक मौज्दात",
+      "sufficient": "पर्याप्त",
+      "risk": "जोखिम",
+      "shortage": "कमी"
+    },
+    "listFormat": "{first} र थप {count}",
+    "footer": {
+      "companyName": {
+        "title": "कम्पनीको नाम",
+        "content": "Amplab Inc."
+      },
+      "businessRegistrationNumber": {
+        "title": "व्यवसाय दर्ता नम्बर",
+        "content": "825-86-03341"
+      },
+      "representative": {
+        "title": "प्रतिनिधि",
+        "content": "Kim Jin-young"
+      },
+      "privacyOfficer": {
+        "title": "गोपनीयता अधिकारी",
+        "content": "Kim Jin-young"
+      },
+      "address": {
+        "title": "ठेगाना",
+        "content": "112, Daejeongjungang-ro 20, Sejong-si"
+      },
+      "phone": {
+        "title": "फोन",
+        "content": "0502-6823-5354"
+      },
+      "email": {
+        "title": "इमेल",
+        "content": "ceo@amplab.us"
+      },
+      "telecomSalesReportNumber": {
+        "title": "दूरसञ्चार बिक्री रिपोर्ट नम्बर",
+        "content": "2025-Sejong-0541"
+      },
+      "copyright": "© FactoryX 2024 All Rights Reserved.",
+      "termsOfService": "सेवा सर्तहरू",
+      "privacyPolicy": "गोपनीयता नीति"
+    },
+    "deleteModal": {
+      "title": "के तपाईं मेटाउन निश्चित हुनुहुन्छ?",
+      "subtitle": "यो कार्य फिर्ता गर्न सकिँदैन। चयन गरिएको वस्तु स्थायी रूपमा मेटिनेछ।"
+    },
+    "moBottomNavigation": {
+      "confirm": "पुष्टि गर्नुहोस्",
+      "depositComplete": "जम्मा सम्पन्न",
+      "paymentComplete": "भुक्तानी सम्पन्न",
+      "deliveryComplete": "डेलिभरी सम्पन्न",
+      "nextScan": "अर्को स्क्यान"
+    },
+    "relativeTime": {
+      "justNow": "भर्खरै",
+      "minutesAgo": "{minutes} मिनेट अघि",
+      "hoursAgo": "{hours} घण्टा अघि",
+      "daysAgo": "{days} दिन अघि",
+      "yesterday": "हिजो",
+      "monthDay": "{month}/{day}"
+    },
+    "excelParser": {
+      "noData": "अपलोड गर्न डाटा छैन।",
+      "parseFailed": "Excel फाइल पार्स गर्न असफल भयो।",
+      "readFailed": "फाइल पढ्न असफल भयो।"
+    },
+    "sales": "बिक्री",
+    "purchase": "खरिद",
+    "viewDetails": "विवरण हेर्नुहोस्"
+  },
+  "profileModal": {
+    "manageProfile": "प्रोफाइल",
+    "logout": "लगआउट"
+  },
+  "topBar": {
+    "switchToProgress": "प्रगति स्थितिमा स्विच गर्नुहोस्",
+    "viewTaxInvoice": "कर बीजक हेर्नुहोस्",
+    "createTaxInvoice": "कर बीजक सिर्जना गर्नुहोस्",
+    "upgradeTooltip": "कर/लेखा सुविधा प्रयोग गर्न\nPartners योजनामा अपग्रेड गर्नुहोस्।",
+    "registerReturn": "फिर्ता दर्ता गर्नुहोस्",
+    "moveToStorage": "भण्डारणमा सार्नुहोस्",
+    "aiAssistant": "AI सहायक",
+    "moveToDeliveryFailed": "डेलिभरी चरणमा सार्न असफल भयो।"
+  },
+  "cloudUpload": {
+    "subtitle": "अपलोड स्थान चयन गर्दा फाइलहरू सोही भण्डारमा सुरक्षित हुन्छन्।"
+  },
+  "dropzone": {
+    "dragAndDrop": "फाइलहरू तानेर छोड्न सक्नुहुन्छ\nवा तलको बटनबाट अपलोड गर्न सक्नुहुन्छ।",
+    "maxFiles": "(अधिकतम {count} फाइल)",
+    "selectFromComputer": "कम्प्युटरबाट चयन गर्नुहोस्",
+    "fileTypes": {
+      "image": "छवि",
+      "excel": "Excel",
+      "other": "अन्य"
+    },
+    "add": "थप्नुहोस्",
+    "upload": "अपलोड गर्नुहोस्",
+    "maxFilesError": "तपाईं {count} वटा फाइलसम्म मात्र अपलोड गर्न सक्नुहुन्छ।"
+  },
+  "document": {
+    "title": "कागजातहरू",
+    "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+    "editLog": "सम्पादन लग",
+    "documentTitleFormat": "[{clientName}] {title}",
+    "productionDocumentTitleFormat": "PR-{date} {workInstruction}",
+    "memo": "मेमो",
+    "memoPlaceholder": "मेमो प्रविष्ट गर्नुहोस्।",
+    "noChangeHistory": "परिवर्तन इतिहास छैन।",
+    "noChangeHistoryDescription": "कार्य निर्देशन परिवर्तन हुँदा रेकर्डहरू यहाँ देखिनेछन्।",
+    "noDocuments": "अहिले कागजात छैन।",
+    "noDocumentsDescription": "कागजात सिर्जना भएपछि यहाँ देखिनेछन्।",
+    "transactionStatement": "[{name}] कारोबार विवरण",
+    "finalDeliveryDate": "अन्तिम डेलिभरी",
+    "actionAdded": "योजना थपियो",
+    "type": {
+      "documentType": "प्रकार",
+      "quotationRequest": "कोटेशन",
+      "orderDocument": "अर्डर",
+      "productionInstruction": "कार्य निर्देशन",
+      "salesTaxInvoice": "बिक्री बीजक",
+      "purchaseTaxInvoice": "खरिद बीजक",
+      "cashReceipt": "नगद रसिद",
+      "transactionStatementTitle": "कारोबार विवरण",
+      "orderItemInfo": "अर्डर वस्तु जानकारी",
+      "quotationItemInfo": "कोटेशन वस्तु जानकारी"
+    },
+    "actionRemoved": "योजना हटाइयो",
+    "actionMemoUpdated": "मेमो अद्यावधिक भयो",
+    "productionPlanEditLog": "उत्पादन योजना सम्पादन लग",
+    "editDateTime": "सम्पादित",
+    "changedItem": "परिवर्तित वस्तु",
+    "beforeChange": "पहिले",
+    "afterChange": "पछि",
+    "responsiblePerson": "सम्पादक",
+    "memoEditLog": "मेमो सम्पादन लग",
+    "updatedAt": "{time} अद्यावधिक",
+    "selectDropdown": {
+      "uploadQuotation": "कोटेशन अपलोड गर्नुहोस्",
+      "uploadOrder": "अर्डर अपलोड गर्नुहोस्",
+      "directInput": "म्यानुअल रूपमा प्रविष्ट गर्नुहोस्"
+    },
+    "excelUpload": {
+      "title": {
+        "hasFiles": "कृपया अपलोड गरिएको फाइल समीक्षा गर्नुहोस्।",
+        "noFiles": "कृपया {documentTitle} फाइल अपलोड गर्नुहोस्।"
+      },
+      "subtitle": {
+        "hasFiles": "फाइल सही छ कि जाँच गरेर अपलोड क्लिक गर्नुहोस्।",
+        "noFiles": "छवि वा PDF फाइल तानेर छोड्न वा अपलोड गर्न सक्नुहुन्छ।"
+      },
+      "errors": {
+        "ocrFailed": "OCR प्रक्रिया गर्दा त्रुटि भयो। कागजात धमिलो छ वा धेरै हस्तलिखित छ भने OCR असफल हुन सक्छ। कृपया फाइल जाँच गरेर फेरि प्रयास गर्नुहोस्।",
+        "uploadError": "OCR अपलोड गर्दा त्रुटि भयो।"
+      }
+    }
+  },
+  "tax": {
+    "sales": "बिक्री",
+    "purchase": "खरिद",
+    "invoiceInfo": "कर बीजक जानकारी",
+    "invoiceInfoNotFound": "कर बीजक जानकारी भेटिएन।",
+    "invoiceType": "प्रकार",
+    "type": "प्रकार",
+    "receipt": "रसिद",
+    "request": "अनुरोध",
+    "taxAmount": "कर रकम",
+    "sellerInfo": "बिक्रेता (आपूर्तिकर्ता) जानकारी",
+    "buyerInfo": "खरिदकर्ता (प्रापक) जानकारी",
+    "linkModal": {
+      "emptyText": "कर बीजक सिर्जना भएपछि, तपाईं तिनलाई यहाँ समीक्षा गरी परियोजनासँग लिंक गर्न सक्नुहुन्छ।",
+      "taxTableEmptyText": "लिंक गर्न सामग्री खरिद इतिहास छैन।",
+      "purchaseDate": "खरिद मिति",
+      "title": {
+        "project": "परियोजनासँग लिंक गर्न बिक्री कर बीजक चयन गर्नुहोस्।",
+        "tax": "खरिद कर बीजकबाट चयन गरिएको सामग्रीलाई खरिद इतिहाससँग लिंक गर्नुहोस्।",
+        "receipt": "नगद रसिदबाट चयन गरिएको सामग्रीलाई खरिद इतिहाससँग लिंक गर्नुहोस्।"
+      },
+      "subtitle": {
+        "project": "कर बीजक परियोजनासँग लिंक गर्दा कारोबार विवरण स्वतः प्रतिबिम्बित हुन्छ।",
+        "tax": "कर बीजकको उत्पादन नाम प्रणालीको सामग्री नामसँग फरक हुन सक्छ। लिंक गरेपछि मौज्दात, एकाइ मूल्य र ट्र्याकिङ जानकारी सही रूपमा व्यवस्थापन गर्न सकिन्छ।",
+        "receipt": "नगद रसिदको उत्पादन नाम प्रणालीको सामग्री नामसँग फरक हुन सक्छ। लिंक गरेपछि मौज्दात, एकाइ मूल्य र ट्र्याकिङ जानकारी सही रूपमा व्यवस्थापन गर्न सकिन्छ।"
+      },
+      "selectedMaterialTitle": "खरिद कर बीजकबाट चयन गरिएको सामग्री",
+      "searchPlaceholder": {
+        "project": "ग्राहकको नामबाट खोज्नुहोस्।",
+        "tax": "सामग्रीको नामबाट खोज्नुहोस्।"
+      },
+      "period": {
+        "1month": "१ महिना",
+        "6months": "६ महिना",
+        "12months": "१२ महिना"
+      },
+      "buttons": {
+        "createTaxInvoice": "कर बीजक सिर्जना गर्नुहोस्",
+        "linkHistory": "इतिहास लिंक गर्नुहोस्"
+      },
+      "errors": {
+        "selectLineItem": "लिंक गर्न कर बीजक उत्पादन चयन गर्नुहोस्।"
+      }
+    },
+    "detailPanel": {
+      "buttons": {
+        "cancelPublish": "जारी रद्द गर्नुहोस्"
+      },
+      "salesTaxInvoiceTitle": "बिक्री कर बीजक",
+      "purchaseTaxInvoiceTitle": "खरिद कर बीजक"
+    },
+    "notAllowed": {
+      "title": "कर/लेखा सुविधाहरू बन्द छन्।",
+      "messageWithFactory": "कर/लेखा सुविधा प्रयोग गर्न\nPartners योजनामा अपग्रेड गर्नुहोस्।",
+      "messageWithoutFactory": "यो सुविधा प्रयोग गर्न वास्तविक कारखाना सिर्जना गर्न वा आमन्त्रित भई\nसञ्चालक अनुमतिसहित पहुँच गर्नुपर्छ।",
+      "backToDashboard": "ड्यासबोर्डमा फर्कनुहोस्",
+      "viewDetails": "विवरण हेर्नुहोस्"
+    },
+    "publishStatus": {
+      "temporary": "ड्राफ्ट",
+      "pending": "पेन्डिङ",
+      "processing": "प्रक्रियामा",
+      "published": "जारी भयो",
+      "cancled": "रद्द गरियो",
+      "failed": "असफल"
+    },
+    "draft": {
+      "createButton": "कर बीजक सिर्जना गर्नुहोस्",
+      "tabs": {
+        "all": "सबै",
+        "temporary": "ड्राफ्ट",
+        "pending": "पेन्डिङ"
+      },
+      "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+      "tableHeaders": {
+        "status": "स्थिति"
+      },
+      "empty": {
+        "all": {
+          "title": "ड्राफ्ट वा पेन्डिङ कर बीजक छैन।",
+          "text": "कर बीजक सिर्जना गरेपछि यहाँ हेर्न सक्नुहुन्छ।"
+        },
+        "temporary": {
+          "title": "अहिले ड्राफ्ट कर बीजक छैन।",
+          "text": "कर बीजक सिर्जना गरेपछि यहाँ हेर्न सक्नुहुन्छ।"
+        },
+        "pending": {
+          "title": "अहिले पेन्डिङ कर बीजक छैन।",
+          "text": "कर बीजक सिर्जना गरेपछि यहाँ हेर्न सक्नुहुन्छ।"
+        }
+      },
+      "errors": {
+        "partialFailure": "केही कर बीजक प्रशोधन गर्न असफल भयो।",
+        "processingError": "कर बीजक प्रशोधन गर्दा त्रुटि भयो।"
+      }
+    },
+    "list": {
+      "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+      "status": {
+        "waiting": "प्रतीक्षामा",
+        "partial": "आंशिक",
+        "completed": "सम्पन्न",
+        "overdue": "म्याद नाघेको"
+      },
+      "tableHeader": {
+        "projectLink": {
+          "purchase": "खरिद अर्डर लिंक गर्नुहोस्",
+          "sales": "परियोजना लिंक गर्नुहोस्"
+        }
+      },
+      "buttons": {
+        "showHidden": "लुकाइएको देखाउनुहोस्",
+        "restore": "पुनर्स्थापना गर्नुहोस्",
+        "hide": "लुकाउनुहोस्",
+        "restoreAll": "सबै वस्तुहरू पुनर्स्थापना गर्नुहोस्",
+        "hideAll": "सबै वस्तुहरू लुकाउनुहोस्",
+        "restoreItems": "{count} वस्तुहरू पुनर्स्थापना गर्नुहोस्",
+        "hideItems": "{count} वस्तुहरू लुकाउनुहोस्"
+      },
+      "empty": {
+        "hiddenTitle": "अहिले लुकाइएका कर बीजक छैनन्।",
+        "hiddenDescription": "लुकाइएका कर बीजक यहाँ देखिनेछन्।",
+        "hiddenStateTitle": "कर बीजकहरू लुकाइएका छन्।",
+        "hiddenStateDescription": "लुकाइएका कर बीजक पुनर्स्थापना गर्न माथिको 'लुकाइएको देखाउनुहोस्' क्लिक गर्नुहोस्।",
+        "noTaxInvoicesTitle": "अहिले कर बीजक दर्ता गरिएको छैन।",
+        "noTaxInvoicesDescription": "कर बीजक सिर्जना भएपछि यहाँ देखिनेछन्।",
+        "noStatusPurchase": "यो भुक्तानीयोग्य स्थितिका कर बीजक छैनन्।",
+        "noStatusSales": "यो प्राप्य स्थितिका कर बीजक छैनन्।"
+      },
+      "accountPayment": {
+        "title": {
+          "editPayment": "भुक्तानी जानकारी सम्पादन गर्नुहोस्",
+          "createPayment": "भुक्तानी विवरण थप्नुहोस्",
+          "editDeposit": "जम्मा जानकारी सम्पादन गर्नुहोस्",
+          "createDeposit": "जम्मा विवरण थप्नुहोस्"
+        },
+        "labels": {
+          "expectedPaymentDate": "निर्धारित भुक्तानी मिति",
+          "expectedDepositDate": "निर्धारित जम्मा मिति",
+          "paymentDate": "भुक्तानी मिति",
+          "depositDate": "जम्मा मिति",
+          "paymentAmount": "भुक्तानी रकम",
+          "receivedAmount": "प्राप्त रकम",
+          "outstandingPayment": "बाँकी रकम (भुक्तानीयोग्य)",
+          "outstandingDeposit": "बाँकी रकम (प्राप्य)"
+        },
+        "placeholders": {
+          "paymentAmount": "भुक्तानी रकम प्रविष्ट गर्नुहोस्।",
+          "receivedAmount": "प्राप्त रकम प्रविष्ट गर्नुहोस्।"
+        },
+        "errors": {
+          "accountNotFound": "खाता जानकारी भेटिएन।",
+          "paymentDateInvalid": "कृपया मान्य भुक्तानी मिति ढाँचा प्रविष्ट गर्नुहोस्।",
+          "depositDateInvalid": "कृपया मान्य जम्मा मिति ढाँचा प्रविष्ट गर्नुहोस्।",
+          "expectedPaymentDateInvalid": "कृपया मान्य निर्धारित भुक्तानी मिति ढाँचा प्रविष्ट गर्नुहोस्।",
+          "expectedDepositDateInvalid": "कृपया मान्य निर्धारित जम्मा मिति ढाँचा प्रविष्ट गर्नुहोस्।",
+          "dateFormat": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।",
+          "paymentDateRequired": "कृपया भुक्तानी मिति प्रविष्ट गर्नुहोस्।",
+          "depositDateRequired": "कृपया जम्मा मिति प्रविष्ट गर्नुहोस्।",
+          "expectedPaymentDateRequired": "कृपया निर्धारित भुक्तानी मिति प्रविष्ट गर्नुहोस्।",
+          "expectedDepositDateRequired": "कृपया निर्धारित जम्मा मिति प्रविष्ट गर्नुहोस्।",
+          "paymentAmountRequired": "कृपया भुक्तानी रकम प्रविष्ट गर्नुहोस्।",
+          "receivedAmountRequired": "कृपया प्राप्त रकम प्रविष्ट गर्नुहोस्।",
+          "paymentAmountInvalid": "कृपया भुक्तानी रकम सही रूपमा प्रविष्ट गर्नुहोस्।",
+          "receivedAmountInvalid": "कृपया प्राप्त रकम सही रूपमा प्रविष्ट गर्नुहोस्।",
+          "paymentAmountMin": "भुक्तानी रकम ० भन्दा ठूलो हुनुपर्छ।",
+          "receivedAmountMin": "प्राप्त रकम ० भन्दा ठूलो हुनुपर्छ।",
+          "paymentAmountExceeds": "भुक्तानी रकम बाँकी भुक्तानीभन्दा बढी छ।",
+          "receivedAmountExceeds": "प्राप्त रकम बाँकी जम्माभन्दा बढी छ।",
+          "paymentAmountMax": "{amount} KRW वा कम हुनुपर्छ।",
+          "receivedAmountMax": "{amount} KRW वा कम हुनुपर्छ।",
+          "updatePaymentFailed": "भुक्तानी जानकारी अद्यावधिक गर्न असफल भयो।",
+          "createPaymentFailed": "भुक्तानी जानकारी सुरक्षित गर्न असफल भयो।",
+          "updateDepositFailed": "जम्मा जानकारी अद्यावधिक गर्न असफल भयो।",
+          "createDepositFailed": "जम्मा जानकारी सुरक्षित गर्न असफल भयो।",
+          "unknownError": "अज्ञात त्रुटि भयो।",
+          "documentIdNotFound": "कर बीजक वा नगद रसिद ID भेटिएन।"
+        }
+      },
+      "sendEmailModal": {
+        "title": "इमेलमार्फत भुक्तानी अनुरोध पठाउनुहोस्",
+        "subtitle": "प्रबन्धकलाई भुक्तानी अनुरोध सूचना इमेल पठाउनुहोस्।",
+        "labels": {
+          "recipient": "प्रापक",
+          "subject": "विषय",
+          "content": "सामग्री"
+        },
+        "placeholders": {
+          "recipient": "इमेल प्रविष्ट गर्नुहोस्।",
+          "subject": "विषय प्रविष्ट गर्नुहोस्।",
+          "content": "सामग्री प्रविष्ट गर्नुहोस्।"
+        },
+        "errors": {
+          "recipientRequired": "कृपया प्रापक प्रविष्ट गर्नुहोस्।",
+          "recipientInvalid": "कृपया मान्य इमेल ढाँचा प्रविष्ट गर्नुहोस्।",
+          "subjectRequired": "कृपया विषय प्रविष्ट गर्नुहोस्।",
+          "contentRequired": "कृपया सामग्री प्रविष्ट गर्नुहोस्।"
+        },
+        "emailTemplate": {
+          "greeting": "नमस्कार, {clientName}।",
+          "body1": "{month} को बाँकी रकम भुक्तानी अनुरोध गर्न यो इमेल पठाइएको हो।",
+          "body2": "यस सेटलमेन्टको कर बीजक जारी गरिएको छ। विवरण यस प्रकार छन्।",
+          "settlementAmount": "भुक्तानी गर्नुपर्ने रकम: KRW {amount}",
+          "paymentDeadline": "भुक्तानी म्याद: {date}",
+          "body3": "यदि कुनै प्रश्न छ वा म्यादभित्र भुक्तानी गर्न कठिनाइ हुने देखिन्छ भने,",
+          "body4": "कृपया हामीलाई सम्पर्क गर्नुहोस्।",
+          "closing": "धन्यवाद।"
+        },
+        "subjectTemplate": {
+          "withFactory": "[{factoryName}] {month} को भुक्तानी अनुरोध",
+          "withoutFactory": "{month} को भुक्तानी अनुरोध"
+        },
+        "sendButton": "इमेल पठाउनुहोस्"
+      },
+      "linkProjectModal": {
+        "title": "कर बीजकसँग लिंक गर्न परियोजना चयन गर्नुहोस्।",
+        "subtitle": "परियोजना कर बीजकसँग लिंक गर्दा कारोबार विवरण स्वतः प्रतिबिम्बित हुन्छ।",
+        "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+        "linkButton": "परियोजना लिंक गर्नुहोस्",
+        "empty": {
+          "text": "लिंक गर्न परियोजना छैन।"
+        }
+      },
+      "errors": {
+        "taxInvoiceNotFound": "कर बीजक भेटिएन।",
+        "hideRestoreFailed": "कर बीजक लुकाउन/पुनर्स्थापना गर्न असफल भयो।",
+        "hideRestoreError": "कर बीजक लुकाउँदा/पुनर्स्थापना गर्दा त्रुटि भयो: {error}",
+        "emailSendFailed": "इमेल पठाउन असफल भयो।",
+        "emailSendSuccess": "इमेल सफलतापूर्वक पठाइयो।",
+        "emailSendSuccessSubtext": "",
+        "deletePaymentDetailFailed": "भुक्तानी/जम्मा विवरण मेटाउन असफल भयो।",
+        "invalidDueDate": "कृपया मान्य म्याद मिति प्रविष्ट गर्नुहोस्।",
+        "saveAccountFailed": "कर बीजक खाता जानकारी सुरक्षित गर्न असफल भयो।"
+      },
+      "receipt": {
+        "empty": {
+          "hiddenTitle": "अहिले लुकाइएका नगद रसिद छैनन्।",
+          "hiddenDescription": "लुकाइएका नगद रसिद यहाँ देखिनेछन्।",
+          "noReceiptsTitle": "अहिले नगद रसिद जारी गरिएको छैन।",
+          "noReceiptsDescription": "जारी भएपछि विवरण यहाँ जाँच गर्न सक्नुहुन्छ।",
+          "noStatusReceipts": "यो खाता स्थितिका नगद रसिद छैनन्।"
+        },
+        "errors": {
+          "hideRestoreFailed": "नगद रसिद लुकाउन/पुनर्स्थापना गर्न असफल भयो।"
+        },
+        "linkReceiptModal": {
+          "title": "खरिद इतिहासलाई नगद रसिदसँग लिंक गर्नुहोस्।",
+          "subtitle": "नगद रसिदमा सामग्री नाम छुट्टै देखिँदैन। सामग्रीलाई सिधै लिंक गर्दा ट्र्याकिङ र एकाइ मूल्य सही रूपमा व्यवस्थापन गर्न सकिन्छ।",
+          "searchPlaceholder": "लिंक गर्ने इतिहास खोज्न सामग्रीको नाम प्रविष्ट गर्नुहोस्।",
+          "empty": "लिंक गर्न सामग्री छैन।",
+          "selectedCount": "{count} चयन गरियो",
+          "buttons": {
+            "addSelected": "चयन गरिएका वस्तुहरू थप्नुहोस्",
+            "link": "इतिहास लिंक गर्नुहोस्"
+          },
+          "priceInfo": {
+            "title": "कारोबार रकम",
+            "selectedAmount": "चयन गरिएको रकम",
+            "differenceAmount": "फरक"
+          }
+        },
+        "detailPanel": {
+          "transactionInfo": "कारोबार जानकारी",
+          "approvalNumber": "अनुमोदन नं.",
+          "transactionDate": "कारोबार मिति",
+          "tradeType": "कारोबार प्रकार",
+          "tradeUsage": "कारोबार उद्देश्य",
+          "purchaseInfo": "साझेदार जानकारी"
+        }
+      },
+      "info": {
+        "title": {
+          "purchase": "भुक्तानीयोग्य जानकारी",
+          "sales": "प्राप्य जानकारी"
+        },
+        "statusLabel": {
+          "purchase": "स्थिति",
+          "sales": "स्थिति"
+        },
+        "buttons": {
+          "viewTaxInvoice": "कर बीजक हेर्नुहोस्",
+          "viewCashReceipt": "नगद रसिद हेर्नुहोस्",
+          "goToProject": "परियोजनामा जानुहोस्"
+        },
+        "labels": {
+          "invoiceSent": "भुक्तानी अनुरोध पठाइयो",
+          "totalBilledAmount": "कुल बिल रकम",
+          "amountPayable": "भुक्तानीयोग्य रकम",
+          "amountReceivable": "प्राप्य रकम",
+          "collectionTerms": "भुक्तानी सर्तहरू"
+        },
+        "placeholders": {
+          "collectionTerms": {
+            "purchase": {
+              "term": "भुक्तानी सर्त",
+              "input": "प्रविष्ट गर्नुहोस् ",
+              "select": "चयन गर्नुहोस् "
+            },
+            "sales": {
+              "term": "संकलन सर्त",
+              "input": "प्रविष्ट गर्नुहोस् ",
+              "select": "चयन गर्नुहोस् "
+            }
+          }
+        },
+        "invoiceSent": {
+          "notSent": "पठाइएको छैन",
+          "sentCount": "{count} पटक पठाइयो"
+        },
+        "terms": {
+          "invoice30": "कर बीजक जारी भएको ३० दिनभित्र भुक्तानी",
+          "invoiceEomNext": "कर बीजक जारी भएको अर्को महिनाको अन्त्यसम्म भुक्तानी",
+          "custom": "अनुकूल"
+        }
+      },
+      "tableArea": {
+        "title": {
+          "payment": "भुक्तानी विवरण",
+          "deposit": "जम्मा विवरण"
+        },
+        "buttons": {
+          "sendEmail": "इमेल पठाउनुहोस्",
+          "enterPayment": "भुक्तानी विवरण थप्नुहोस्",
+          "enterDeposit": "जम्मा विवरण थप्नुहोस्"
+        },
+        "table": {
+          "headers": {
+            "overdueDays": "म्याद नाघेका दिन",
+            "payableAmount": "भुक्तानीयोग्य रकम",
+            "receivableAmount": "प्राप्य रकम",
+            "scheduledPaymentDate": "निर्धारित मिति",
+            "scheduledDepositDate": "निर्धारित मिति"
+          },
+          "empty": {
+            "payment": "भुक्तानी विवरण छैन।",
+            "deposit": "जम्मा विवरण छैन।",
+            "loadFailed": {
+              "payment": "भुक्तानी विवरण लोड गर्न असफल भयो।",
+              "deposit": "जम्मा विवरण लोड गर्न असफल भयो।"
+            }
+          },
+          "recentDate": {
+            "payment": "हालैको भुक्तानी मिति",
+            "deposit": "हालैको जम्मा मिति"
+          }
+        }
+      }
+    },
+    "createTaxPanel": {
+      "claimReceiptTaxModal": {
+        "title": "{issueType} विधिबाट कर बीजक सिर्जना गर्ने?",
+        "subtitle": "{issueType} विधिबाट जारी कर बीजक कागजात दृश्यमा '{issueType}' को रूपमा देखिनेछ।"
+      },
+      "addItemDropdown": {
+        "existing": "अवस्थित उत्पादन थप्नुहोस्",
+        "new": "नयाँ उत्पादन थप्नुहोस्"
+      },
+      "clientInfo": {
+        "errors": {
+          "businessNumberRequired": "व्यवसाय दर्ता नम्बर आवश्यक छ।",
+          "businessNumberInvalid": "कृपया मान्य व्यवसाय दर्ता नम्बर ढाँचा प्रविष्ट गर्नुहोस्। (उदा., 123-45-67890)",
+          "representativeNameRequired": "प्रतिनिधिको नाम आवश्यक छ।",
+          "businessTypeRequired": "व्यवसाय प्रकार आवश्यक छ।",
+          "businessCategoryRequired": "व्यवसाय वर्ग आवश्यक छ।"
+        }
+      },
+      "productInfo": {
+        "empty": {
+          "title": "अहिले उत्पादन दर्ता गरिएको छैन।",
+          "text": "पहिले जारी गरिएका कर बीजकमा उत्पादनहरू पछि थप्न सकिन्छ।"
+        }
+      },
+      "buttons": {
+        "selectIssueType": "जारी प्रकार चयन गर्नुहोस्"
+      },
+      "errors": {
+        "createTaxInvoiceFailed": "कर बीजक सिर्जना गर्न असफल भयो।",
+        "createTaxInvoiceError": "कर बीजक सिर्जना गर्न असफल भयो: ",
+        "factoryIdNotSet": "कारखाना ID सेट गरिएको छैन।",
+        "createClientFailed": "ग्राहक सिर्जना गर्न असफल भयो: ",
+        "updateClientFailed": "ग्राहक जानकारी अद्यावधिक गर्न असफल भयो: ",
+        "unknownError": "अज्ञात त्रुटि",
+        "saveError": "सुरक्षित गर्दा त्रुटि भयो: ",
+        "barobillCheckFailed": "कर बीजक प्रयोगकर्ता प्रमाणीकरण गर्न असफल भयो।",
+        "tryAgain": "कृपया फेरि प्रयास गर्नुहोस्।"
+      },
+      "title": "कर बीजक"
+    }
+  },
+  "language": {
+    "setting": "भाषा सेटिङ",
+    "selectLanguage": "भाषा चयन गर्नुहोस्",
+    "korean": "कोरियाली",
+    "english": "अंग्रेजी"
+  },
+  "navigation": {
+    "dashboard": "ड्यासबोर्ड",
+    "project": "परियोजनाहरू",
+    "projectDropdown": {
+      "process": "सक्रिय परियोजनाहरू",
+      "completed": "संग्रहित परियोजनाहरू"
+    },
+    "production": "परियोजनाहरू",
+    "quotation": "परियोजनाहरू",
+    "stock": "मौज्दात",
+    "product": "उत्पादन",
+    "material": "सामग्री",
+    "tax": "कर",
+    "taxDropdown": {
+      "draft": "ड्राफ्ट कर बीजक",
+      "list": "प्राप्य र भुक्तानीयोग्य"
+    },
+    "document": "कागजातहरू",
+    "setting": "सेटिङ"
+  },
+  "notification": {
+    "title": "सूचनाहरू",
+    "markAsRead": "पढिएको रूपमा चिन्ह लगाउनुहोस्",
+    "markAllAsRead": "सबै पढिएको रूपमा चिन्ह लगाउनुहोस्",
+    "noNotifications": "अहिले सूचना छैन।"
+  },
+  "dashboard": {
+    "mainTitle": "Factory X ड्यासबोर्ड",
+    "summaryKPITitle": "सारांश KPI",
+    "widgetSettings": {
+      "title": "विजेट सेटिङ",
+      "reset": "रिसेट"
+    },
+    "noSummaryData": "सारांश बनाउन डाटा छैन।",
+    "noSummaryDataDescription": "प्रणाली प्रयोग गर्दै जाँदा प्रमुख सूचकहरू स्वतः सारांशित हुनेछन्।",
+    "deliveryScheduleTitle": "डेलिभरी तालिका",
+    "onboardingToastText": "Factory X सँग सुरु गर्न तयार हुनुहुन्छ?",
+    "onboardingToastSubtext": "दर्ता सम्पन्न भयो!",
+    "deliverySchedule": {
+      "noSchedule": "डेलिभरी तालिका छैन।",
+      "noScheduleDescription": "डेलिभरी तालिका नजिकको मितिबाट क्रमबद्ध देखाइन्छ।"
+    },
+    "pendingQuote": {
+      "title": "कोटेशन र अर्डर स्थिति",
+      "noQuote": "पेन्डिङ कोटेशन छैन।",
+      "noQuoteDescription": "पेन्डिङ कोटेशन दर्ता भएपछि यहाँ देखिनेछन्।"
+    },
+    "processProject": {
+      "title": "उत्पादन परियोजनाहरू",
+      "noProject": "प्रगतिमा परियोजना छैन।",
+      "noProjectDescription": "परियोजना सिर्जना भएपछि यहाँ देखिनेछन्।"
+    },
+    "profitGraph": {
+      "title": "उत्पादन नाफा ग्राफ",
+      "thisYear": "यो वर्ष",
+      "lastYear": "गत वर्ष",
+      "month": "{month} महिना",
+      "noData": "उत्पादन नाफा डाटा छैन।",
+      "noDataDescription": "उत्पादन बनाएर बिक्री गरेपछि प्रदर्शन डाटा स्वतः व्यवस्थित हुनेछ।"
+    },
+    "summaryKPI": {
+      "activeProjects": "सक्रिय परियोजनाहरू",
+      "comparedToLastMonth": "गत महिनाको तुलनामा",
+      "productionRevenue": "उत्पादन आम्दानी",
+      "tenThousandWon": "मिलियन KRW",
+      "shortageMaterials": "कमी भएका सामग्री",
+      "checkShortageMaterials": "कमी जाँच गर्नुहोस्",
+      "case": "केस",
+      "cases": "केसहरू",
+      "item": "वस्तु",
+      "items": "वस्तुहरू"
+    },
+    "tax": {
+      "title": "कर बीजक स्थिति",
+      "noInvoice": "अहिले कर बीजक जारी गरिएको छैन।",
+      "noInvoiceDescription": "जारी भएका कर बीजक हालैको क्रमबाट देखाइन्छ।",
+      "issued": "जारी",
+      "received": "प्राप्त",
+      "invoiceText": "[{company}] कर बीजक {action}",
+      "publishStatus": {
+        "temporary": "ड्राफ्ट",
+        "pending": "पेन्डिङ",
+        "processing": "प्रक्रियामा",
+        "published": "जारी भयो",
+        "cancled": "रद्द गरियो",
+        "failed": "असफल"
+      }
+    },
+    "account": {
+      "title": "प्राप्य र भुक्तानीयोग्य",
+      "chips": {
+        "receivable": "प्राप्य",
+        "payable": "भुक्तानीयोग्य"
+      },
+      "empty": {
+        "title": "बाँकी प्राप्य/भुक्तानीयोग्य छैन",
+        "description": "वस्तुहरू नजिकको निर्धारित मितिको क्रममा देखाइन्छ।"
+      },
+      "labels": {
+        "receivable": "प्राप्य",
+        "payable": "भुक्तानीयोग्य"
+      }
+    },
+    "todayProductionSchedule": {
+      "title": "आजको उत्पादन तालिका",
+      "noHistory": "अहिले इतिहास छैन।",
+      "noHistoryDescription": "आज उत्पादन गर्नुपर्ने उत्पादनहरू यहाँ जाँच गर्न सक्नुहुन्छ।",
+      "printButton": "कार्य निर्देशन प्रिन्ट गर्नुहोस्",
+      "printConfirmTitle": "के कार्य निर्देशन प्रिन्ट गर्ने?",
+      "printConfirmDescription": "प्रिन्ट गर्नु अघि कार्य निर्देशन सामग्री फेरि समीक्षा गर्नुहोस्।"
+    }
+  },
+  "project": {
+    "status": {
+      "quotation": "कोटेशन",
+      "confirmed": "अर्डर",
+      "pending": "पेन्डिङ",
+      "production": "उत्पादन",
+      "manufactured": "निर्मित",
+      "delivery": "डेलिभरी",
+      "completed": "सम्पन्न",
+      "suspended": "निलम्बित"
+    },
+    "process": {
+      "title": "सक्रिय परियोजनाहरू",
+      "createButton": "परियोजना सिर्जना गर्नुहोस्",
+      "filters": {
+        "all": "सबै"
+      },
+      "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+      "empty": {
+        "title": "अहिले सक्रिय परियोजना छैन।",
+        "description": "परियोजना सिर्जना भएपछि यहाँ देखिनेछन्।"
+      },
+      "errors": {
+        "selectProject": "मेटाउन परियोजना चयन गर्नुहोस्।",
+        "deleteError": "परियोजना मेटाउँदा त्रुटि भयो।",
+        "cloneFailed": "परियोजना क्लोन गर्न असफल भयो: {error}"
+      },
+      "tooltip": {
+        "cloneProject": "त्यही ग्राहकले फेरि अनुरोध गरेमा,\nयो परियोजना क्लोन गरेर तुरुन्त सुरु गर्नुहोस्।"
+      },
+      "cloneModal": {
+        "title": "म्याद मिति प्रविष्ट गर्नुहोस्",
+        "subtitle": "यस परियोजनाको म्याद मिति प्रविष्ट गर्नुहोस्।",
+        "cloneButton": "क्लोन गर्नुहोस्",
+        "errors": {
+          "invalidDate": "कृपया मान्य मिति ढाँचा प्रविष्ट गर्नुहोस्।",
+          "invalidDateSubtext": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।"
+        }
+      },
+      "tableHeaders": {
+        "status": "स्थिति",
+        "productionDate": "सुरु मिति",
+        "completionDate": "समाप्ति मिति",
+        "linkTaxInvoice": "कर बीजक लिंक गर्नुहोस्",
+        "issuedStatus": "जारी"
+      }
+    },
+    "completed": {
+      "title": "संग्रहित परियोजनाहरू",
+      "filters": {
+        "all": "सबै",
+        "completed": "सम्पन्न",
+        "suspended": "निलम्बित"
+      },
+      "searchPlaceholder": "ग्राहक वा उत्पादनको नामबाट खोज्नुहोस्।",
+      "empty": {
+        "title": "अहिले संग्रहित परियोजना छैन।",
+        "description": "परियोजना सिर्जना भएपछि यहाँ देखिनेछन्।"
+      },
+      "deleteSuccess": "परियोजना मेटाइएको छ।",
+      "errors": {
+        "selectProject": "मेटाउन परियोजना चयन गर्नुहोस्।",
+        "deleteError": "परियोजना मेटाउँदा त्रुटि भयो।"
+      }
+    }
+  },
+  "production": {
+    "tabs": {
+      "delivery": "डेलिभरी",
+      "productionStatus": "उत्पादन बोर्ड",
+      "productionPlan": "उत्पादन योजना",
+      "productionHistory": "उत्पादन इतिहास",
+      "orderDocument": "अर्डर",
+      "taxInvoice": "कर बीजक",
+      "transactionStatement": "कारोबार विवरण"
+    },
+    "loadError": "परियोजना स्थिति लोड गर्दा त्रुटि",
+    "reloadError": "परियोजना स्थिति पुनः लोड गर्न असफल भयो",
+    "noTaxInvoice": "कर बीजक लिंक गरिएको छैन",
+    "linkTaxInvoice": "कृपया कर बीजक लिंक गर्नुहोस्",
+    "linkTaxInvoiceButton": "कर बीजक लिंक गर्नुहोस्",
+    "operationStatus": {
+      "pending": "पेन्डिङ",
+      "production": "प्रगतिमा",
+      "completed": "सम्पन्न"
+    },
+    "returnModal": {
+      "title": "फिर्ता उत्पादन दर्ता गर्नुहोस्",
+      "subtitle": "फिर्ता गर्न उत्पादन नाम र मात्रा प्रविष्ट गर्नुहोस्।",
+      "productNamePlaceholder": "उत्पादन चयन गर्नुहोस्",
+      "returnQuantity": "फिर्ता मात्रा",
+      "returnQuantityPlaceholder": "फिर्ता गर्ने मात्रा प्रविष्ट गर्नुहोस्",
+      "returnQuantityError": "कृपया फिर्ता मात्रा प्रविष्ट गर्नुहोस्",
+      "returnDate": "फिर्ता मिति",
+      "returnDatePlaceholder": "फिर्ता मिति प्रविष्ट गर्नुहोस्",
+      "returnDateError": "कृपया फिर्ता मिति प्रविष्ट गर्नुहोस्",
+      "register": "फिर्ता दर्ता गर्नुहोस्",
+      "selectProductError": "कृपया उत्पादन चयन गर्नुहोस्",
+      "inputError": "कृपया फिर्ता मात्रा र मिति प्रविष्ट गर्नुहोस्",
+      "registerError": "फिर्ता दर्ता गर्न असफल भयो",
+      "productionStatusTab": "उत्पादन स्थिति",
+      "noItems": "उपलब्ध वस्तु छैन"
+    },
+    "returnInfo": {
+      "title": "फिर्ता जानकारी",
+      "registerProductionButton": "उत्पादन दर्ता गर्नुहोस्",
+      "returnProduct": "फिर्ता उत्पादन",
+      "returnDate": "फिर्ता मिति",
+      "returnQuantity": "फिर्ता मात्रा",
+      "productionQuantity": "उत्पादन मात्रा",
+      "productionPlanTab": "उत्पादन योजना"
+    },
+    "registerProductionModal": {
+      "title": "उत्पादन लाममा दर्ता गरियो।",
+      "subtitle": "फिर्ता उत्पादनहरूको थप उत्पादन दर्ता गरिएको छ।\nके अहिले उत्पादन सुरु गर्ने?",
+      "startButton": "उत्पादन सुरु गर्नुहोस्",
+      "error": {
+        "registerFailed": "उत्पादन दर्ता गर्दा त्रुटि भयो।",
+        "materialShortage": "कृपया पहिले सामग्री दर्ता गर्नुहोस्।",
+        "retry": "कृपया पछि फेरि प्रयास गर्नुहोस्।"
+      }
+    },
+    "planChange": {
+      "title": "योजना परिवर्तन"
+    },
+    "productionPlanSaveModal": {
+      "title": "सुरक्षित गरेर जारी राख्ने?",
+      "subtitle": "परिवर्तनहरू सुरक्षित गरी अर्को चरणमा जाने?\nसुरक्षित जानकारी उत्पादन तालिका र कार्यप्रवाहमा प्रतिबिम्बित हुनेछ।"
+    },
+    "productionPlan": {
+      "errors": {
+        "parentPlanNotFound": "मूल योजना भेटिएन।",
+        "addPlanFailed": "थप उत्पादन योजना सिर्जना गर्दा त्रुटि भयो।",
+        "operationStatusPlanNotFound": "सञ्चालन स्थिति परिवर्तन गर्ने योजना भेटिएन।",
+        "operationStatusChangeFailed": "सञ्चालन स्थिति परिवर्तन गर्न असफल भयो।",
+        "operationStatusChangeError": "सञ्चालन स्थिति परिवर्तन गर्दा त्रुटि भयो।",
+        "deletePlanFailed": "उत्पादन योजना मेटाउन असफल भयो।",
+        "deleteError": "मेटाउँदा त्रुटि भयो।",
+        "saveFailed": "सुरक्षित गर्न असफल भयो।",
+        "dateFormatError": "मिति ढाँचा त्रुटि",
+        "timeConflict": "समय द्वन्द्व",
+        "equipmentConflict": "उपकरण द्वन्द्व",
+        "saveError": "उत्पादन योजना सुरक्षित गर्दा त्रुटि भयो।",
+        "statusChangeError": "परियोजना स्थिति परिवर्तन गर्दा त्रुटि भयो।",
+        "saveGeneralError": "सुरक्षित गर्दा त्रुटि भयो।"
+      },
+      "tableHeaders": {
+        "operationStatus": "सञ्चालन स्थिति",
+        "materialStatus": "सामग्री स्थिति"
+      },
+      "toast": {
+        "equipmentConflict": {
+          "text": "यो उपकरण अर्को परियोजनामा पहिले नै प्रयोग भइरहेको छ।",
+          "subtext": "दोहोरो दर्ता टार्न उपकरण परिवर्तन गर्नुहोस्।"
+        },
+        "timeConflict": {
+          "text": "यस समय खण्डमा यही उपकरण पहिले नै दर्ता छ।",
+          "subtext": "कृपया फरक समय खण्ड वा उपकरण चयन गर्नुहोस्।"
+        },
+        "deleteFailed": {
+          "text": "उत्पादन योजना मेटाउन सकिँदैन।",
+          "subtext": "उत्पादन मात्रा अपर्याप्त छ। मेटाउन मात्रा बढाउनुहोस्।"
+        },
+        "saveSuccess": {
+          "text": "परिवर्तनहरू सुरक्षित गरिए।",
+          "subtext": "सुरक्षित सामग्रीअनुसार उत्पादन अघि बढ्नेछ।"
+        },
+        "invalidDate": {
+          "text": "कृपया मान्य उत्पादन मिति वा अपेक्षित समाप्ति मिति प्रविष्ट गर्नुहोस्।",
+          "subtext": "कृपया YYYY-MM-DD 00:00 ढाँचामा प्रविष्ट गर्नुहोस्।"
+        }
+      }
+    },
+    "delivery": {
+      "company": "ग्राहक",
+      "quantity": "मात्रा",
+      "title": "डेलिभरी नोट",
+      "printConfirmTitle": "के डेलिभरी नोट प्रिन्ट गर्ने?",
+      "printConfirmDescription": "प्रिन्ट गर्नु अघि डेलिभरी नोट सामग्री फेरि समीक्षा गर्नुहोस्।",
+      "printButton": "डेलिभरी नोट प्रिन्ट गर्नुहोस्",
+      "printAllButton": "सबै डेलिभरी नोट प्रिन्ट गर्नुहोस्",
+      "titleWithNumber": "डेलिभरी नोट {number}",
+      "transactionStatementPrintTitle": "के कारोबार विवरण प्रिन्ट गर्ने?",
+      "transactionStatementPrintDescription": "प्रिन्ट गर्नु अघि कारोबार विवरण सामग्री फेरि समीक्षा गर्नुहोस्।",
+      "transactionStatementPrintButton": "कारोबार विवरण प्रिन्ट गर्नुहोस्",
+      "statusLabel": "डेलिभरी स्थिति",
+      "viewDeliveryNote": "डेलिभरी नोट हेर्नुहोस्",
+      "errors": {
+        "statusChangeFailed": "डेलिभरी स्थिति परिवर्तन गर्न असफल भयो।",
+        "enterDeliveryDate": "कृपया डेलिभरी मिति प्रविष्ट गर्नुहोस्।",
+        "dateChangeFailed": "डेलिभरी मिति परिवर्तन गर्न असफल भयो।",
+        "invalidDateFormat": "डेलिभरी मिति ढाँचा अमान्य छ",
+        "invalidDateFormatDescription": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।",
+        "retry": "कृपया फेरि प्रयास गर्नुहोस्।",
+        "enterValidDate": "कृपया मान्य डेलिभरी मिति प्रविष्ट गर्नुहोस्।",
+        "partialStatusChangeFailed": "केही उत्पादनको स्थिति परिवर्तन गर्न असफल भयो।"
+      },
+      "validation": {
+        "deliveryDateRequired": "कृपया डेलिभरी मिति प्रविष्ट गर्नुहोस्",
+        "deliveryDateFormat": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्"
+      },
+      "moveToStorage": {
+        "title": "के यो परियोजना संग्रहमा सार्ने?",
+        "subtitle": "सबै बाँकी डेलिभरी उत्पादनहरू सम्पन्न भनी चिन्ह लगाइनेछन् र परियोजना संग्रहमा सारिनेछ।",
+        "button": "संग्रहमा सार्नुहोस्"
+      },
+      "status": {
+        "pending": "पेन्डिङ",
+        "completed": "सम्पन्न"
+      }
+    },
+    "defectRate": {
+      "title": "दोष",
+      "totalProductionQuantity": "कुल उत्पादन मात्रा",
+      "totalProductionQuantityPlaceholder": "उत्पादन मात्रा प्रविष्ट गर्नुहोस्",
+      "defectQuantity": "दोष मात्रा",
+      "defectQuantityPlaceholder": "दोष मात्रा प्रविष्ट गर्नुहोस्",
+      "goodQuantity": "सही मात्रा",
+      "defectRate": "दोष दर (%)",
+      "errors": {
+        "defectQuantityCheck": "कृपया दोष मात्रा जाँच गर्नुहोस्।",
+        "defectQuantityExceedsTotal": "दोष मात्रा कुल उत्पादन मात्राभन्दा कम हुनुपर्छ"
+      }
+    },
+    "productionResultPanel": {
+      "title": "उत्पादन परिणाम इनपुट",
+      "errors": {
+        "invalidDate": "कृपया मान्य उत्पादन सुरु मिति वा समाप्ति मिति प्रविष्ट गर्नुहोस्।",
+        "invalidDateFormat": "कृपया YYYY-MM-DD 00:00 ढाँचामा प्रविष्ट गर्नुहोस्।",
+        "quantityRequired": "कृपया उत्पादन मात्रा प्रविष्ट गर्नुहोस्।",
+        "lotNumberRequired": "कृपया LOT नम्बर चयन गर्नुहोस्।",
+        "actualInputRequired": "कृपया वास्तविक इनपुट मात्रा प्रविष्ट गर्नुहोस्।",
+        "materialUsageSaveFailed": "सामग्री सुरक्षित गर्न असफल भयो।",
+        "saveFailed": "सुरक्षित गर्न असफल भयो।",
+        "saveError": "सुरक्षित गर्दा त्रुटि भयो।"
+      }
+    },
+    "lossRate": {
+      "title": "सामग्री इनपुट जानकारी"
+    },
+    "lotDropdown": {
+      "noAvailableLots": "उपलब्ध LOT छैन।"
+    },
+    "materialUsage": {
+      "materialName": "(वैकल्पिक) सामग्रीको नाम",
+      "lotNumber": "LOT नं.",
+      "lotNumberMessage": "इनबाउन्डमा LOT तोकियो",
+      "actualInput": "वास्तविक इनपुट",
+      "actualInputPlaceholder": "इनपुट मात्रा प्रविष्ट गर्नुहोस्",
+      "actualInputMessage": "प्रक्रियामा राखिएको वास्तविक मात्रा",
+      "cannotDeleteFirst": "पहिलो सामग्री प्रयोग जानकारी मेटाउन सकिँदैन।"
+    },
+    "productionInfo": {
+      "title": "उत्पादन विवरण",
+      "orderQuantity": "अर्डर मात्रा",
+      "productionQuantity": "उत्पादन मात्रा",
+      "timePerUnit": "प्रति एकाइ समय",
+      "startDate": "सुरु मिति",
+      "endDate": "समाप्ति मिति",
+      "validation": {
+        "quantityRequired": "कृपया उत्पादन मात्रा प्रविष्ट गर्नुहोस्",
+        "startDateRequired": "कृपया उत्पादन सुरु मिति प्रविष्ट गर्नुहोस्",
+        "endDateRequired": "कृपया उत्पादन समाप्ति मिति प्रविष्ट गर्नुहोस्"
+      }
+    },
+    "result": {
+      "theoreticalUsage": "सैद्धान्तिक प्रयोग",
+      "totalInput": "कुल इनपुट",
+      "lossRate": "हानि दर (स्वचालित)",
+      "lossRateMessage": "(कुल - सैद्धान्तिक) ÷ वास्तविक"
+    },
+    "substituteMaterial": {
+      "label": "वैकल्पिक"
+    },
+    "productionLog": {
+      "tableHeader": {
+        "materialStatus": "सामग्री स्थिति",
+        "completionDate": "समाप्ति मिति"
+      },
+      "buttons": {
+        "viewDetails": "विवरण हेर्नुहोस्",
+        "enterResult": "परिणाम प्रविष्ट गर्नुहोस्"
+      },
+      "memo": {
+        "title": "मेमो",
+        "writeButton": "मेमो लेख्नुहोस्",
+        "create": {
+          "title": "कृपया उत्पादन मेमो दर्ता गर्नुहोस्।",
+          "subtitle": "प्रविष्ट गरिएको मेमो उत्पादन स्थितिमा हेर्न सकिन्छ।",
+          "titlePlaceholder": "शीर्षक प्रविष्ट गर्नुहोस्।",
+          "contentPlaceholder": "मेमो प्रविष्ट गर्नुहोस्।",
+          "titleRequired": "कृपया शीर्षक प्रविष्ट गर्नुहोस्।",
+          "contentRequired": "कृपया सामग्री प्रविष्ट गर्नुहोस्।",
+          "createButton": "मेमो सिर्जना गर्नुहोस्",
+          "projectNotFound": "परियोजना जानकारी भेटिएन।",
+          "createFailed": "मेमो सिर्जना गर्न असफल भयो: {error}",
+          "unknownError": "अज्ञात त्रुटि भयो।"
+        },
+        "updateFailed": "मेमो अद्यावधिक गर्न असफल भयो: {error}",
+        "updateError": "मेमो अद्यावधिक गर्दा त्रुटि भयो।",
+        "toast": {
+          "saveSuccess": "परिवर्तनहरू सुरक्षित गरिए।",
+          "saveSuccessSubtext": "अद्यावधिक गरिएको मेमो सामग्री लागू गरिएको छ।"
+        }
+      },
+      "errors": {
+        "saveFailed": "सुरक्षित गर्न असफल भयो।",
+        "saveError": "सुरक्षित गर्दा त्रुटि भयो।"
+      },
+      "toast": {
+        "saveSuccess": "उत्पादन योजना सुरक्षित भयो।",
+        "saveSuccessSubtext": "परिवर्तनहरू लागू गरिए।",
+        "invalidDate": "कृपया मान्य उत्पादन मिति वा समाप्ति मिति प्रविष्ट गर्नुहोस्।",
+        "invalidDateFormat": "कृपया YYYY-MM-DD 00:00 ढाँचामा प्रविष्ट गर्नुहोस्।"
+      },
+      "empty": {
+        "title": "अहिले उत्पादन लग दर्ता छैन।",
+        "description": "उत्पादन उपकरण परिवर्तन गर्दा वा मेमो थप्दा लगहरू स्वतः रेकर्ड हुनेछन्।"
+      },
+      "noSelectedLog": {
+        "title": "अहिले लग चयन गरिएको छैन।",
+        "description": "विवरण हेर्न लगमा क्लिक गर्नुहोस्।"
+      }
+    }
+  },
+  "stock": {
+    "title": "मौज्दात",
+    "excelDownloadButton": "Excel टेम्प्लेट डाउनलोड गर्नुहोस्",
+    "addProductButton": "उत्पादन थप्नुहोस्",
+    "addMaterialButton": "सामग्री थप्नुहोस्",
+    "tabs": {
+      "product": "उत्पादन",
+      "material": "सामग्री"
+    },
+    "errors": {
+      "downloadFailed": "फाइल डाउनलोड गर्न असफल भयो।"
+    },
+    "toast": {
+      "duplicateMaterialCode": {
+        "text": "यो सामग्री कोड पहिले नै छ।",
+        "subtext": "कृपया फरक सामग्री कोडमा परिवर्तन गर्नुहोस्।"
+      },
+      "duplicateCodeNotRegistered": {
+        "product": "दोहोरो उत्पादन कोडहरू दर्ता गरिएनन्।",
+        "material": "दोहोरो सामग्री कोडहरू दर्ता गरिएनन्।"
+      }
+    },
+    "downloadFileName": {
+      "product": "Product_Registration_Form.xlsx",
+      "material": "Material_Registration_Form.xlsx"
+    },
+    "manualAddButton": "म्यानुअल रूपमा थप्नुहोस्",
+    "productionQuantity": "उत्पादन मात्रा",
+    "deliveryQuantity": "डेलिभरी मात्रा",
+    "connectButton": {
+      "material": "सामग्री लिंक गर्नुहोस्",
+      "product": "उत्पादन लिंक गर्नुहोस्"
+    },
+    "material": {
+      "searchPlaceholder": "सामग्री नाम वा कोडबाट खोज्नुहोस्।",
+      "empty": {
+        "title": "अहिले सामग्री छैन।",
+        "description": "सामग्री सिर्जना भएपछि यहाँ देखिनेछन्।"
+      },
+      "tableHeader": {
+        "name": "नाम",
+        "code": "कोड",
+        "materialStatus": "सामग्री स्थिति",
+        "expirationDateStatus": "समाप्ति स्थिति"
+      },
+      "expiryStatus": {
+        "risk": "जोखिम",
+        "safe": "सुरक्षित"
+      },
+      "packaging": {
+        "title": "सामग्री विभाजन इतिहास",
+        "orderBy": {
+          "expirationDate": "समाप्ति अनुसार",
+          "lotNumber": "प्राप्ति अनुसार"
+        },
+        "tableHeader": {
+          "masterLotNumber": "मास्टर LOT",
+          "subLotNumber": "उप LOT"
+        },
+        "empty": {
+          "title": "अहिले विभाजित सामग्री छैन।",
+          "description": "मास्टर सामग्री विभाजन गरेपछि यहाँ देखिनेछ।"
+        }
+      },
+      "stockIn": {
+        "title": "सामग्री स्टक-इन र LOT ट्र्याकिङ",
+        "repackagingButton": "LOT विभाजन गर्नुहोस्",
+        "tableHeader": {
+          "lotNumber": "LOT नं.",
+          "stockInQuantity": "भित्रिएको मात्रा",
+          "remainingQuantity": "बाँकी"
+        },
+        "empty": {
+          "title": "अहिले स्टक-इन इतिहास छैन।",
+          "description": "स्टक-इन इतिहास दर्ता भएपछि यहाँ देखिनेछ।"
+        },
+        "errors": {
+          "factoryIdNotSet": "कारखाना ID सेट गरिएको छैन।"
+        }
+      },
+      "stockOut": {
+        "title": "सामग्री प्रयोग इतिहास",
+        "tableHeader": {
+          "processDate": "खपत मिति",
+          "appliedLot": "लागू गरिएको LOT",
+          "usage": "प्रयोग"
+        },
+        "empty": {
+          "title": "अहिले प्रयोग इतिहास छैन।",
+          "description": "सामग्री प्रयोग भएपछि प्रयोग इतिहास यहाँ देखिनेछ।"
+        }
+      },
+      "quotationHistory": {
+        "tableHeader": {
+          "recentTransactionDate": "कारोबार मिति"
+        },
+        "empty": {
+          "title": "यस सामग्रीका लागि ग्राहक जानकारी छैन।",
+          "description": "यो सामग्री खरिद गर्ने ग्राहक जानकारी प्रविष्ट गर्दा एकाइ मूल्य देखिनेछ।"
+        }
+      },
+      "subMaterials": {
+        "title": "वैकल्पिक सामग्री",
+        "connectButton": "सामग्री लिंक गर्नुहोस्",
+        "tableHeader": {
+          "stockQuantity": "मौज्दात मात्रा",
+          "stockStatus": "स्थिति"
+        },
+        "empty": {
+          "title": "अहिले लिंक गरिएको सामग्री छैन।",
+          "description": "हालको सामग्रीको सट्टा प्रयोग गर्न सकिने सामग्रीहरू दर्ता गर्न सक्नुहुन्छ।"
+        }
+      },
+      "priceComparison": {
+        "title": "आपूर्तिकर्ता अनुसार मूल्य तुलना"
+      },
+      "productRequiringMaterial": {
+        "title": "यो सामग्री प्रयोग गर्ने उत्पादनहरू",
+        "empty": {
+          "title": "यस सामग्रीसँग लिंक भएका उत्पादन छैनन्।",
+          "description": "उत्पादन लिंक गर्दा ती उत्पादनमा प्रयोग हुने सामग्री यहाँ देखिनेछ।"
+        }
+      },
+      "detail": {
+        "materialInfoTitle": "सामग्री जानकारी",
+        "title": "सामग्री व्यवस्थापन",
+        "info": {
+          "labels": {
+            "materialName": "नाम",
+            "materialCode": "कोड",
+            "standardStock": "सुरक्षा मौज्दात",
+            "rop": "ROP",
+            "maxStock": "अधिकतम मौज्दात",
+            "stockStatus": "मौज्दात स्थिति"
+          },
+          "placeholders": {
+            "materialName": "(आवश्यक) सामग्रीको नाम प्रविष्ट गर्नुहोस्।",
+            "materialCode": "(आवश्यक) सामग्री कोड प्रविष्ट गर्नुहोस्।",
+            "specification": "(आवश्यक) विशेषता प्रविष्ट गर्नुहोस्।",
+            "unit": "एकाइ प्रविष्ट गर्नुहोस्।",
+            "currentStock": "हालको मौज्दात प्रविष्ट गर्नुहोस्।",
+            "standardStock": "सुरक्षा मौज्दात प्रविष्ट गर्नुहोस्।",
+            "rop": "ROP प्रविष्ट गर्नुहोस्।",
+            "maxStock": "उचित मौज्दात प्रविष्ट गर्नुहोस्।",
+            "expiryDays": "समाप्ति चेतावनी दिन प्रविष्ट गर्नुहोस्।"
+          }
+        },
+        "errors": {
+          "updateFailed": "सामग्री जानकारी अद्यावधिक गर्न असफल भयो।",
+          "repackagingDeleteFailed": "विभाजन इतिहास मेटाउन असफल भयो।",
+          "duplicateProductCode": "उत्पादन कोड पहिले नै छ।",
+          "duplicateProductCodeSubtext": "कृपया फरक उत्पादन कोड प्रयोग गर्नुहोस्।",
+          "duplicateMaterialCode": "सामग्री कोड पहिले नै छ।",
+          "duplicateMaterialCodeSubtext": "कृपया फरक सामग्री कोड प्रयोग गर्नुहोस्।"
+        },
+        "validation": {
+          "reenterValues": "कृपया मानहरू फेरि प्रविष्ट गर्नुहोस्।",
+          "maxStockGreaterThanRop": "अधिकतम मौज्दात सधैं ROP भन्दा बढी हुनुपर्छ।",
+          "ropGreaterThanStandardStock": "ROP सधैं सुरक्षा मौज्दात भन्दा बढी हुनुपर्छ।",
+          "maxStockGreaterThanStandardStock": "अधिकतम मौज्दात सधैं सुरक्षा मौज्दात भन्दा बढी हुनुपर्छ।"
+        }
+      },
+      "modals": {
+        "materialAddDropdown": {
+          "addIndividual": "म्यानुअल रूपमा थप्नुहोस्",
+          "addByExcel": "Excel मार्फत एकैपटक थप्नुहोस्"
+        },
+        "createSubstitute": {
+          "title": "प्रतिस्थापनयोग्य सामग्री लिंक गर्नुहोस्",
+          "searchPlaceholder": "सामग्री नाम वा कोडबाट खोज्नुहोस्।",
+          "empty": "लिंक गर्न सामग्री छैन।",
+          "errors": {
+            "fetchFailed": "सामग्री सूची ल्याउन असफल भयो:"
+          },
+          "modal": {
+            "title": "वैकल्पिक सामग्री"
+          }
+        },
+        "clientInfo": {
+          "title": "ग्राहक जानकारी प्रविष्ट गर्नुहोस्।",
+          "subtitle": "कागजात सिर्जना गर्दा दर्ता गरिएको जानकारी स्वतः लोड हुनेछ।",
+          "placeholders": {
+            "clientName": "ग्राहक नाम प्रविष्ट वा खोज्नुहोस्।"
+          }
+        },
+        "manualAdd": {
+          "placeholders": {
+            "materialName": "उदा.) पारदर्शी फिल्म"
+          },
+          "toast": {
+            "duplicateCode": {
+              "text": "यो सामग्री कोड पहिले नै छ।",
+              "subtext": "कृपया फरक सामग्री कोड प्रयोग गर्नुहोस्।"
+            },
+            "alreadyAdded": {
+              "text": "यो सामग्री कोड पहिले नै थपिएको छ।",
+              "subtext": "कृपया फरक सामग्री कोड प्रयोग गर्नुहोस्।"
+            }
+          },
+          "errors": {
+            "duplicateCode": "यो सामग्री कोड पहिले नै छ।",
+            "alreadyAdded": "यो सामग्री कोड पहिले नै थपिएको छ।"
+          }
+        },
+        "excelUpload": {
+          "title": {
+            "hasFiles": "कृपया अपलोड गरिएको फाइल जाँच गर्नुहोस्।",
+            "noFiles": {
+              "product": "मौज्दात दर्ता गर्न Excel फाइल अपलोड गर्नुहोस्।",
+              "material": "Excel फाइलमार्फत सामग्री सूची एकैपटक दर्ता गर्नुहोस्।"
+            }
+          },
+          "subtitle": {
+            "hasFiles": "कृपया फाइल जाँच गरेर अपलोड क्लिक गर्नुहोस्।",
+            "noFiles": "कृपया नमूना फाइल ढाँचाअनुसार भरेर अपलोड गर्नुहोस्।"
+          },
+          "toast": {
+            "productRegistrationFailed": "उत्पादन दर्ता असफल भयो।",
+            "materialRegistrationFailed": "सामग्री दर्ता असफल भयो।"
+          },
+          "errors": {
+            "tryAgain": "कृपया फेरि प्रयास गर्नुहोस्।",
+            "checkFileAndRetry": "कृपया फाइल जाँच गरेर फेरि प्रयास गर्नुहोस्।",
+            "noDataToUpload": "अपलोड गर्न डाटा छैन।",
+            "parseFailed": "Excel फाइल पार्स गर्न असफल भयो।",
+            "fileReadFailed": "फाइल पढ्न असफल भयो।",
+            "requiredFields": {
+              "product": "उत्पादन नाम, उत्पादन कोड, विशेषता र एकाइ आवश्यक छन्। कृपया सबै आवश्यक फिल्ड जाँच गर्नुहोस्।",
+              "material": "सामग्री नाम, सामग्री कोड, विशेषता र एकाइ आवश्यक छन्। कृपया सबै आवश्यक फिल्ड जाँच गर्नुहोस्।"
+            },
+            "codeAlreadyExists": "{code} {type} पहिले नै छ। कृपया फाइल जाँच गरेर फेरि प्रयास गर्नुहोस्।",
+            "unknownError": "त्रुटि भयो।"
+          },
+          "excelColumns": {
+            "productName": "उत्पादनको नाम",
+            "materialName": "सामग्रीको नाम",
+            "productCode": "उत्पादन कोड",
+            "materialCode": "सामग्री कोड",
+            "specification": "विशेषता",
+            "unit": "एकाइ",
+            "currentStock": "हालको मौज्दात",
+            "minStock": "न्यूनतम मौज्दात",
+            "avgProductionTime": "औसत चक्र समय (सेकेन्ड)",
+            "note": "टिप्पणीहरू"
+          },
+          "duplicateCheck": {
+            "keyword": "दोहोरो",
+            "alreadyExists": "पहिले नै छ"
+          }
+        },
+        "stockInDetail": {
+          "detailInfo": "विवरण",
+          "labels": {
+            "stockInQuantity": "भित्रिएको मात्रा",
+            "remainingQuantity": "बाँकी मात्रा"
+          },
+          "errors": {
+            "historyIdNotFound": {
+              "text": "इतिहास ID भेटिएन।",
+              "subtext": "कृपया मान्य इतिहास चयन गर्नुहोस्।"
+            },
+            "invalidExpirationDate": {
+              "text": "कृपया मान्य समाप्ति मिति प्रविष्ट गर्नुहोस्।",
+              "subtext": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।"
+            },
+            "updateFailed": {
+              "text": "अद्यावधिक असफल भयो।",
+              "subtext": "कृपया पछि फेरि प्रयास गर्नुहोस्।"
+            }
+          }
+        },
+        "materialEnrollment": {
+          "title": {
+            "success": "सामग्रीहरू थपिएका छन्।",
+            "default": "यस ग्राहकबाट खरिद गरिएका सामग्री दर्ता गर्नुहोस्।"
+          },
+          "subtitle": {
+            "success": "थपिएका सामग्री सूचीमा तुरुन्त हेर्न सकिन्छ।",
+            "default": "प्रविष्ट गरिएको ग्राहकबाट वास्तविक रूपमा खरिद गरिएका सामग्रीको जानकारी प्रविष्ट गर्नुहोस्।"
+          },
+          "searchPlaceholder": "सामग्रीको नामबाट खोज्नुहोस्।",
+          "tableHeader": {
+            "name": "नाम",
+            "total": "कुल"
+          },
+          "errors": {
+            "factoryNotFound": "कारखाना जानकारी भेटिएन। कृपया पछि फेरि प्रयास गर्नुहोस्।",
+            "createFailed": "सामग्री इतिहास सिर्जना गर्न असफल भयो।"
+          }
+        },
+        "productEnrollment": {
+          "title": "यस सामग्रीसँग लिंक गर्ने उत्पादन दर्ता गर्नुहोस्।",
+          "subtitle": "उत्पादन चयन वा थप्नुहोस्, त्यसपछि प्रत्येक उत्पादन निर्माण गर्न आवश्यक सामग्री इनपुट मात्रा सेट गर्नुहोस्।",
+          "searchPlaceholder": "उत्पादन नामबाट खोज्नुहोस्।",
+          "toast": {
+            "alreadyConnected": "यो उत्पादन पहिले नै लिंक गरिएको छ।",
+            "quantityNotEntered": {
+              "text": "प्रयोग मात्रा प्रविष्ट गरिएको छैन।",
+              "subtext": "कृपया प्रयोग मात्रा प्रविष्ट गर्नुहोस्।"
+            }
+          },
+          "errors": {
+            "factoryNotFound": "कारखाना जानकारी भेटिएन। कृपया पछि फेरि प्रयास गर्नुहोस्।"
+          }
+        },
+        "manualAddProduct": {
+          "labels": {
+            "materialInputQuantity": "सामग्री इनपुट मात्रा"
+          },
+          "errors": {
+            "duplicateCode": "यो उत्पादन कोड पहिले नै छ।"
+          }
+        },
+        "packagingDetail": {
+          "detailInfo": "विवरण",
+          "deleteWarning": "मेटाएपछि रेकर्ड र मौज्दात कटौती पुनःप्राप्त गर्न सकिँदैन।",
+          "toast": {
+            "updateSuccess": {
+              "text": "अद्यावधिक सम्पन्न भयो।",
+              "subtext": "परिवर्तनहरू सुरक्षित गरिए।"
+            },
+            "createSuccess": {
+              "text": "विभाजन इतिहास सिर्जना गरिएको छ",
+              "subtext": "सामग्री विभाजन इतिहास खण्डमा विभाजन इतिहास हेर्न सक्नुहुन्छ।"
+            }
+          },
+          "inputArea": {
+            "placeholders": {
+              "quantity": "(आवश्यक) विभाजन गर्ने मात्रा प्रविष्ट गर्नुहोस्।",
+              "expirationDate": "समाप्ति मिति प्रविष्ट गर्नुहोस्"
+            },
+            "errors": {
+              "invalidExpirationDate": {
+                "text": "कृपया मान्य समाप्ति मिति प्रविष्ट गर्नुहोस्।",
+                "subtext": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।"
+              },
+              "quantityCheck": {
+                "text": "कृपया मात्रा फेरि जाँच गर्नुहोस्।",
+                "subtext": "मूल इतिहासमा बाँकी मात्रा अपर्याप्त छ।"
+              },
+              "createFailed": {
+                "text": "विभाजन इतिहास सिर्जना गर्दा त्रुटि भयो।"
+              },
+              "updateFailed": {
+                "text": "विभाजन इतिहास अद्यावधिक गर्दा त्रुटि भयो।"
+              },
+              "retryLater": "कृपया पछि फेरि प्रयास गर्नुहोस्।"
+            }
+          },
+          "usageHistory": {
+            "title": "विभाजित सामग्री प्रयोग इतिहास",
+            "tableHeader": {
+              "usage": "सामग्री प्रयोग"
+            },
+            "empty": {
+              "title": "अहिले प्रयोग इतिहास छैन।",
+              "description": "विभाजित सामग्री प्रयोग भएपछि प्रयोग इतिहास यहाँ देखिनेछ।"
+            }
+          }
+        }
+      }
+    },
+    "product": {
+      "searchPlaceholder": "उत्पादन नाम वा कोडबाट खोज्नुहोस्।",
+      "empty": {
+        "title": "अहिले उत्पादन छैन।",
+        "description": "उत्पादन सिर्जना भएपछि यहाँ देखिनेछन्।"
+      },
+      "bom": {
+        "title": "BOM/प्याकेजिङ रेसिपी",
+        "tooltip": "प्रयोग मात्रा भनेको एउटा तयार उत्पादन बनाउन आवश्यक सामग्री मात्रा हो",
+        "tableHeader": {
+          "usageQuantity": "प्रयोग मात्रा",
+          "substituteMaterials": "वैकल्पिक",
+          "stockStatus": "मौज्दात"
+        },
+        "stockStatus": {
+          "empty": {
+            "title": "यस उत्पादनसँग लिंक गरिएको सामग्री छैन।",
+            "description": "सामग्री लिंक गरेपछि मौज्दात स्थिति यहाँ जाँच गर्न सक्नुहुन्छ।"
+          }
+        },
+        "stockStatusItem": {
+          "errors": {
+            "quantityNotEntered": {
+              "text": "प्रयोग मात्रा प्रविष्ट गरिएको छैन।",
+              "subtext": "कृपया प्रयोग मात्रा प्रविष्ट गर्नुहोस्।"
+            }
+          }
+        }
+      },
+      "modals": {
+        "productAddDropdown": {
+          "addIndividual": "म्यानुअल रूपमा थप्नुहोस्",
+          "addByExcel": "Excel मार्फत एकैपटक थप्नुहोस्"
+        },
+        "connectMaterial": {
+          "title": "उत्पादनसँग लिंक गर्न सामग्री चयन वा थप्नुहोस्।",
+          "subtitle": "सामग्री चयन वा थपेपछि प्रयोग मात्रा सेट गर्नुहोस्।",
+          "searchPlaceholder": "सामग्रीको नामबाट खोज्नुहोस्।",
+          "toast": {
+            "alreadyConnected": "यो सामग्री पहिले नै लिंक गरिएको छ।",
+            "quantityNotEntered": {
+              "text": "प्रयोग मात्रा प्रविष्ट गरिएको छैन।",
+              "subtext": "कृपया प्रयोग मात्रा प्रविष्ट गर्नुहोस्।"
+            },
+            "factoryNotFound": "कारखाना जानकारी उपलब्ध छैन।",
+            "createFailed": "नयाँ सामग्री सिर्जना गर्न असफल भयो।",
+            "cannotGetId": "नयाँ सामग्री ID ल्याउन सकिँदैन।",
+            "connectFailed": "सामग्री लिंक गर्न असफल भयो।",
+            "connectError": "सामग्री लिंक गर्दा त्रुटि भयो।"
+          }
+        }
+      },
+      "detail": {
+        "title": "उत्पादन व्यवस्थापन",
+        "infoTitle": "उत्पादन जानकारी",
+        "labels": {
+          "productName": "नाम",
+          "productCode": "कोड"
+        },
+        "placeholders": {
+          "currentStock": "हालको मौज्दात मात्रा प्रविष्ट गर्नुहोस्।"
+        },
+        "errors": {
+          "updateFailed": "उत्पादन अद्यावधिक गर्न असफल भयो।",
+          "createFailed": "उत्पादन सिर्जना गर्न असफल भयो।",
+          "saveError": "सुरक्षित गर्दा त्रुटि भयो।",
+          "factoryIdNotSet": "कारखाना ID सेट गरिएको छैन।",
+          "quantitySaveFailed": "मात्रा परिवर्तन सुरक्षित गर्न असफल भयो।",
+          "connectionDeleteFailed": "जडान मेटाउन असफल भयो:",
+          "connectionDeleteError": "जडान मेटाउँदा त्रुटि भयो।",
+          "unknownError": "अज्ञात त्रुटि"
+        }
+      },
+      "productHistory": {
+        "title": "मौज्दात आवागमन इतिहास",
+        "tooltip": "हालको मौज्दातमा असर नपर्ने अवस्थामा, यो फिर्ताका कारण अघिल्लो स्टक-आउट रद्द गरिएको हो।",
+        "empty": {
+          "title": "अहिले मौज्दात इतिहास दर्ता छैन।",
+          "text": "स्टक-इन वा स्टक-आउट सम्बन्धित मौज्दात इतिहास दर्ता भएपछि यहाँ जाँच गर्न सक्नुहुन्छ।"
+        },
+        "tableHeader": {
+          "processDate": "मिति",
+          "movementLog": "आवागमन लग"
+        },
+        "projectStockHistoryModal": {
+          "title": "मौज्दात आवागमन इतिहास",
+          "tableHeader": {
+            "processDate": "मिति"
+          },
+          "empty": {
+            "text": "मौज्दात इतिहास परिमार्जन हुँदा यहाँ जाँच गर्न सक्नुहुन्छ।"
+          }
+        }
+      }
+    },
+    "stockLocation": {
+      "title": {
+        "material": "गोदाम स्थान",
+        "product": "गोदाम स्थान"
+      },
+      "modal": {
+        "title": {
+          "add": "गोदाम स्थान थप्नुहोस्",
+          "update": "गोदाम स्थान"
+        },
+        "labels": {
+          "warehouseLocationName": "गोदाम स्थान",
+          "detailLocation": "विस्तृत स्थान",
+          "memo": "मेमो",
+          "warehousePhotos": "गोदाम फोटोहरू"
+        },
+        "placeholders": {
+          "warehouseLocationName": "भवन A, तेस्रो तला, र्याक B-12",
+          "detailLocation": "बायाँबाट दोस्रो शेल्फ, भुइँबाट तेस्रो शेल्फ",
+          "memo": "फोर्कलिफ्ट प्रवेश निषेध, सामग्री विभाजन क्षेत्र आदि"
+        },
+        "errors": {
+          "warehouseLocationNameRequired": "कृपया गोदाम स्थान नाम प्रविष्ट गर्नुहोस्।"
+        },
+        "imageAlt": "गोदाम फोटो {index}"
+      },
+      "empty": {
+        "title": "अहिले गोदाम स्थान दर्ता गरिएको छैन।",
+        "description": {
+          "material": "सामग्री भण्डारण हुने गोदाम दर्ता गर्न [थप्नुहोस्] बटन क्लिक गर्नुहोस्।",
+          "product": "उत्पादन भण्डारण हुने गोदाम दर्ता गर्न [थप्नुहोस्] बटन क्लिक गर्नुहोस्।"
+        }
+      },
+      "placeholders": {
+        "warehouseLocation": "गोदाम स्थान प्रविष्ट गर्नुहोस्।"
+      }
+    }
+  },
+  "quotation": {
+    "errors": {
+      "factoryNotFound": "कारखाना जानकारी भेटिएन।",
+      "unknownError": "अज्ञात त्रुटि",
+      "invalidDateFormat": "मिति ढाँचा अमान्य छ",
+      "saveDraftFailed": "ड्राफ्ट सुरक्षित गर्न असफल भयो",
+      "startProductionFailed": "उत्पादन सुरु गर्न असफल भयो।",
+      "startProductionFailedSubtext": "हालको इनपुट ड्राफ्टको रूपमा सुरक्षित गरिएको छ। कृपया फेरि प्रयास गर्नुहोस्।",
+      "noAvailableEquipment": "उपलब्ध उपकरण छैन।",
+      "noAvailableEquipmentSubtext": "कृपया उपकरण दर्ता गरी उत्पादन सुरु गर्न फेरि प्रयास गर्नुहोस्।",
+      "equipmentQueryError": "उपकरण सोधपुछ गर्दा त्रुटि भयो।",
+      "equipmentQueryErrorSubtext": "कृपया फेरि प्रयास गर्नुहोस्।",
+      "invalidDateFormatError": "मिति ढाँचा अमान्य छ।",
+      "invalidDateFormatSubtext": "कृपया YYYY-MM-DD ढाँचामा मिति प्रविष्ट गर्नुहोस्।",
+      "validDueDateRequired": "कृपया मान्य म्याद मिति प्रविष्ट गर्नुहोस्।",
+      "dueDateFormat": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।",
+      "allProductsRequired": "अर्डर पुष्टि गर्न सबै उत्पादनमा मात्रा र एकाइ मूल्य प्रविष्ट हुनुपर्छ।"
+    },
+    "emailView": {
+      "pdfGenerationError": "PDF सिर्जना गर्दा त्रुटि भयो।",
+      "emailNotEntered": "ग्राहक इमेल प्रविष्ट गरिएको छैन। कृपया ग्राहक जानकारीमा इमेल जाँच गर्नुहोस्।",
+      "emailSendFailed": "इमेल पठाउन असफल भयो।",
+      "sendEmailTitle": "के {documentTitle} इमेलबाट पठाउने?",
+      "sendEmailDescription": "प्रापक र विषय जाँच गरेर इमेल पठाउनुहोस्।",
+      "sendButton": "{documentTitle} पठाउनुहोस्"
+    },
+    "enlargeImage": {
+      "alt": "ठूलो पारिएको छवि"
+    },
+    "needInfoModal": {
+      "title": "इमेल पठाउन कम्पनी जानकारी आवश्यक छ",
+      "subtitle": "तपाईंको कम्पनी जानकारी दर्ता छैन, त्यसैले कोटेशनमा प्रेषक जानकारी खाली छ। कृपया पहिले कम्पनी जानकारी प्रविष्ट गर्नुहोस्।",
+      "goToCompanyInfo": "कम्पनी जानकारीमा जानुहोस्"
+    },
+    "printView": {
+      "printTitle": "के {documentTitle} प्रिन्ट गर्ने?",
+      "printDescription": "प्रिन्ट गर्नु अघि {documentTitle} सामग्री फेरि समीक्षा गर्नुहोस्।",
+      "printButton": "{documentTitle} प्रिन्ट गर्नुहोस्"
+    },
+    "productEnrollment": {
+      "addExistingProduct": "अवस्थित उत्पादन थप्नुहोस्",
+      "addNewProduct": "नयाँ उत्पादन थप्नुहोस्"
+    },
+    "startProductionModal": {
+      "title": "के यो अर्डरबाट उत्पादन सुरु गर्ने?",
+      "subtitle": "यदि यो पुष्टि गरिएको अर्डर हो भने, 'उत्पादन सुरु गर्नुहोस्' क्लिक गर्नुहोस्।",
+      "startButton": "उत्पादन सुरु गर्नुहोस्"
+    },
+    "buttonSection": {
+      "viewTaxInvoice": "कर बीजक हेर्नुहोस्",
+      "createTaxInvoice": "कर बीजक सिर्जना गर्नुहोस्",
+      "sendEmail": "इमेल पठाउनुहोस्",
+      "saveDraft": "ड्राफ्ट सुरक्षित गर्नुहोस्",
+      "confirmOrder": "अर्डर पुष्टि गर्नुहोस्",
+      "tooltip": {
+        "upgradeToPartners": "कर र लेखा सुविधा प्रयोग गर्न\nPartners योजनामा अपग्रेड गर्नुहोस्।",
+        "confirmOrderFirst": "अर्डर पुष्टि गरेपछि कर बीजक सिर्जना गर्न सक्नुहुन्छ।"
+      }
+    },
+    "history": {
+      "title": "अनुरोध इतिहास",
+      "empty": {
+        "title": "अहिले इतिहास छैन।",
+        "description": "यो नयाँ दर्ता गरिएको उत्पादन हो,\nत्यसैले अघिल्लो एकाइ मूल्य वा मात्रा रेकर्ड छैन।"
+      }
+    },
+    "inputSection": {
+      "placeholders": {
+        "dueDate": "म्याद मिति प्रविष्ट गर्नुहोस्।",
+        "managerName": "प्रबन्धक नाम प्रविष्ट गर्नुहोस्।"
+      },
+      "errors": {
+        "invalidBusinessRegistrationNumber": "व्यवसाय दर्ता नम्बर ढाँचा अमान्य छ।",
+        "invalidDateFormat": "कृपया YYYY-MM-DD ढाँचामा प्रविष्ट गर्नुहोस्।",
+        "invalidEmail": "इमेल ढाँचा अमान्य छ।",
+        "invalidPhone": "फोन नम्बर ढाँचा अमान्य छ।",
+        "invalidFax": "फ्याक्स नम्बर ढाँचा अमान्य छ।"
+      }
+    },
+    "productItem": {
+      "searchProductName": "उत्पादन नाम खोज्नुहोस्"
+    },
+    "toast": {
+      "emailSent": "इमेल सफलतापूर्वक पठाइयो।",
+      "ocrNotice": {
+        "text": "यो सामग्री OCR बाट पढिएको हो। कृपया संख्या र पाठ फेरि जाँच गर्नुहोस्।",
+        "subtext": "विशेष गरी मात्रा, एकाइ मूल्य, कुल रकम र म्याद मितिलाई मूल कागजातसँग सावधानीपूर्वक तुलना गर्नुहोस्।"
+      }
+    },
+    "requestInfo": {
+      "title": "अनुरोध जानकारी",
+      "orderTitle": "अर्डर जानकारी",
+      "addProduct": "उत्पादन थप्नुहोस्",
+      "empty": {
+        "title": "अहिले अनुरोध जानकारी छैन।",
+        "description": "एकाइ मूल्य मापन गर्न उत्पादनहरू थप्नुहोस्।"
+      },
+      "toast": {
+        "ocrUnmatchedProducts": "केही वस्तु उत्पादनसँग मिलाउन सकिएन।",
+        "ocrUnmatchedProductsSubtext": "खाली पङ्क्ति भर्न उत्पादन नामबाट खोज्नुहोस्।"
+      }
+    },
+    "tabArea": {
+      "history": "इतिहास"
+    },
+    "titleSec": {
+      "enterClientName": "कृपया ग्राहक नाम प्रविष्ट गर्नुहोस्।",
+      "toast": {
+        "cannotSaveDraft": "ड्राफ्ट सुरक्षित गर्न सकिँदैन।",
+        "clientNameRequired": "ड्राफ्ट सुरक्षित गर्न ग्राहक नाम आवश्यक छ।"
+      }
+    }
+  },
+  "setting": {
+    "title": "सेटिङ",
+    "tabs": {
+      "system": "प्रणाली",
+      "master": "मास्टर डाटा"
+    },
+    "masterData": {
+      "chips": {
+        "facility": "सुविधा",
+        "client": "ग्राहक",
+        "unit": "एकाइ रूपान्तरण"
+      },
+      "placeholders": {
+        "clientSearch": "ग्राहक नाम, फोन नम्बर आदि बाट खोज्नुहोस्।",
+        "facilitySearch": "सुविधा नामबाट खोज्नुहोस्।"
+      },
+      "errors": {
+        "equipmentDeleteFailed": "उपकरण मेटाउँदा त्रुटि भयो।",
+        "factoryNotFound": "कारखाना जानकारी भेटिएन। कृपया पछि फेरि प्रयास गर्नुहोस्।",
+        "clientDeleteFailed": "ग्राहक मेटाउँदा त्रुटि भयो।"
+      },
+      "client": {
+        "accountInfo": {
+          "title": "भुक्तानी खाता जानकारी",
+          "bankName": "बैंकको नाम",
+          "bankNamePlaceholder": "बैंकको नाम प्रविष्ट गर्नुहोस्।",
+          "accountNumber": "खाता नं.",
+          "accountNumberPlaceholder": "खाता नम्बर प्रविष्ट गर्नुहोस्।",
+          "holder": "खातावाला",
+          "holderPlaceholder": "खातावालाको नाम प्रविष्ट गर्नुहोस्।"
+        },
+        "clientInfo": {
+          "title": "ग्राहक जानकारी",
+          "clientType": "ग्राहक प्रकार"
+        },
+        "depositorInfo": {
+          "title": "जम्माकर्ता जानकारी",
+          "depositorName": "जम्माकर्ता",
+          "depositorNamePlaceholder": "जम्माकर्ताको नाम प्रविष्ट गर्नुहोस्।"
+        },
+        "empty": {
+          "title": "अहिले ग्राहक जानकारी छैन।",
+          "description": "ग्राहक जानकारी सिर्जना भएपछि यहाँ देखिनेछ।"
+        },
+        "tableHeader": {
+          "clientType": "प्रकार"
+        },
+        "documents": {
+          "title": "कागजात कक्ष"
+        }
+      },
+      "facility": {
+        "empty": {
+          "title": "अहिले सुविधा छैन।",
+          "description": "सुविधा थपिएपछि यहाँ देखिनेछन्।"
+        },
+        "toast": {
+          "priorityConflict": {
+            "text": "प्राथमिकता अर्को सुविधासँग द्वन्द्वमा छ।",
+            "subtext": "कृपया प्राथमिकता परिमार्जन गर्नुहोस्।"
+          }
+        },
+        "detailPanel": {
+          "title": "सुविधा व्यवस्थापन",
+          "facilityInfo": "सुविधा जानकारी",
+          "facilityName": "नाम",
+          "facilityNamePlaceholder": "(आवश्यक) सुविधा नाम प्रविष्ट गर्नुहोस्।",
+          "operationStatus": "स्थिति",
+          "status": {
+            "standby": "स्ट्यान्डबाइ",
+            "running": "चलिरहेको"
+          },
+          "priority": "प्राथमिकता",
+          "priorityPlaceholder": "(आवश्यक) प्राथमिकता प्रविष्ट गर्नुहोस्।",
+          "location": "स्थान",
+          "locationPlaceholder": "स्थान प्रविष्ट गर्नुहोस्।",
+          "productionHistory": "उत्पादन इतिहास",
+          "unitTime": "प्रति एकाइ समय",
+          "empty": {
+            "title": "अहिले उत्पादन रेकर्ड छैन।",
+            "description": "यस सुविधाबाट उत्पादन सुरु भएपछि सूची देखिनेछ।"
+          },
+          "errors": {
+            "invalidPriority": "कृपया १ वा सोभन्दा ठूलो संख्या प्रविष्ट गर्नुहोस्।",
+            "updateFailed": "सुविधा जानकारी अद्यावधिक गर्न असफल भयो: ",
+            "createFailed": "सुविधा सिर्जना गर्न असफल भयो: ",
+            "factoryNotFound": "कारखाना जानकारी भेटिएन। कृपया फेरि लगइन गर्नुहोस्।",
+            "unknownError": "अज्ञात त्रुटि"
+          }
+        }
+      },
+      "unit": {
+        "title": "एकाइ रूपान्तरण",
+        "standardUnit": "मानक एकाइ",
+        "conversionUnit": "रूपान्तरण एकाइ",
+        "conversionFormula": "रूपान्तरण सूत्र",
+        "convert": "एकाइ रूपान्तरण गर्नुहोस्",
+        "placeholders": {
+          "standardUnit": "मानक एकाइ प्रविष्ट गर्नुहोस्।",
+          "conversionUnit": "रूपान्तरण एकाइ प्रविष्ट गर्नुहोस्।",
+          "search": "सामग्री वा उत्पादन नामबाट खोज्नुहोस्।"
+        },
+        "errors": {
+          "enterConversionValue": "कृपया रूपान्तरण मान प्रविष्ट गर्नुहोस्।",
+          "enterConversionUnit": "कृपया रूपान्तरण एकाइ प्रविष्ट गर्नुहोस्।",
+          "addFailed": "एकाइ थप्न असफल भयो।"
+        },
+        "preview": {
+          "autoCalculateDescription": "सबै मान प्रविष्ट भएपछि रूपान्तरण स्वतः गणना हुनेछ।",
+          "materialQuestion": "प्राप्त गर्दा १ {standardUnit} कति {conversionUnit} हो?",
+          "productQuestion": "डेलिभरी गर्दा १ {conversionUnit} कति {standardUnit} हो?",
+          "unitDirection": "मानक एकाइ → रूपान्तरण एकाइ"
+        },
+        "empty": {
+          "title": "अहिले एकाइ छैन।",
+          "description": "एकाइ थपिएपछि यहाँ देखिनेछन्।",
+          "noConversionInfo": "यस वस्तुका लागि एकाइ रूपान्तरण जानकारी छैन।"
+        },
+        "tableHeader": {
+          "name": "नाम",
+          "standardUnit": "मानक एकाइ",
+          "conversionUnit": "रूपान्तरण एकाइ",
+          "conversionFormula": "रूपान्तरण सूत्र"
+        }
+      }
+    },
+    "systemSetting": {
+      "chips": {
+        "general": "सामान्य",
+        "permission": "अनुमति",
+        "subscription": "सदस्यता"
+      },
+      "general": {
+        "editPhoto": {
+          "changePhoto": "परिवर्तन गर्नुहोस्",
+          "deletePhoto": "मेटाउनुहोस्"
+        },
+        "deleteAccountModal": {
+          "title": "खाता मेटाउने?",
+          "subtitle": "सबै जानकारी स्थायी रूपमा मेटिनेछ र पुनःप्राप्त गर्न सकिँदैन।"
+        },
+        "photoUploadModal": {
+          "title": {
+            "hasFiles": "कृपया अपलोड गरिएको फाइल जाँच गर्नुहोस्।",
+            "noFiles": "कृपया नयाँ प्रोफाइल फोटो अपलोड गर्नुहोस्।"
+          },
+          "subtitle": {
+            "hasFiles": "कृपया फाइल जाँच गरेर अपलोड क्लिक गर्नुहोस्।",
+            "noFiles": "JPG र PNG छवि फाइल मात्र अपलोड गर्न सकिन्छ।"
+          }
+        },
+        "companyInfo": {
+          "title": "कम्पनी जानकारी",
+          "errors": {
+            "companyNameRequired": "कृपया कम्पनी नाम प्रविष्ट गर्नुहोस्।"
+          },
+          "toast": {
+            "saveSuccess": "सफलतापूर्वक सुरक्षित भयो।",
+            "saveSuccessSubtext": "तपाईंको कम्पनी जानकारी अद्यावधिक भयो।"
+          }
+        },
+        "deleteAccount": {
+          "title": "खाता मेटाउनुहोस्",
+          "description": "खाता मेटाएपछि फिर्ता गर्न सकिँदैन। मेटाएपछि सबै व्यक्तिगत जानकारी र प्रयोग इतिहास तुरुन्त हटाइनेछ र पुनःप्राप्त गर्न सकिँदैन। जारी राख्ने?",
+          "buttonText": "खाता मेटाउनुहोस्"
+        },
+        "languageSetting": {
+          "title": "भाषा सेटिङ",
+          "selectLanguage": "भाषा चयन गर्नुहोस्",
+          "errors": {
+            "changeFailed": "भाषा परिवर्तन गर्न असफल भयो",
+            "tryAgain": "कृपया पछि फेरि प्रयास गर्नुहोस्।"
+          }
+        },
+        "profile": {
+          "title": "प्रोफाइल जानकारी",
+          "toast": {
+            "saveSuccess": "सफलतापूर्वक सुरक्षित भयो।",
+            "saveSuccessSubtext": "तपाईंको प्रोफाइल जानकारी अद्यावधिक भयो।"
+          },
+          "errors": {
+            "imageUploadFailed": "छवि अपलोड गर्न असफल भयो।",
+            "updateFailed": "प्रोफाइल जानकारी अद्यावधिक गर्न असफल भयो।",
+            "updateError": "प्रोफाइल जानकारी अद्यावधिक गर्दा त्रुटि भयो।"
+          }
+        }
+      },
+      "permission": {
+        "roles": {
+          "admin": "प्रशासक",
+          "manager": "सञ्चालक",
+          "prod_manager": "उत्पादन प्रबन्धक",
+          "viewer": "दर्शक"
+        },
+        "descriptions": {
+          "admin": "सबै मेनु र सेटिङ पहुँच गर्न सक्छ।\nप्रयोगकर्ता व्यवस्थापन, कागजात सिर्जना र अनुमति कन्फिगर गर्न सक्छ।",
+          "manager": "मुख्य सुविधाहरू (कोटेशन, उत्पादन व्यवस्थापन आदि) पहुँच गर्न सक्छ।\nप्रणाली सेटिङ बाहेक अधिकांश काम गर्न सक्छ।",
+          "prod_manager": "उत्पादन योजना र कार्य आदेश जस्ता उत्पादन सम्बन्धित सुविधा पहुँच गर्न सक्छ।\nउत्पादन प्रगति व्यवस्थापन सम्बन्धित अधिकांश काम गर्न सक्छ।",
+          "viewer": "डाटा मात्र हेर्न सक्छ। सिर्जना, परिमार्जन वा मेटाउने अनुमति छैन।"
+        },
+        "inviteModal": {
+          "title": "Factory X मा टोली सदस्यहरू आमन्त्रण गर्नुहोस्।",
+          "subtitle": "आमन्त्रण गर्न चाहेको व्यक्तिको इमेल प्रविष्ट गरी अनुमति सेट गर्नुहोस्।",
+          "authButton": "अनुमति",
+          "memberTitle": "सदस्यहरू",
+          "inviteButton": "आमन्त्रण गर्नुहोस्",
+          "successTitle": "आमन्त्रण सम्पन्न भयो।",
+          "successSubtitle": "प्रविष्ट गरिएको इमेलमा आमन्त्रण लिंक पठाइएको छ।\nटोली सदस्यले दर्ता पूरा गरेपछि अनुमति स्वतः लागू हुनेछ।",
+          "errors": {
+            "emailRequired": "कृपया इमेल प्रविष्ट गर्नुहोस्।",
+            "emailInvalid": "कृपया मान्य इमेल ढाँचा प्रविष्ट गर्नुहोस्।",
+            "cannotInvite": "यो प्रयोगकर्तालाई आमन्त्रण गर्न सकिँदैन।",
+            "cannotInviteSubtext": "उनी प्रशासक हुन् वा पहिले नै अर्को कारखानामा आबद्ध छन्।",
+            "inviteFailed": "आमन्त्रण असफल भयो।",
+            "inviteError": "आमन्त्रण प्रशोधन गर्दा त्रुटि भयो।",
+            "tryAgain": "कृपया पछि फेरि प्रयास गर्नुहोस्।",
+            "factoryNotFound": "कारखाना जानकारी भेटिएन।",
+            "serverConnectionFailed": "सर्भरमा जडान गर्न असफल भयो।"
+          }
+        },
+        "deleteTeamMemberModal": {
+          "title": "यो टोली सदस्य मेटाउने?",
+          "subtitle": "मेटाएपछि यो टोली सदस्यले Factory X प्रयोग गर्न सक्ने छैन।"
+        },
+        "title": "टोली सदस्य अनुमति",
+        "tooltip": {
+          "completeCompanyInfo": "टोली सदस्य आमन्त्रण गर्नु अघि कम्पनी जानकारी (आवश्यक फिल्ड) प्रविष्ट गर्नुहोस्।"
+        },
+        "empty": {
+          "title": "अहिले टोली सदस्य आमन्त्रण गरिएको छैन।",
+          "description": "आमन्त्रित टोली सदस्यहरू यहाँ देखिनेछन्।"
+        },
+        "errors": {
+          "deleteFailed": "सदस्य मेटाउन असफल भयो"
+        },
+        "tableHeader": {
+          "registrationStatus": "दर्ता स्थिति",
+          "name": "नाम",
+          "email": "इमेल",
+          "permission": "अनुमति",
+          "inviteDate": "आमन्त्रण मिति"
+        },
+        "tableItem": {
+          "registrationStatus": {
+            "completed": "सम्पन्न"
+          },
+          "errors": {
+            "changeFailed": "अनुमति परिवर्तन गर्न असफल भयो।",
+            "changeError": "अनुमति परिवर्तन गर्दा त्रुटि भयो।"
+          }
+        }
+      },
+      "subscription": {
+        "title": "सदस्यता योजना",
+        "refundPolicyButton": "फिर्ता र सदस्यता नीति",
+        "paymentHistory": {
+          "title": "भुक्तानी इतिहास",
+          "empty": {
+            "title": "अहिले भुक्तानी इतिहास छैन।",
+            "description": "भुक्तानी इतिहास यहाँ देखिनेछ।"
+          },
+          "table": {
+            "date": "मिति",
+            "card": "कार्ड",
+            "amount": "रकम",
+            "planName": "योजना प्रकार"
+          }
+        },
+        "errors": {
+          "adminOnly": "सदस्यता व्यवस्थापन प्रणाली प्रशासकलाई मात्र उपलब्ध छ।",
+          "cardAdminOnly": "कार्ड व्यवस्थापन प्रणाली प्रशासकलाई मात्र उपलब्ध छ।",
+          "paymentInfoLoadFailed": "भुक्तानी जानकारी लोड गर्न असफल भयो। कृपया पृष्ठ रिफ्रेस गरेर फेरि प्रयास गर्नुहोस्।",
+          "selectFactory": "कृपया कारखाना चयन गर्नुहोस्।",
+          "paymentConfigIncomplete": "भुक्तानी कन्फिगरेसन अपूर्ण छ। क्लाइन्ट key छैन।",
+          "cardRegistrationFailed": "कार्ड दर्ता सुरु गर्न असफल भयो। कृपया फेरि प्रयास गर्नुहोस्।",
+          "cardDeleteFailed": "कार्ड मेटाउन असफल भयो।",
+          "paymentNotFound": "रद्द गर्नुपर्ने भुक्तानी भेटिएन।",
+          "cancelFailed": "सदस्यता रद्द गर्न असफल भयो।",
+          "cancelScheduledFailed": "निर्धारित सदस्यता रद्द गर्न असफल भयो।"
+        },
+        "cancelModal": {
+          "title": "के {planTitle} योजनाको सदस्यता रद्द गर्ने?",
+          "subtitle": "रद्द गरेमा अर्को भुक्तानी मितिदेखि बिलिङ रोकिनेछ,\nर सबै सुविधाहरू सीमित हुनेछन्।",
+          "unsubscribeButton": "सदस्यता रद्द गर्नुहोस्"
+        },
+        "cardChangeModal": {
+          "title": "के भुक्तानी कार्ड परिवर्तन गर्ने?",
+          "subtitle": "परिवर्तित कार्ड अर्को भुक्तानीदेखि स्वतः प्रयोग हुनेछ।",
+          "changeButton": "भुक्तानी कार्ड परिवर्तन गर्नुहोस्"
+        },
+        "cardDeleteModal": {
+          "title": "के यो कार्ड मेटाउने?",
+          "subtitle": "मेटाएपछि भविष्यमा यो कार्डबाट भुक्तानी गर्न सक्नुहुने छैन।\nप्रयोग गर्न फेरि दर्ता गर्नुपर्नेछ।"
+        },
+        "subscribeModal": {
+          "title": {
+            "change": "के {planTitle} मा परिवर्तन गर्ने?",
+            "start": "के अहिले {planTitle} सुरु गर्ने?"
+          },
+          "subtitle": {
+            "trialEndsPartners": "नि:शुल्क परीक्षण समाप्त हुन्छ र अबदेखि {planTitle} लागू हुनेछ।",
+            "trialEnds": "नि:शुल्क परीक्षण {endDate} सम्म उपलब्ध छ,\nर {planTitle} {nextDate} बाट लागू हुनेछ।",
+            "currentPlanEnds": "हालको योजना {endDate} सम्म उपलब्ध छ,\nर {planTitle} {nextDate} बाट लागू हुनेछ।",
+            "basic": "सेवा प्रयोग गर्न आवश्यक सबै आधारभूत सुविधा प्रयोग गर्न सक्नुहुन्छ।",
+            "partners": "कर र लेखासहित सबै सुविधा प्रयोग गर्न सक्नुहुन्छ।"
+          },
+          "subscribeButton": "सदस्यता लिनुहोस्"
+        },
+        "freePlan": {
+          "title": "नि:शुल्क परीक्षण सक्रिय",
+          "daysUntilEnd": "समाप्त हुन {days} दिन बाँकी",
+          "description": "सबै आधारभूत सुविधा प्रयोग गर्न सक्नुहुन्छ।\nप्रयोगकर्ता व्यवस्थापन, कागजात लेखन, अनुमति सेटिङ र अन्य मुख्य सुविधा समावेश छन्।"
+        },
+        "planItem": {
+          "buttons": {
+            "subscribe": "सदस्यता लिनुहोस्",
+            "unsubscribe": "सदस्यता रद्द गर्नुहोस्",
+            "cancelCancellation": "रद्द अनुरोध फिर्ता लिनुहोस्",
+            "cancelScheduled": "निर्धारित रद्द गर्नुहोस्"
+          },
+          "monthlyPrice": "₩{price}/महिना",
+          "cancelReason": "सदस्यता रद्द",
+          "plans": {
+            "FREE": {
+              "title": "नि:शुल्क परीक्षण",
+              "description": "सबै आधारभूत सुविधा प्रयोग गर्न सक्नुहुन्छ।\nप्रयोगकर्ता व्यवस्थापन, कागजात लेखन, अनुमति सेटिङ र अन्य मुख्य सुविधा समावेश छन्।"
+            },
+            "BASIC": {
+              "title": "बेसिक",
+              "description": "सबै आधारभूत सुविधा प्रयोग गर्न सक्नुहुन्छ।\nप्रयोगकर्ता व्यवस्थापन, कागजात लेखन, अनुमति सेटिङ र अन्य मुख्य सुविधा समावेश छन्।"
+            },
+            "PARTNERS": {
+              "title": "पार्टनर्स",
+              "description": "हरेक महिना दोहोरिने लेखा कामहरू स्वतः पूरा गर्नुहोस्।\nबुककिपिङ शुल्क सहित कर व्यवस्थापनदेखि कर एजेन्टसँग वास्तविक समय सहकार्यसम्म सबै सम्हाल्न सक्नुहुन्छ।"
+            }
+          }
+        },
+        "registerCard": {
+          "title": "भुक्तानी कार्ड सेटिङ",
+          "changeCard": "कार्ड परिवर्तन गर्नुहोस्",
+          "addCard": "कार्ड थप्नुहोस्",
+          "delete": "मेटाउनुहोस्",
+          "noCard": "भुक्तानी कार्ड दर्ता गरिएको छैन।"
+        },
+        "refundPolicyModal": {
+          "title": "फिर्ता र सदस्यता नीति",
+          "freeTrial": {
+            "title": "नि:शुल्क परीक्षण",
+            "items": {
+              "firstMonth": "प्रारम्भिक साइन अपमा १ महिनाको नि:शुल्क परीक्षण प्रदान गरिन्छ",
+              "cancelDuringTrial": "नि:शुल्क परीक्षण अवधिमा रद्द गरे शुल्क लाग्दैन"
+            }
+          },
+          "paidSubscription": {
+            "title": "सशुल्क सदस्यता फिर्ता",
+            "items": {
+              "noRefundAfterPayment": "सशुल्क सदस्यतामा भुक्तानीपछि फिर्ता उपलब्ध छैन",
+              "cancelStopsBilling": "तर रद्द अनुरोध गरेपछि अर्को भुक्तानी मितिदेखि बिलिङ रोकिनेछ",
+              "noPartialRefund": "मध्य अवधिमा रद्द गर्दा बाँकी अप्रयुक्त अवधिको आंशिक फिर्ता दिइँदैन"
+            }
+          },
+          "partialRefund": {
+            "title": "आंशिक फिर्ता उपलब्ध छैन",
+            "items": {
+              "monthlySubscription": "मासिक सदस्यता उत्पादनको प्रकृतिका कारण मध्य अवधिमा रद्द गर्दा आंशिक फिर्ता उपलब्ध छैन",
+              "serviceUntilMonthEnd": "भुक्तानी मितिको आधारमा महिनाको अन्त्यसम्म सेवा उपलब्ध हुन्छ"
+            }
+          },
+          "specialRefund": {
+            "title": "विशेष परिस्थितिको फिर्ता",
+            "items": {
+              "serviceInterruption": "सेवा विफलता वा सञ्चालन समस्याजस्ता अपरिहार्य कारणले सेवा अवरोध भएमा: प्रयोग अवधिलाई विचार गरी पूर्ण वा आंशिक फिर्ता प्रदान गर्न सकिन्छ"
+            }
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "topbar": {
+      "accountStatus": "खाता",
+      "scanResult": "स्क्यान परिणाम",
+      "orderConfirmationRequired": "अर्डर पुष्टि आवश्यक",
+      "deliveryDetail": "डेलिभरी विवरण",
+      "notification": "सूचनाहरू",
+      "barcodeScan": "बारकोड स्क्यान"
+    },
+    "deliveryInfo": {
+      "title": "डेलिभरी जानकारी",
+      "deliveryMethod": "डेलिभरी विधि",
+      "parcel": "पार्सल",
+      "cargo": "कार्गो",
+      "direct": "प्रत्यक्ष",
+      "trackingNumber": "ट्र्याकिङ नम्बर",
+      "trackingNumberPlaceholder": "ट्र्याकिङ नम्बर प्रविष्ट गर्नुहोस्।",
+      "vehicleNumber": "सवारी नम्बर",
+      "vehicleNumberPlaceholder": "सवारी नम्बर प्रविष्ट गर्नुहोस्।"
+    },
+    "delivery": {
+      "scan": {
+        "title": "स्क्यान",
+        "button": "स्क्यान",
+        "barcodeScanTitle": "बारकोड स्क्यान",
+        "barcodeRecognitionFailed": "बारकोड पहिचान गर्न सकिएन। कृपया फेरि प्रयास गर्नुहोस्।",
+        "productLotNumber": "उत्पादन LOT नं.",
+        "viewDetail": "विवरण हेर्नुहोस्"
+      },
+      "projectInfo": {
+        "title": "परियोजना जानकारी",
+        "projectName": "परियोजनाको नाम (ग्राहकको नाम)",
+        "quantity": "मात्रा",
+        "orderQuantity": "अर्डर मात्रा",
+        "scannedQuantity": "स्क्यान गरिएको मात्रा",
+        "dueDate": "म्याद मिति"
+      },
+      "detail": {
+        "title": "स्क्यान गरिएको LOT जानकारी",
+        "scannedPrefix": "स्क्यान गरिएको: ",
+        "packagingQuantity": "प्याकेजिङ मात्रा"
+      }
+    },
+    "dashboard": {
+      "todayTasks": "आजका कार्यहरू",
+      "workList": {
+        "title": "कार्य सूची",
+        "honorific": "",
+        "possessive": "को"
+      },
+      "memo": "मेमो",
+      "salesStatus": {
+        "todayTotal": "कुल {count} वस्तुको म्याद नाघेको छ"
+      }
+    },
+    "orderInfo": {
+      "totalTotalAmount": "कुल रकम",
+      "productDetailInfo": "विस्तृत उत्पादन जानकारी PC मा हेर्न सक्नुहुन्छ।"
+    },
+    "account": {
+      "sendPaymentRequest": "अनुरोध पठाउनुहोस्"
+    },
+    "orderConfirmModal": {
+      "title": "अर्डर पुष्टि गर्नुहोस्",
+      "description1": "PC बाट इमेल पठाउन र बीजक जारी गर्न सक्नुहुन्छ।",
+      "description2": "ग्राहकले पनि अर्डर पुष्टि मार्फत विवरण जाँच गर्न सक्छन्, जसले अर्डर विवरण स्पष्ट रूपमा साझा गर्न सजिलो बनाउँछ!",
+      "confirm": "पुष्टि गर्नुहोस्",
+      "confirmOrder": "अर्डर पुष्टि गर्नुहोस्"
+    },
+    "stockInfo": {
+      "title": "मौज्दात जानकारी"
+    },
+    "barcodeScanner": {
+      "defaultTitle": "बारकोड स्क्यान",
+      "barcodeNotFound": "बारकोड भेटिएन।",
+      "barcodeRecognitionFailed": "बारकोड पहिचान गर्न सकिएन।\nकृपया अर्को फोटो लिनुहोस्।\n\n• बारकोड स्पष्ट देखिएको छ कि जाँच गर्नुहोस्\n• बारकोड फोटोको केन्द्रमा छ कि जाँच गर्नुहोस्\n• पर्याप्त प्रकाश छ कि जाँच गर्नुहोस्",
+      "cameraPermissionRequired": "क्यामेरा अनुमति आवश्यक छ।\nकृपया सेटिङमा क्यामेरा पहुँच अनुमति दिनुहोस्।",
+      "cameraNotFound": "क्यामेरा भेटिएन।\nक्यामेरा जडान भएको छ कि जाँच गर्नुहोस्।",
+      "scanError": "बारकोड स्क्यान गर्दा त्रुटि भयो।\n{error}",
+      "unknownError": "अज्ञात त्रुटि",
+      "videoFormatNotSupported": "भिडियो ढाँचा समर्थित छैन।",
+      "retry": "फेरि प्रयास गर्नुहोस्",
+      "alignBarcode": "बारकोडलाई क्यामेराको केन्द्रमा मिलाउनुहोस्।",
+      "autoRecognition": "यो स्वतः पहिचान हुनेछ।",
+      "processing": "पहिचान हुँदै...",
+      "takePhotoWithCamera": "क्यामेराबाट फोटो लिनुहोस्"
+    },
+    "alarm": {
+      "filter": {
+        "today": "आज",
+        "delayed": "ढिलो",
+        "scheduled": "निर्धारित"
+      },
+      "tabs": {
+        "all": "सबै",
+        "deliveryStatus": "डेलिभरी",
+        "accountStatus": "खाता",
+        "rop": "ROP",
+        "expiry": "समाप्ति",
+        "confirmationRequired": "पुष्टि आवश्यक"
+      },
+      "noRopNotifications": "ROP सूचना छैन।",
+      "materialShortage": "सामग्री कमी!",
+      "noExpiryNotifications": "समाप्ति जोखिम सूचना छैन।",
+      "expiryRisk": "समाप्ति मिति नजिकिँदैछ!",
+      "noDeliveryNotifications": "डेलिभरी स्थिति सूचना छैन।",
+      "dueDateNotSpecified": "म्याद मिति निर्दिष्ट छैन",
+      "dueDatePast": "म्याद मिति {days} दिन अघि नाघ्यो!",
+      "todayIsDeliveryDate": "आज डेलिभरी मिति हो!",
+      "daysRemaining": "D-{days}",
+      "noConfirmationNotifications": "पुष्टि आवश्यक सूचना छैन।",
+      "checkConfirmationStatus": "कृपया पुष्टि स्थिति जाँच गर्नुहोस्।",
+      "orderConfirmedForDays": "अर्डर पुष्टि भएको {days} दिन भयो!",
+      "viewMore": "थप हेर्नुहोस्",
+      "viewMoreNotifications": "थप सूचनाहरू हेर्नुहोस्",
+      "paymentDue": {
+        "empty": {
+          "noAlerts": "खाता चेतावनी छैन।"
+        },
+        "chip": {
+          "clientPaymentDelayed": "ग्राहक भुक्तानी {days} दिन ढिलो भएको छ!",
+          "ourPaymentOverdue": "हाम्रो भुक्तानी {days} दिन म्याद नाघेको छ!"
+        },
+        "errors": {
+          "fetchFailed": "जारी गरिएका कागजात ल्याउन असफल भयो।"
+        }
+      }
+    }
+  }
+}

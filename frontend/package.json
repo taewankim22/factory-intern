@@ -11,6 +11,7 @@
     "lint": "next lint",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "i18n:validate": "node scripts/validate-i18n.mjs",
     "i18n:scan": "i18next-scanner --config i18next-scanner.config.cjs"
   },
   "dependencies": {
@@ -28,7 +29,7 @@
     "date-fns": "^4.1.0",
     "html2canvas": "^1.4.1",
     "jspdf": "^3.0.2",
-    "next": "15.3.3",
+    "next": "^15.3.8",
     "next-intl": "^4.6.1",
     "react": "^19.2.3",
     "react-chartjs-2": "^5.3.0",
@@ -50,7 +51,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.3.1",
     "@eslint/js": "^9.28.0",
-    "@next/eslint-plugin-next": "^15.3.3",
+    "@next/eslint-plugin-next": "^15.3.8",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
@@ -58,7 +59,7 @@
     "@types/react-input-mask": "^3.0.6",
     "@typescript-eslint/eslint-plugin": "^8.33.1",
     "@typescript-eslint/parser": "^8.33.1",
-    "eslint-config-next": "^15.3.3",
+    "eslint-config-next": "^15.3.8",
     "eslint-config-prettier": "^10.1.5",
     "eslint-plugin-import": "^2.31.0",
     "eslint-plugin-jsx-a11y": "^6.10.2",

@@ -30,6 +30,8 @@ const WorkList = ({ data }: WorkListProps) => {
     ko: 'ko-KR',
     en: 'en-US',
     vi: 'vi-VN',
+    id: 'id-ID',
+    ne: 'ne-NP',
   };
 
   // // 선택된 날짜 포맷팅

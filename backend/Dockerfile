@@ -60,6 +60,8 @@ RUN adduser \
     --no-create-home \
     django-user
 
+RUN chown -R django-user:django-user /backend/local-cdn /backend/staticfiles
+
 USER django-user
 
 CMD ["bash", "./paracord_runner.sh"]

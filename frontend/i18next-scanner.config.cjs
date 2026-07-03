@@ -32,7 +32,7 @@ module.exports = {
         allowHashBang: true,
       },
     },
-    lngs: ['ko', 'en'],
+    lngs: ['ko', 'en', 'vi', 'id', 'ne'],
     defaultLng: 'ko',
     // 번역되지 않은 문자열을 찾기 위한 기본값
     defaultValue: '__STRING_NOT_TRANSLATED__',

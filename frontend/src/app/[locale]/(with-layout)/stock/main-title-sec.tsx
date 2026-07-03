@@ -48,14 +48,10 @@ const MainTitleSec = ({
   const handleExcelDownload = () => {
     try {
       // 로케일에 따라 다른 파일명 사용
-      const filename =
-        selectedTab === 'product'
-          ? locale === 'en'
-            ? 'product-excel-en.xlsx'
-            : 'product-excel.xlsx'
-          : locale === 'en'
-            ? 'material-excel-en.xlsx'
-            : 'material-excel.xlsx';
+      const localeSuffix = ['en', 'vi', 'id', 'ne'].includes(locale)
+        ? `-${locale}`
+        : '';
+      const filename = `${selectedTab}-excel${localeSuffix}.xlsx`;
 
       const downloadName =
         selectedTab === 'product'

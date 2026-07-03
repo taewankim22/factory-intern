@@ -1,5 +1,5 @@
 #!/bin/bash
-RUN_PORT="8000"
+RUN_PORT="${PORT:-8000}"
 
 python manage.py collectstatic --noinput
 

@@ -382,7 +382,27 @@ async def refresh_token(request, data: RefreshTokenIn):
 )
 async def get_me(request):
     user = request.auth
-    return user
+
+    try:
+        from factory.models import FactoryMember
+
+        member = await FactoryMember.objects.filter(
+            user=user, status=FactoryMember.MemberStatus.active
+        ).select_related("factory").order_by("-factory__created_at").afirst()
+        member_id = member.id if member else None
+    except Exception:
+        member_id = None
+
+    return {
+        "email": user.email,
+        "status": user.status,
+        "username": user.username,
+        "phone_number": user.phone_number,
+        "profile_image": user.profile_image,
+        "member_id": member_id,
+        "barobill_user_id": user.barobill_user_id,
+        "language": user.language,
+    }
 
 
 @router.patch(
@@ -406,7 +426,27 @@ async def update_user(request, payload: UserUpdateIn):
     for attr, value in data.items():
         setattr(user, attr, value)
     await user.asave()
-    return user
+
+    try:
+        from factory.models import FactoryMember
+
+        member = await FactoryMember.objects.filter(
+            user=user, status=FactoryMember.MemberStatus.active
+        ).select_related("factory").order_by("-factory__created_at").afirst()
+        member_id = member.id if member else None
+    except Exception:
+        member_id = None
+
+    return {
+        "email": user.email,
+        "status": user.status,
+        "username": user.username,
+        "phone_number": user.phone_number,
+        "profile_image": user.profile_image,
+        "member_id": member_id,
+        "barobill_user_id": user.barobill_user_id,
+        "language": user.language,
+    }
 
 
 @router.post(

@@ -15,6 +15,51 @@ interface ExcelUploadModalProps {
   onSuccess?: (hasDuplicates?: boolean) => void;
 }
 
+type ExcelColumnKeyType =
+  | 'productName'
+  | 'materialName'
+  | 'productCode'
+  | 'materialCode'
+  | 'specification'
+  | 'unit'
+  | 'currentStock'
+  | 'minStock'
+  | 'avgProductionTime'
+  | 'note';
+
+const EXCEL_COLUMN_ALIASES: Record<ExcelColumnKeyType, string[]> = {
+  productName: ['품목명', 'Product Name', 'Tên sản phẩm', 'उत्पादनको नाम'],
+  materialName: [
+    '자재명',
+    'Material Name',
+    'Tên nguyên vật liệu',
+    'सामग्रीको नाम',
+  ],
+  productCode: ['품목코드', 'ProductCode', 'Mã sản phẩm', 'उत्पादन कोड'],
+  materialCode: [
+    '자재코드',
+    'MaterialCode',
+    'Mã nguyên vật liệu',
+    'सामग्री कोड',
+  ],
+  specification: ['규격', 'Specification', 'Quy cách', 'विशेषता'],
+  unit: ['단위', 'Unit', 'Đơn vị', 'एकाइ'],
+  currentStock: [
+    '현재 재고',
+    'Current Stock',
+    'Tồn kho hiện tại',
+    'हालको मौज्दात',
+  ],
+  minStock: ['최소 재고', 'Min Stock', 'Tồn kho tối thiểu', 'न्यूनतम मौज्दात'],
+  avgProductionTime: [
+    '평균 생산 시간(초)',
+    'Average Cycle Time (sec)',
+    'Thời gian chu kỳ trung bình (giây)',
+    'औसत चक्र समय (सेकेन्ड)',
+  ],
+  note: ['비고', 'Note', 'Notes', 'Ghi chú', 'टिप्पणी'],
+};
+
 const ExcelUploadModal = ({
   onClose,
   type = 'product',
@@ -34,6 +79,21 @@ const ExcelUploadModal = ({
     avgProductionTime: t('excelColumns.avgProductionTime'),
     note: t('excelColumns.note'),
   };
+
+  const getCellValue = (row: ExcelRowModel, key: ExcelColumnKeyType) => {
+    const headers = [excelColumns[key], ...EXCEL_COLUMN_ALIASES[key]];
+    const uniqueHeaders = Array.from(new Set(headers));
+
+    for (const header of uniqueHeaders) {
+      const value = row[header];
+      if (value !== undefined && value !== null) {
+        return value;
+      }
+    }
+
+    return '';
+  };
+
   const [hasFiles, setHasFiles] = useState(false);
   const [isProcessing, setIsProcessing] = useState(false);
   const [subtext, setSubtext] = useState(t('errors.tryAgain'));
@@ -113,30 +173,20 @@ const ExcelUploadModal = ({
       // 원본 데이터에서 비어있는 데이터가 있는지 확인 (모든 필드가 비어있는 행은 제외)
       const hasEmptyData = dataToProcess.some((row) => {
         const name = String(
-          row[
-            type === 'product'
-              ? excelColumns.productName
-              : excelColumns.materialName
-          ] ?? ''
+          getCellValue(row, type === 'product' ? 'productName' : 'materialName')
         );
         const code = String(
-          row[
-            type === 'product'
-              ? excelColumns.productCode
-              : excelColumns.materialCode
-          ] ?? ''
+          getCellValue(row, type === 'product' ? 'productCode' : 'materialCode')
         );
-        const spec = String(row[excelColumns.specification] ?? '');
-        const unit = String(row[excelColumns.unit] ?? '');
+        const spec = String(getCellValue(row, 'specification'));
+        const unit = String(getCellValue(row, 'unit'));
 
         // 모든 필드가 비어있으면 건너뛰기 (자재/제품에 따라 다른 기준)
         let isAllEmpty = false;
         if (type === 'material') {
           // 자재: 자재명, 자재 코드, 규격, 단위, 현재 재고, 최소 재고 모두 비어있어야 함
-          const currentStock = String(
-            row[excelColumns.currentStock] ?? ''
-          ).trim();
-          const minStock = String(row[excelColumns.minStock] ?? '').trim();
+          const currentStock = String(getCellValue(row, 'currentStock')).trim();
+          const minStock = String(getCellValue(row, 'minStock')).trim();
           isAllEmpty =
             name.trim() === '' &&
             code.trim() === '' &&
@@ -146,13 +196,11 @@ const ExcelUploadModal = ({
             minStock === '';
         } else {
           // 제품: 제품명, 제품 코드, 규격, 단위, 현재 재고, 평균 생산 시간(초), 특이 사항 모두 비어있어야 함
-          const currentStock = String(
-            row[excelColumns.currentStock] ?? ''
-          ).trim();
+          const currentStock = String(getCellValue(row, 'currentStock')).trim();
           const avgProductionTime = String(
-            row[excelColumns.avgProductionTime] ?? ''
+            getCellValue(row, 'avgProductionTime')
           ).trim();
-          const note = String(row[excelColumns.note] ?? '').trim();
+          const note = String(getCellValue(row, 'note')).trim();
           isAllEmpty =
             name.trim() === '' &&
             code.trim() === '' &&
@@ -190,27 +238,17 @@ const ExcelUploadModal = ({
       // 빈 행을 필터링하는 함수
       const isEmptyRow = (row: ExcelRowModel) => {
         const name = String(
-          row[
-            type === 'product'
-              ? excelColumns.productName
-              : excelColumns.materialName
-          ] ?? ''
+          getCellValue(row, type === 'product' ? 'productName' : 'materialName')
         ).trim();
         const code = String(
-          row[
-            type === 'product'
-              ? excelColumns.productCode
-              : excelColumns.materialCode
-          ] ?? ''
+          getCellValue(row, type === 'product' ? 'productCode' : 'materialCode')
         ).trim();
-        const spec = String(row[excelColumns.specification] ?? '').trim();
-        const unit = String(row[excelColumns.unit] ?? '').trim();
+        const spec = String(getCellValue(row, 'specification')).trim();
+        const unit = String(getCellValue(row, 'unit')).trim();
 
         if (type === 'material') {
-          const currentStock = String(
-            row[excelColumns.currentStock] ?? ''
-          ).trim();
-          const minStock = String(row[excelColumns.minStock] ?? '').trim();
+          const currentStock = String(getCellValue(row, 'currentStock')).trim();
+          const minStock = String(getCellValue(row, 'minStock')).trim();
           return (
             name === '' &&
             code === '' &&
@@ -220,13 +258,11 @@ const ExcelUploadModal = ({
             minStock === ''
           );
         } else {
-          const currentStock = String(
-            row[excelColumns.currentStock] ?? ''
-          ).trim();
+          const currentStock = String(getCellValue(row, 'currentStock')).trim();
           const avgProductionTime = String(
-            row[excelColumns.avgProductionTime] ?? ''
+            getCellValue(row, 'avgProductionTime')
           ).trim();
-          const note = String(row[excelColumns.note] ?? '').trim();
+          const note = String(getCellValue(row, 'note')).trim();
           return (
             name === '' &&
             code === '' &&
@@ -244,34 +280,31 @@ const ExcelUploadModal = ({
         .filter((row) => !isEmptyRow(row))
         .map((row) => {
           const name = String(
-            row[
-              type === 'product'
-                ? t('excelColumns.productName')
-                : t('excelColumns.materialName')
-            ] ?? ''
+            getCellValue(
+              row,
+              type === 'product' ? 'productName' : 'materialName'
+            )
           ).trim();
           const code = String(
-            row[
-              type === 'product'
-                ? t('excelColumns.productCode')
-                : t('excelColumns.materialCode')
-            ] ?? ''
+            getCellValue(
+              row,
+              type === 'product' ? 'productCode' : 'materialCode'
+            )
           ).trim();
-          const unit = String(row[t('excelColumns.unit')] ?? '').trim();
-          const spec = String(
-            row[t('excelColumns.specification')] ?? ''
-          ).trim();
+          const unit = String(getCellValue(row, 'unit')).trim();
+          const spec = String(getCellValue(row, 'specification')).trim();
           const currentStock = extractRoundedInt(
-            row[t('excelColumns.currentStock')]
+            getCellValue(row, 'currentStock')
           );
           const avgProductionTime =
             type === 'product'
-              ? extractRoundedInt(row[excelColumns.avgProductionTime])
+              ? extractRoundedInt(getCellValue(row, 'avgProductionTime'))
               : null;
           const minStock =
             type === 'material'
-              ? extractRoundedInt(row[excelColumns.minStock])
+              ? extractRoundedInt(getCellValue(row, 'minStock'))
               : null;
+          const note = String(getCellValue(row, 'note')).trim();
 
           return {
             name,
@@ -287,11 +320,17 @@ const ExcelUploadModal = ({
             ...(type === 'material' && minStock !== null && minStock > 0
               ? { min_stock: minStock }
               : {}),
-            ...(type === 'product' && row[excelColumns.note]
-              ? { note: String(row[excelColumns.note]).trim() }
-              : {}),
+            ...(type === 'product' && note ? { note } : {}),
           };
         });
+
+      if (productData.length === 0) {
+        setSubtext(
+          t('errors.noDataToUpload') + ' ' + t('errors.checkFileAndRetry')
+        );
+        showToast();
+        return;
+      }
 
       const result =
         type === 'product'

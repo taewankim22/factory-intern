@@ -20,6 +20,9 @@ import {
   AccountsStatusType,
   CollectionTermsType,
 } from './status-type';
+import type { UserLanguageType } from '@/i18n/supported-languages';
+
+export type { UserLanguageType } from '@/i18n/supported-languages';
 
 // 공통
 export interface PaginationModel {
@@ -89,8 +92,6 @@ export interface LoginResponseModel {
 export interface LogoutResponseModel {
   detail: string;
 }
-
-export type UserLanguageType = 'ko' | 'en' | 'vi';
 
 // 내 정보 조회
 export interface UserInfoModel {

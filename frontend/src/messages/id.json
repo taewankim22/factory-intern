@@ -1,0 +1,2220 @@
+{
+  "common": {
+    "close": "Tutup",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "upload": "Unggah",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
+    "delete": "Hapus",
+    "deleteAll": "Hapus Semua",
+    "deleteItems": "Hapus {count} item",
+    "edit": "Edit",
+    "search": "Cari",
+    "confirm": "Konfirmasi",
+    "loading": "Memuat...",
+    "error": "Terjadi kesalahan",
+    "success": "Berhasil diselesaikan",
+    "errors": {
+      "serverConnectionFailed": "Gagal terhubung ke server.",
+      "factoryIdNotSet": "ID pabrik belum diatur."
+    },
+    "clientName": "Nama Klien",
+    "client": "Klien",
+    "productName": "Nama Produk",
+    "productCode": "Kode Produk",
+    "specification": "Spesifikasi",
+    "productionQuantity": "Jumlah",
+    "productionQty": "Jumlah Produksi",
+    "productionEquipment": "Peralatan",
+    "equipment": "Peralatan",
+    "productionTime": "Waktu Produksi",
+    "averageProductionTime": "Rata-rata Siklus",
+    "productionDate": "Tanggal Mulai",
+    "expectedCompletionDate": "Tanggal Selesai",
+    "deliveryDate": "Tanggal Pengiriman",
+    "dueDate": "Tenggat",
+    "lotNumber": "LOT No.",
+    "status": "Status",
+    "more": "Lainnya",
+    "businessRegistrationNumber": "No. Registrasi",
+    "representativeName": "Perwakilan",
+    "businessType": "Jenis",
+    "businessCategory": "Kategori",
+    "businessAddress": "Alamat",
+    "count": "",
+    "unit": "Satuan",
+    "link": "Tautkan",
+    "materialName": "Nama Bahan",
+    "materialCode": "Kode Bahan",
+    "placeholders": {
+      "materialName": "Masukkan nama bahan.",
+      "materialCode": "Masukkan kode bahan.",
+      "productName": "Masukkan nama produk.",
+      "productCode": "Masukkan kode produk.",
+      "specification": "Masukkan spesifikasi.",
+      "unit": "Masukkan satuan.",
+      "enterNumber": "Masukkan angka.",
+      "name": "Masukkan nama.",
+      "phone": "Masukkan nomor telepon.",
+      "note": "-",
+      "clientName": "Masukkan nama klien.",
+      "businessRegistrationNumber": "Masukkan nomor registrasi usaha.",
+      "representativeName": "Masukkan nama perwakilan.",
+      "businessType": "Masukkan jenis usaha.",
+      "businessCategory": "Masukkan kategori usaha.",
+      "businessAddress": "Masukkan alamat usaha.",
+      "email": "Masukkan email.",
+      "fax": "Masukkan nomor faks.",
+      "companyName": "Masukkan nama perusahaan."
+    },
+    "customer": "Pelanggan",
+    "supplier": "Pemasok",
+    "clientInfo": "Info Klien",
+    "orderProductInfo": "Info Produk Pesanan",
+    "purchaseMaterialInfo": "Info Pembelian Bahan",
+    "quantity": "Jumlah",
+    "usageQuantity": "Jumlah Pemakaian",
+    "unitPrice": "Harga Satuan",
+    "currentStock": "Stok Saat Ini",
+    "totalAmount": "Total Harga",
+    "amount": "Harga",
+    "supplyAmount": "Harga Pasokan",
+    "taxAmountVAT": "Jumlah Pajak (PPN 10%)",
+    "won": "KRW",
+    "manufacturingQuantity": "Jumlah",
+    "companyName": "Nama Perusahaan",
+    "name": "Nama",
+    "email": "Email",
+    "phone": "Telepon",
+    "fax": "Faks",
+    "role": "Peran",
+    "managerName": "Nama Manajer",
+    "sellerInfo": "Info Penjual",
+    "buyerInfo": "Info Pembeli",
+    "writtenDate": "Tanggal Penulisan",
+    "issuedDate": "Tanggal Terbit",
+    "registeredDate": "Tanggal Registrasi",
+    "date": "Tanggal",
+    "print": "Cetak",
+    "add": "Tambah",
+    "note": "Catatan",
+    "preview": "Pratinjau",
+    "required": "(Wajib)",
+    "seconds": "dtk",
+    "action": "Aksi",
+    "product": "Produk",
+    "material": "Bahan",
+    "all": "Semua",
+    "warehouseLocation": "Lokasi",
+    "warehouseImage": "Gambar Gudang",
+    "expirationDate": "Tanggal Kedaluwarsa",
+    "expiryStatus": "Status Kedaluwarsa",
+    "days": " hari",
+    "inventoryStatus": {
+      "overstock": "Kelebihan stok",
+      "sufficient": "Cukup",
+      "risk": "Risiko",
+      "shortage": "Kekurangan"
+    },
+    "listFormat": "{first} dan {count} lainnya",
+    "footer": {
+      "companyName": {
+        "title": "Nama Perusahaan",
+        "content": "Amplab Inc."
+      },
+      "businessRegistrationNumber": {
+        "title": "Business Registration Number",
+        "content": "825-86-03341"
+      },
+      "representative": {
+        "title": "Perwakilan",
+        "content": "Kim Jin-young"
+      },
+      "privacyOfficer": {
+        "title": "Privacy Officer",
+        "content": "Kim Jin-young"
+      },
+      "address": {
+        "title": "Alamat",
+        "content": "112, Daejeongjungang-ro 20, Sejong-si"
+      },
+      "phone": {
+        "title": "Telepon",
+        "content": "0502-6823-5354"
+      },
+      "email": {
+        "title": "Email",
+        "content": "ceo@amplab.us"
+      },
+      "telecomSalesReportNumber": {
+        "title": "Telecom Sales Report Number",
+        "content": "2025-Sejong-0541"
+      },
+      "copyright": "© FactoryX 2024 All Rights Reserved.",
+      "termsOfService": "Ketentuan Layanan",
+      "privacyPolicy": "Kebijakan Privasi"
+    },
+    "deleteModal": {
+      "title": "Apakah Anda yakin ingin menghapus?",
+      "subtitle": "Tindakan ini tidak dapat dibatalkan. Item yang dipilih akan dihapus permanen."
+    },
+    "moBottomNavigation": {
+      "confirm": "Konfirmasi",
+      "depositComplete": "Setoran Selesai",
+      "paymentComplete": "Pembayaran Selesai",
+      "deliveryComplete": "Pengiriman Selesai",
+      "nextScan": "Pindai Berikutnya"
+    },
+    "relativeTime": {
+      "justNow": "Baru saja",
+      "minutesAgo": "{minutes} menit lalu",
+      "hoursAgo": "{hours} jam lalu",
+      "daysAgo": "{days} hari lalu",
+      "yesterday": "Kemarin",
+      "monthDay": "{month}/{day}"
+    },
+    "excelParser": {
+      "noData": "Tidak ada data untuk diunggah.",
+      "parseFailed": "Gagal memproses file Excel.",
+      "readFailed": "Gagal membaca file."
+    },
+    "sales": "Penjualan",
+    "purchase": "Pembelian",
+    "viewDetails": "Lihat Detail"
+  },
+  "profileModal": {
+    "manageProfile": "Profil",
+    "logout": "Keluar"
+  },
+  "topBar": {
+    "switchToProgress": "Beralih ke Status Progres",
+    "viewTaxInvoice": "Lihat Faktur Pajak",
+    "createTaxInvoice": "Buat Faktur Pajak",
+    "upgradeTooltip": "Upgrade ke paket Partners untuk menggunakan\nfitur pajak/akuntansi.",
+    "registerReturn": "Daftarkan Retur",
+    "moveToStorage": "Pindahkan ke Gudang",
+    "aiAssistant": "Asisten AI",
+    "moveToDeliveryFailed": "Gagal pindah ke tahap pengiriman."
+  },
+  "cloudUpload": {
+    "subtitle": "Seret file ke sini atau pilih file dari komputer."
+  },
+  "dropzone": {
+    "dragAndDrop": "Seret dan lepas file di sini.",
+    "maxFiles": "Maksimal {count} file",
+    "selectFromComputer": "Pilih dari komputer",
+    "fileTypes": {
+      "image": "File gambar",
+      "excel": "File Excel",
+      "other": "File"
+    },
+    "add": "Tambah",
+    "upload": "Unggah",
+    "maxFilesError": "Jumlah file melebihi batas maksimum."
+  },
+  "document": {
+    "title": "Dokumen",
+    "searchPlaceholder": "Cari berdasarkan nama klien atau nama produk.",
+    "editLog": "Riwayat Perubahan",
+    "documentTitleFormat": "[{clientName}] {title}",
+    "productionDocumentTitleFormat": "PR-{date} {workInstruction}",
+    "memo": "Memo",
+    "memoPlaceholder": "Masukkan memo.",
+    "noChangeHistory": "Belum ada riwayat perubahan.",
+    "noChangeHistoryDescription": "Riwayat perubahan akan muncul di sini.",
+    "noDocuments": "Belum ada dokumen.",
+    "noDocumentsDescription": "Dokumen akan muncul di sini setelah dibuat.",
+    "transactionStatement": "Laporan Transaksi",
+    "finalDeliveryDate": "Tanggal Pengiriman Akhir",
+    "actionAdded": "Rencana Ditambahkan",
+    "type": {
+      "documentType": "Jenis",
+      "quotationRequest": "Penawaran",
+      "orderDocument": "Pesanan",
+      "productionInstruction": "Instruksi Kerja",
+      "salesTaxInvoice": "Faktur Penjualan",
+      "purchaseTaxInvoice": "Faktur Pembelian",
+      "cashReceipt": "Tanda Terima Tunai",
+      "transactionStatementTitle": "Laporan Transaksi",
+      "orderItemInfo": "Info Item Pesanan",
+      "quotationItemInfo": "Info Item Penawaran"
+    },
+    "actionRemoved": "Rencana Dihapus",
+    "actionMemoUpdated": "Memo Diperbarui",
+    "productionPlanEditLog": "Log Perubahan Rencana Produksi",
+    "editDateTime": "Diedit",
+    "changedItem": "Item yang Diubah",
+    "beforeChange": "Sebelum Perubahan",
+    "afterChange": "Setelah Perubahan",
+    "responsiblePerson": "Penanggung Jawab",
+    "memoEditLog": "Log Perubahan Memo",
+    "updatedAt": "Diperbarui Pada",
+    "selectDropdown": {
+      "uploadQuotation": "Unggah Permintaan Penawaran",
+      "uploadOrder": "Unggah Pesanan",
+      "directInput": "Input Langsung"
+    },
+    "excelUpload": {
+      "title": {
+        "hasFiles": "Periksa file yang diunggah.",
+        "noFiles": "Unggah file untuk membuat dokumen."
+      },
+      "subtitle": {
+        "hasFiles": "Periksa file lalu klik unggah.",
+        "noFiles": "Format Excel dan gambar didukung."
+      },
+      "errors": {
+        "ocrFailed": "OCR gagal.",
+        "uploadError": "Terjadi kesalahan saat mengunggah."
+      }
+    }
+  },
+  "tax": {
+    "sales": "Penjualan",
+    "purchase": "Pembelian",
+    "invoiceInfo": "Info Faktur Pajak",
+    "invoiceInfoNotFound": "Informasi faktur pajak tidak ditemukan.",
+    "invoiceType": "Jenis",
+    "type": "Jenis",
+    "receipt": "Tanda Terima",
+    "request": "Permintaan",
+    "taxAmount": "Jumlah Pajak",
+    "sellerInfo": "Info Penjual (Pemasok)",
+    "buyerInfo": "Info Pembeli (Penerima)",
+    "linkModal": {
+      "emptyText": "Once tax invoices are created, you can review them here and link them to projects.",
+      "taxTableEmptyText": "No material purchase history to link.",
+      "purchaseDate": "Purchase Date",
+      "title": {
+        "project": "Select a sales tax invoice to link to the project.",
+        "tax": "Link the selected material from the purchase tax invoice to the purchase history.",
+        "receipt": "Link the selected material from the cash receipt to the purchase history."
+      },
+      "subtitle": {
+        "project": "When you link a tax invoice to a project, transaction details will be automatically reflected.",
+        "tax": "The product name on the tax invoice may differ from the system material name. Linking allows you to accurately manage inventory, unit price, and tracking information.",
+        "receipt": "The product name on the cash receipt may differ from the system material name. Linking allows you to accurately manage inventory, unit price, and tracking information."
+      },
+      "selectedMaterialTitle": "Selected Material from Purchase Tax Invoice",
+      "searchPlaceholder": {
+        "project": "Search by client name.",
+        "tax": "Cari berdasarkan nama bahan."
+      },
+      "period": {
+        "1month": "1 Month",
+        "6months": "6 Months",
+        "12months": "12 Months"
+      },
+      "buttons": {
+        "createTaxInvoice": "Create Tax Invoice",
+        "linkHistory": "Link History"
+      },
+      "errors": {
+        "selectLineItem": "Please select a tax invoice product to link."
+      }
+    },
+    "detailPanel": {
+      "buttons": {
+        "cancelPublish": "Batalkan Penerbitan"
+      },
+      "salesTaxInvoiceTitle": "Faktur Pajak Penjualan",
+      "purchaseTaxInvoiceTitle": "Faktur Pajak Pembelian"
+    },
+    "notAllowed": {
+      "title": "Fitur pajak/akuntansi terkunci.",
+      "messageWithFactory": "Upgrade ke paket Partners untuk\nmenggunakan fitur pajak/akuntansi.",
+      "messageWithoutFactory": "Anda perlu membuat pabrik nyata atau menerima undangan\ndan masuk dengan izin operator untuk menggunakan fitur ini.",
+      "backToDashboard": "Kembali ke Dasbor",
+      "viewDetails": "Lihat Detail"
+    },
+    "publishStatus": {
+      "temporary": "Draf",
+      "pending": "Menunggu",
+      "processing": "Diproses",
+      "published": "Diterbitkan",
+      "cancled": "Dibatalkan",
+      "failed": "Gagal"
+    },
+    "draft": {
+      "createButton": "Buat Faktur Pajak",
+      "tabs": {
+        "all": "Semua",
+        "temporary": "Draf",
+        "pending": "Menunggu"
+      },
+      "searchPlaceholder": "Cari berdasarkan nama klien atau nama produk.",
+      "tableHeaders": {
+        "status": "Status"
+      },
+      "empty": {
+        "all": {
+          "title": "Belum ada draf atau faktur pajak tertunda.",
+          "text": "Setelah faktur pajak dibuat, Anda dapat melihatnya di sini."
+        },
+        "temporary": {
+          "title": "Belum ada draf faktur pajak.",
+          "text": "Setelah faktur pajak dibuat, Anda dapat melihatnya di sini."
+        },
+        "pending": {
+          "title": "Belum ada faktur pajak tertunda.",
+          "text": "Setelah faktur pajak dibuat, Anda dapat melihatnya di sini."
+        }
+      },
+      "errors": {
+        "partialFailure": "Sebagian faktur pajak gagal diproses.",
+        "processingError": "Terjadi kesalahan saat memproses faktur pajak."
+      }
+    },
+    "list": {
+      "searchPlaceholder": "Cari berdasarkan nama klien atau nama produk.",
+      "status": {
+        "waiting": "Menunggu",
+        "partial": "Sebagian",
+        "completed": "Selesai",
+        "overdue": "Terlambat"
+      },
+      "tableHeader": {
+        "projectLink": {
+          "purchase": "Link Purchase Order",
+          "sales": "Link Project"
+        }
+      },
+      "buttons": {
+        "showHidden": "Tampilkan Tersembunyi",
+        "restore": "Pulihkan",
+        "hide": "Sembunyikan",
+        "restoreAll": "Pulihkan Semua Item",
+        "hideAll": "Sembunyikan Semua Item",
+        "restoreItems": "Pulihkan {count} Item",
+        "hideItems": "Sembunyikan {count} Item"
+      },
+      "empty": {
+        "hiddenTitle": "Belum ada faktur pajak tersembunyi.",
+        "hiddenDescription": "Faktur pajak tersembunyi akan muncul di sini.",
+        "hiddenStateTitle": "Tax invoices are hidden.",
+        "hiddenStateDescription": "Click 'Show Hidden' at the top to restore hidden tax invoices.",
+        "noTaxInvoicesTitle": "Belum ada faktur pajak terdaftar.",
+        "noTaxInvoicesDescription": "Faktur pajak akan muncul di sini setelah dibuat.",
+        "noStatusPurchase": "No tax invoices with this payable status.",
+        "noStatusSales": "No tax invoices with this receivable status."
+      },
+      "accountPayment": {
+        "title": {
+          "editPayment": "Edit Payment Info",
+          "createPayment": "Add Payment Detail",
+          "editDeposit": "Edit Deposit Info",
+          "createDeposit": "Add Deposit Detail"
+        },
+        "labels": {
+          "expectedPaymentDate": "Scheduled Payment Date",
+          "expectedDepositDate": "Scheduled Deposit Date",
+          "paymentDate": "Payment Date",
+          "depositDate": "Deposit Date",
+          "paymentAmount": "Payment Amount",
+          "receivedAmount": "Received Amount",
+          "outstandingPayment": "Outstanding Amount (Payable)",
+          "outstandingDeposit": "Outstanding Amount (Receivable)"
+        },
+        "placeholders": {
+          "paymentAmount": "Enter payment amount.",
+          "receivedAmount": "Enter received amount."
+        },
+        "errors": {
+          "accountNotFound": "Account information not found.",
+          "paymentDateInvalid": "Please enter a valid payment date format.",
+          "depositDateInvalid": "Please enter a valid deposit date format.",
+          "expectedPaymentDateInvalid": "Please enter a valid scheduled payment date format.",
+          "expectedDepositDateInvalid": "Please enter a valid scheduled deposit date format.",
+          "dateFormat": "Masukkan dalam format YYYY-MM-DD.",
+          "paymentDateRequired": "Please enter payment date.",
+          "depositDateRequired": "Please enter deposit date.",
+          "expectedPaymentDateRequired": "Please enter scheduled payment date.",
+          "expectedDepositDateRequired": "Please enter scheduled deposit date.",
+          "paymentAmountRequired": "Please enter payment amount.",
+          "receivedAmountRequired": "Please enter received amount.",
+          "paymentAmountInvalid": "Please enter payment amount correctly.",
+          "receivedAmountInvalid": "Please enter received amount correctly.",
+          "paymentAmountMin": "Payment amount must be greater than 0.",
+          "receivedAmountMin": "Received amount must be greater than 0.",
+          "paymentAmountExceeds": "Payment amount exceeds outstanding payment.",
+          "receivedAmountExceeds": "Received amount exceeds outstanding deposit.",
+          "paymentAmountMax": "Must be {amount} KRW or less.",
+          "receivedAmountMax": "Must be {amount} KRW or less.",
+          "updatePaymentFailed": "Failed to update payment info.",
+          "createPaymentFailed": "Failed to save payment info.",
+          "updateDepositFailed": "Failed to update deposit info.",
+          "createDepositFailed": "Failed to save deposit info.",
+          "unknownError": "An unknown error occurred.",
+          "documentIdNotFound": "Tax invoice or cash receipt ID not found."
+        }
+      },
+      "sendEmailModal": {
+        "title": "Send Payment Request by Email",
+        "subtitle": "Send a payment request notification email to the manager.",
+        "labels": {
+          "recipient": "Recipient",
+          "subject": "Subject",
+          "content": "Content"
+        },
+        "placeholders": {
+          "recipient": "Masukkan email.",
+          "subject": "Enter subject.",
+          "content": "Enter content."
+        },
+        "errors": {
+          "recipientRequired": "Please enter recipient.",
+          "recipientInvalid": "Please enter a valid email format.",
+          "subjectRequired": "Please enter subject.",
+          "contentRequired": "Please enter content."
+        },
+        "emailTemplate": {
+          "greeting": "Hello, {clientName}.",
+          "body1": "We are writing to request payment for the {month} amount due.",
+          "body2": "The tax invoice for this settlement has been issued. The details are as follows.",
+          "settlementAmount": "Amount Due: KRW {amount}",
+          "paymentDeadline": "Payment Due Date: {date}",
+          "body3": "If you have any questions or foresee any difficulty making the payment by the due date,",
+          "body4": "please feel free to contact us.",
+          "closing": "Thank you."
+        },
+        "subjectTemplate": {
+          "withFactory": "[{factoryName}] Payment Request for {month}",
+          "withoutFactory": "Payment Request for {month}"
+        },
+        "sendButton": "Send Email"
+      },
+      "linkProjectModal": {
+        "title": "Select a project to link to the tax invoice.",
+        "subtitle": "When you link a project to a tax invoice, transaction details will be automatically reflected.",
+        "searchPlaceholder": "Search by client name or product name.",
+        "linkButton": "Link Project",
+        "empty": {
+          "text": "No projects to link."
+        }
+      },
+      "errors": {
+        "taxInvoiceNotFound": "Tax invoice not found.",
+        "hideRestoreFailed": "Failed to hide/restore tax invoice.",
+        "hideRestoreError": "Error occurred while hiding/restoring tax invoice: {error}",
+        "emailSendFailed": "Failed to send email.",
+        "emailSendSuccess": "Email sent successfully.",
+        "emailSendSuccessSubtext": "",
+        "deletePaymentDetailFailed": "Failed to delete payment/deposit detail.",
+        "invalidDueDate": "Please enter a valid due date.",
+        "saveAccountFailed": "Failed to save tax invoice account information."
+      },
+      "receipt": {
+        "empty": {
+          "hiddenTitle": "No hidden cash receipts yet.",
+          "hiddenDescription": "Hidden cash receipts will appear here.",
+          "noReceiptsTitle": "No cash receipts issued yet.",
+          "noReceiptsDescription": "You can check the details here after issuance.",
+          "noStatusReceipts": "No cash receipts with this account status."
+        },
+        "errors": {
+          "hideRestoreFailed": "Failed to hide/restore cash receipt."
+        },
+        "linkReceiptModal": {
+          "title": "Link purchase history to cash receipt.",
+          "subtitle": "Cash receipts don't show material names separately. By linking materials directly, you can accurately manage tracking and unit prices.",
+          "searchPlaceholder": "Enter material name to search for history to link.",
+          "empty": "Tidak ada bahan untuk ditautkan.",
+          "selectedCount": "{count} selected",
+          "buttons": {
+            "addSelected": "Add Selected Items",
+            "link": "Link History"
+          },
+          "priceInfo": {
+            "title": "Transaction Amount",
+            "selectedAmount": "Selected Amount",
+            "differenceAmount": "Difference"
+          }
+        },
+        "detailPanel": {
+          "transactionInfo": "Transaction Info",
+          "approvalNumber": "Approval No.",
+          "transactionDate": "Trans. Date",
+          "tradeType": "Trans. Type",
+          "tradeUsage": "Trans. Purpose",
+          "purchaseInfo": "Partner Info"
+        }
+      },
+      "info": {
+        "title": {
+          "purchase": "Payable Info",
+          "sales": "Receivable Info"
+        },
+        "statusLabel": {
+          "purchase": "Status",
+          "sales": "Status"
+        },
+        "buttons": {
+          "viewTaxInvoice": "View Tax Invoice",
+          "viewCashReceipt": "View Cash Receipt",
+          "goToProject": "Go to Project"
+        },
+        "labels": {
+          "invoiceSent": "Payment Request Sent",
+          "totalBilledAmount": "Total Billed Amount",
+          "amountPayable": "Amount Payable",
+          "amountReceivable": "Amount Receivable",
+          "collectionTerms": "Payment Terms"
+        },
+        "placeholders": {
+          "collectionTerms": {
+            "purchase": {
+              "term": "payment terms",
+              "input": "Enter ",
+              "select": "Select "
+            },
+            "sales": {
+              "term": "collection terms",
+              "input": "Enter ",
+              "select": "Select "
+            }
+          }
+        },
+        "invoiceSent": {
+          "notSent": "Not Sent",
+          "sentCount": "Sent {count} times"
+        },
+        "terms": {
+          "invoice30": "Payment within 30 days after tax invoice issuance",
+          "invoiceEomNext": "Payment by end of month following tax invoice issuance",
+          "custom": "Custom"
+        }
+      },
+      "tableArea": {
+        "title": {
+          "payment": "Payment Details",
+          "deposit": "Deposit Details"
+        },
+        "buttons": {
+          "sendEmail": "Send Email",
+          "enterPayment": "Add Payment Detail",
+          "enterDeposit": "Add Deposit Detail"
+        },
+        "table": {
+          "headers": {
+            "overdueDays": "Days Overdue",
+            "payableAmount": "Payable Amount",
+            "receivableAmount": "Receivable Amount",
+            "scheduledPaymentDate": "Scheduled Date",
+            "scheduledDepositDate": "Scheduled Date"
+          },
+          "empty": {
+            "payment": "No payment details.",
+            "deposit": "No deposit details.",
+            "loadFailed": {
+              "payment": "Failed to load payment details.",
+              "deposit": "Failed to load deposit details."
+            }
+          },
+          "recentDate": {
+            "payment": "Recent Payment Date",
+            "deposit": "Recent Deposit Date"
+          }
+        }
+      }
+    },
+    "createTaxPanel": {
+      "claimReceiptTaxModal": {
+        "title": "Create tax invoice using {issueType} method?",
+        "subtitle": "Tax invoices issued using {issueType} method will be displayed as '{issueType}' in the document view."
+      },
+      "addItemDropdown": {
+        "existing": "Add Existing Product",
+        "new": "Add New Product"
+      },
+      "clientInfo": {
+        "errors": {
+          "businessNumberRequired": "Business registration number is required.",
+          "businessNumberInvalid": "Please enter a valid business registration number format. (e.g., 123-45-67890)",
+          "representativeNameRequired": "Representative name is required.",
+          "businessTypeRequired": "Business type is required.",
+          "businessCategoryRequired": "Business category is required."
+        }
+      },
+      "productInfo": {
+        "empty": {
+          "title": "No products registered yet.",
+          "text": "Products can be added later to pre-issued tax invoices."
+        }
+      },
+      "buttons": {
+        "selectIssueType": "Select Issue Type"
+      },
+      "errors": {
+        "createTaxInvoiceFailed": "Failed to create tax invoice.",
+        "createTaxInvoiceError": "Failed to create tax invoice: ",
+        "factoryIdNotSet": "ID pabrik belum diatur.",
+        "createClientFailed": "Failed to create client: ",
+        "updateClientFailed": "Failed to update client information: ",
+        "unknownError": "Unknown error",
+        "saveError": "An error occurred while saving: ",
+        "barobillCheckFailed": "Failed to verify tax invoice user.",
+        "tryAgain": "Silakan coba lagi."
+      },
+      "title": "Faktur Pajak"
+    }
+  },
+  "language": {
+    "setting": "Pengaturan Bahasa",
+    "selectLanguage": "Pilih Bahasa",
+    "korean": "Bahasa Korea",
+    "english": "Bahasa Inggris"
+  },
+  "navigation": {
+    "dashboard": "Dasbor",
+    "project": "Proyek",
+    "projectDropdown": {
+      "process": "Proyek Aktif",
+      "completed": "Proyek Arsip"
+    },
+    "production": "Proyek",
+    "quotation": "Proyek",
+    "stock": "Inventaris",
+    "product": "Produk",
+    "material": "Bahan",
+    "tax": "Pajak",
+    "taxDropdown": {
+      "draft": "Draf Faktur Pajak",
+      "list": "Piutang & Utang"
+    },
+    "document": "Dokumen",
+    "setting": "Pengaturan"
+  },
+  "notification": {
+    "title": "Notifikasi",
+    "markAsRead": "Tandai sudah dibaca",
+    "markAllAsRead": "Tandai semua sudah dibaca",
+    "noNotifications": "Tidak ada notifikasi."
+  },
+  "dashboard": {
+    "mainTitle": "Dasbor",
+    "summaryKPITitle": "Ringkasan KPI",
+    "widgetSettings": {
+      "title": "Pengaturan Widget",
+      "reset": "Reset"
+    },
+    "noSummaryData": "Belum ada data ringkasan.",
+    "noSummaryDataDescription": "Data akan muncul setelah aktivitas tercatat.",
+    "deliveryScheduleTitle": "Jadwal Pengiriman",
+    "onboardingToastText": "Lengkapi pengaturan awal.",
+    "onboardingToastSubtext": "Pendaftaran selesai!",
+    "deliverySchedule": {
+      "noSchedule": "Tidak ada jadwal pengiriman.",
+      "noScheduleDescription": "Jadwal pengiriman ditampilkan berurutan dari tanggal terdekat."
+    },
+    "pendingQuote": {
+      "title": "Penawaran Tertunda",
+      "noQuote": "Tidak ada penawaran tertunda.",
+      "noQuoteDescription": "Penawaran tertunda akan ditampilkan di sini saat terdaftar."
+    },
+    "processProject": {
+      "title": "Proyek Berjalan",
+      "noProject": "Tidak ada proyek berjalan.",
+      "noProjectDescription": "Proyek akan ditampilkan di sini setelah dibuat."
+    },
+    "profitGraph": {
+      "title": "Grafik Laba",
+      "thisYear": "Tahun Ini",
+      "lastYear": "Tahun Lalu",
+      "month": "Bulan {month}",
+      "noData": "Tidak ada data laba produksi.",
+      "noDataDescription": "When you produce and sell products, perfor will be automatically organized."
+    },
+    "summaryKPI": {
+      "activeProjects": "Proyek Aktif",
+      "comparedToLastMonth": "vs Bulan Lalu",
+      "productionRevenue": "Pendapatan Produksi",
+      "tenThousandWon": "M KRW",
+      "shortageMaterials": "Bahan Kurang",
+      "checkShortageMaterials": "Periksa Kekurangan",
+      "case": "kasus",
+      "cases": "kasus",
+      "item": "item",
+      "items": "item"
+    },
+    "tax": {
+      "title": "Pajak",
+      "noInvoice": "Belum ada faktur pajak yang diterbitkan.",
+      "noInvoiceDescription": "Faktur pajak yang diterbitkan ditampilkan dari yang terbaru.",
+      "issued": "Diterbitkan",
+      "received": "Diterima",
+      "invoiceText": "[{company}] Tax Invoice {action}",
+      "publishStatus": {
+        "temporary": "Draf",
+        "pending": "Menunggu",
+        "processing": "Diproses",
+        "published": "Diterbitkan",
+        "cancled": "Dibatalkan",
+        "failed": "Gagal"
+      }
+    },
+    "account": {
+      "title": "Akun",
+      "chips": {
+        "receivable": "Piutang",
+        "payable": "Utang"
+      },
+      "empty": {
+        "title": "Tidak ada piutang/utang tertunggak",
+        "description": "Items are shown in order of the nearest scheduled date."
+      },
+      "labels": {
+        "receivable": "Piutang",
+        "payable": "Utang"
+      }
+    },
+    "todayProductionSchedule": {
+      "title": "Jadwal Produksi Hari Ini",
+      "noHistory": "Belum ada riwayat.",
+      "noHistoryDescription": "You can check the products to be produced today here.",
+      "printButton": "Cetak Instruksi Kerja",
+      "printConfirmTitle": "Apakah Anda ingin mencetak instruksi kerja?",
+      "printConfirmDescription": "Please review the work instruction content once more before printing."
+    }
+  },
+  "project": {
+    "status": {
+      "quotation": "Penawaran",
+      "confirmed": "Pesanan",
+      "pending": "Menunggu",
+      "production": "Produksi",
+      "manufactured": "Selesai Diproduksi",
+      "delivery": "Pengiriman",
+      "completed": "Selesai",
+      "suspended": "Ditangguhkan"
+    },
+    "process": {
+      "title": "Proyek Aktif",
+      "createButton": "Buat Proyek",
+      "filters": {
+        "all": "Semua"
+      },
+      "searchPlaceholder": "Cari berdasarkan nama klien atau nama produk.",
+      "empty": {
+        "title": "Belum ada proyek aktif.",
+        "description": "Proyek akan ditampilkan di sini setelah dibuat."
+      },
+      "errors": {
+        "selectProject": "Pilih proyek yang ingin dihapus.",
+        "deleteError": "Terjadi kesalahan saat menghapus proyek.",
+        "cloneFailed": "Gagal menggandakan proyek: {error}"
+      },
+      "tooltip": {
+        "cloneProject": "Jika klien yang sama meminta lagi,\ngandakan proyek ini untuk langsung mulai."
+      },
+      "cloneModal": {
+        "title": "Masukkan Tenggat",
+        "subtitle": "Masukkan tenggat untuk proyek ini.",
+        "cloneButton": "Gandakan",
+        "errors": {
+          "invalidDate": "Masukkan format tanggal yang valid.",
+          "invalidDateSubtext": "Masukkan dalam format YYYY-MM-DD."
+        }
+      },
+      "tableHeaders": {
+        "status": "Status",
+        "productionDate": "Tanggal Mulai",
+        "completionDate": "Tanggal Selesai",
+        "linkTaxInvoice": "Tautkan Faktur Pajak",
+        "issuedStatus": "Diterbitkan"
+      }
+    },
+    "completed": {
+      "title": "Proyek Arsip",
+      "filters": {
+        "all": "Semua",
+        "completed": "Selesai",
+        "suspended": "Ditangguhkan"
+      },
+      "searchPlaceholder": "Cari berdasarkan nama klien atau nama produk.",
+      "empty": {
+        "title": "Belum ada proyek arsip.",
+        "description": "Proyek akan ditampilkan di sini setelah dibuat."
+      },
+      "deleteSuccess": "Proyek telah dihapus.",
+      "errors": {
+        "selectProject": "Pilih proyek yang ingin dihapus.",
+        "deleteError": "Terjadi kesalahan saat menghapus proyek."
+      }
+    }
+  },
+  "production": {
+    "tabs": {
+      "delivery": "Pengiriman",
+      "productionStatus": "Papan Produksi",
+      "productionPlan": "Rencana Produksi",
+      "productionHistory": "Riwayat Produksi",
+      "orderDocument": "Pesanan",
+      "taxInvoice": "Faktur Pajak",
+      "transactionStatement": "Laporan Transaksi"
+    },
+    "loadError": "Gagal memuat status proyek",
+    "reloadError": "Gagal memuat ulang status proyek",
+    "noTaxInvoice": "Belum ada faktur pajak tertaut",
+    "linkTaxInvoice": "Tautkan faktur pajak",
+    "linkTaxInvoiceButton": "Tautkan Faktur Pajak",
+    "operationStatus": {
+      "pending": "Menunggu",
+      "production": "Sedang Berjalan",
+      "completed": "Selesai"
+    },
+    "returnModal": {
+      "title": "Daftarkan Produk Retur",
+      "subtitle": "Masukkan nama produk dan jumlah yang akan diretur.",
+      "productNamePlaceholder": "Pilih produk",
+      "returnQuantity": "Jumlah Retur",
+      "returnQuantityPlaceholder": "Masukkan jumlah yang akan diretur",
+      "returnQuantityError": "Masukkan jumlah retur",
+      "returnDate": "Tanggal Retur",
+      "returnDatePlaceholder": "Masukkan tanggal retur",
+      "returnDateError": "Masukkan tanggal retur",
+      "register": "Daftarkan Retur",
+      "selectProductError": "Pilih produk",
+      "inputError": "Masukkan jumlah dan tanggal retur",
+      "registerError": "Gagal mendaftarkan retur",
+      "productionStatusTab": "Status Produksi",
+      "noItems": "Tidak ada item tersedia"
+    },
+    "returnInfo": {
+      "title": "Info Retur",
+      "registerProductionButton": "Daftarkan Produksi",
+      "returnProduct": "Produk Retur",
+      "returnDate": "Tanggal Retur",
+      "returnQuantity": "Jumlah Retur",
+      "productionQuantity": "Jumlah Produksi",
+      "productionPlanTab": "Rencana Produksi"
+    },
+    "registerProductionModal": {
+      "title": "Terdaftar ke antrean produksi.",
+      "subtitle": "Additional production for returned products has been registered.\nWould you like to start production now?",
+      "startButton": "Mulai Produksi",
+      "error": {
+        "registerFailed": "Terjadi kesalahan saat mendaftarkan produksi.",
+        "materialShortage": "Daftarkan bahan terlebih dahulu.",
+        "retry": "Silakan coba lagi nanti."
+      }
+    },
+    "planChange": {
+      "title": "Perubahan Rencana"
+    },
+    "productionPlanSaveModal": {
+      "title": "Simpan dan lanjutkan?",
+      "subtitle": "Would you like to save the changes and proceed to the next step?\nThe saved information will be reflected in the production schedule and workflow."
+    },
+    "productionPlan": {
+      "errors": {
+        "parentPlanNotFound": "Rencana induk tidak ditemukan.",
+        "addPlanFailed": "An error occurred while creating additional production plan.",
+        "operationStatusPlanNotFound": "Plan to change operation status not found.",
+        "operationStatusChangeFailed": "Gagal mengubah status operasi.",
+        "operationStatusChangeError": "An error occurred while changing operation status.",
+        "deletePlanFailed": "Gagal menghapus rencana produksi.",
+        "deleteError": "An error occurred while deleting.",
+        "saveFailed": "Gagal menyimpan.",
+        "dateFormatError": "Kesalahan format tanggal",
+        "timeConflict": "Konflik waktu",
+        "equipmentConflict": "Konflik peralatan",
+        "saveError": "An error occurred while saving production plan.",
+        "statusChangeError": "An error occurred while changing project status.",
+        "saveGeneralError": "An error occurred while saving."
+      },
+      "tableHeaders": {
+        "operationStatus": "Status Operasi",
+        "materialStatus": "Status Bahan"
+      },
+      "toast": {
+        "equipmentConflict": {
+          "text": "Peralatan ini sudah digunakan di proyek lain.",
+          "subtext": "Ubah peralatan untuk menghindari pendaftaran ganda."
+        },
+        "timeConflict": {
+          "text": "The same equipment is already registered for this time slot.",
+          "subtext": "Please change to a different time slot or equipment."
+        },
+        "deleteFailed": {
+          "text": "Cannot delete production plan.",
+          "subtext": "Production quantity is insufficient. Please increase the quantity to delete."
+        },
+        "saveSuccess": {
+          "text": "Perubahan telah disimpan.",
+          "subtext": "Produksi akan berjalan dengan data yang disimpan."
+        },
+        "invalidDate": {
+          "text": "Please enter a valid production date or expected completion date.",
+          "subtext": "Please enter in YYYY-MM-DD 00:00 format."
+        }
+      }
+    },
+    "delivery": {
+      "company": "Klien",
+      "quantity": "Jumlah",
+      "title": "Nota Pengiriman",
+      "printConfirmTitle": "Apakah Anda ingin mencetak nota pengiriman?",
+      "printConfirmDescription": "Please review the delivery note content once more before printing.",
+      "printButton": "Cetak Nota Pengiriman",
+      "printAllButton": "Cetak Semua Nota Pengiriman",
+      "titleWithNumber": "Nota Pengiriman {number}",
+      "transactionStatementPrintTitle": "Apakah Anda ingin mencetak laporan transaksi?",
+      "transactionStatementPrintDescription": "Please review the transaction statement content once more before printing.",
+      "transactionStatementPrintButton": "Cetak Laporan Transaksi",
+      "statusLabel": "Status Pengiriman",
+      "viewDeliveryNote": "Lihat Nota Pengiriman",
+      "errors": {
+        "statusChangeFailed": "Gagal mengubah status pengiriman.",
+        "enterDeliveryDate": "Masukkan tanggal pengiriman.",
+        "dateChangeFailed": "Gagal mengubah tanggal pengiriman.",
+        "invalidDateFormat": "Format tanggal pengiriman tidak valid",
+        "invalidDateFormatDescription": "Masukkan dalam format YYYY-MM-DD.",
+        "retry": "Silakan coba lagi.",
+        "enterValidDate": "Masukkan tanggal pengiriman yang valid.",
+        "partialStatusChangeFailed": "Failed to change status for some products."
+      },
+      "validation": {
+        "deliveryDateRequired": "Please enter the delivery date",
+        "deliveryDateFormat": "Please enter in YYYY-MM-DD format"
+      },
+      "moveToStorage": {
+        "title": "Would you like to archive this project?",
+        "subtitle": "All pending delivery products will be marked as completed, and the project will be moved to the archive.",
+        "button": "Pindahkan ke Arsip"
+      },
+      "status": {
+        "pending": "Menunggu",
+        "completed": "Selesai"
+      }
+    },
+    "defectRate": {
+      "title": "Cacat",
+      "totalProductionQuantity": "Total Jumlah Produksi",
+      "totalProductionQuantityPlaceholder": "Masukkan jumlah produksi",
+      "defectQuantity": "Jumlah Cacat",
+      "defectQuantityPlaceholder": "Masukkan jumlah cacat",
+      "goodQuantity": "Jumlah Baik",
+      "defectRate": "Tingkat Cacat (%)",
+      "errors": {
+        "defectQuantityCheck": "Periksa jumlah cacat.",
+        "defectQuantityExceedsTotal": "Defect quantity must be less than total production quantity"
+      }
+    },
+    "productionResultPanel": {
+      "title": "Input Hasil Produksi",
+      "errors": {
+        "invalidDate": "Please enter a valid production start date or completion date.",
+        "invalidDateFormat": "Please enter in YYYY-MM-DD 00:00 format.",
+        "quantityRequired": "Please enter production quantity.",
+        "lotNumberRequired": "Please select a LOT number.",
+        "actualInputRequired": "Please enter the actual input quantity.",
+        "materialUsageSaveFailed": "Failed to save material .",
+        "saveFailed": "Gagal menyimpan.",
+        "saveError": "An error occurred while saving."
+      }
+    },
+    "lossRate": {
+      "title": "Info Input Bahan"
+    },
+    "lotDropdown": {
+      "noAvailableLots": "Tidak ada LOT tersedia."
+    },
+    "materialUsage": {
+      "materialName": "(Pengganti) Nama Bahan",
+      "lotNumber": "LOT No.",
+      "lotNumberMessage": "LOT assigned at inbound",
+      "actualInput": "Input Aktual",
+      "actualInputPlaceholder": "Masukkan jumlah input",
+      "actualInputMessage": "Actual quantity put into process",
+      "cannotDeleteFirst": "The first material usage information cannot be deleted."
+    },
+    "productionInfo": {
+      "title": "Detail Produksi",
+      "orderQuantity": "Jumlah Pesanan",
+      "productionQuantity": "Jumlah Produksi",
+      "timePerUnit": "Waktu per Satuan",
+      "startDate": "Tanggal Mulai",
+      "endDate": "Tanggal Selesai",
+      "validation": {
+        "quantityRequired": "Please enter production quantity",
+        "startDateRequired": "Please enter production start date",
+        "endDateRequired": "Please enter production end date"
+      }
+    },
+    "result": {
+      "theoreticalUsage": "Theoretical Usage",
+      "totalInput": "Total Input",
+      "lossRate": "Loss Rate (Auto)",
+      "lossRateMessage": "(Total - Theoretical) ÷ Actual"
+    },
+    "substituteMaterial": {
+      "label": "Substitute"
+    },
+    "productionLog": {
+      "tableHeader": {
+        "materialStatus": "Status Bahan",
+        "completionDate": "Tanggal Selesai"
+      },
+      "buttons": {
+        "viewDetails": "Lihat Detail",
+        "enterResult": "Enter Result"
+      },
+      "memo": {
+        "title": "Memo",
+        "writeButton": "Write Memo",
+        "create": {
+          "title": "Please register a production memo.",
+          "subtitle": "The entered memo can be viewed in the production status.",
+          "titlePlaceholder": "Enter a title.",
+          "contentPlaceholder": "Enter a memo.",
+          "titleRequired": "Please enter a title.",
+          "contentRequired": "Please enter content.",
+          "createButton": "Create Memo",
+          "projectNotFound": "Project information not found.",
+          "createFailed": "Failed to create memo: {error}",
+          "unknownError": "An unknown error occurred."
+        },
+        "updateFailed": "Failed to update memo: {error}",
+        "updateError": "An error occurred while updating memo.",
+        "toast": {
+          "saveSuccess": "Perubahan telah disimpan.",
+          "saveSuccessSubtext": "The updated memo content has been applied."
+        }
+      },
+      "errors": {
+        "saveFailed": "Gagal menyimpan.",
+        "saveError": "An error occurred while saving."
+      },
+      "toast": {
+        "saveSuccess": "Production plan saved.",
+        "saveSuccessSubtext": "Changes have been applied.",
+        "invalidDate": "Please enter a valid production date or completion date.",
+        "invalidDateFormat": "Please enter in YYYY-MM-DD 00:00 format."
+      },
+      "empty": {
+        "title": "No production logs registered yet.",
+        "description": "Logs will be automatically recorded when you change production equipment or add memos."
+      },
+      "noSelectedLog": {
+        "title": "No log selected yet.",
+        "description": "Click on a log to view details."
+      }
+    }
+  },
+  "stock": {
+    "title": "Inventaris",
+    "excelDownloadButton": "Unduh Template Excel",
+    "addProductButton": "Tambah Produk",
+    "addMaterialButton": "Tambah Bahan",
+    "tabs": {
+      "product": "Produk",
+      "material": "Bahan"
+    },
+    "errors": {
+      "downloadFailed": "Gagal mengunduh file."
+    },
+    "toast": {
+      "duplicateMaterialCode": {
+        "text": "Kode bahan ini sudah ada.",
+        "subtext": "Ubah ke kode bahan yang berbeda."
+      },
+      "duplicateCodeNotRegistered": {
+        "product": "Kode produk duplikat tidak didaftarkan.",
+        "material": "Kode bahan duplikat tidak didaftarkan."
+      }
+    },
+    "downloadFileName": {
+      "product": "Formulir_Pendaftaran_Produk.xlsx",
+      "material": "Formulir_Pendaftaran_Bahan.xlsx"
+    },
+    "manualAddButton": "Tambah Manual",
+    "productionQuantity": "Jumlah Produksi",
+    "deliveryQuantity": "Jumlah Pengiriman",
+    "connectButton": {
+      "material": "Tautkan Bahan",
+      "product": "Tautkan Produk"
+    },
+    "material": {
+      "searchPlaceholder": "Cari berdasarkan nama atau kode bahan.",
+      "empty": {
+        "title": "Belum ada bahan.",
+        "description": "Bahan akan muncul di sini setelah dibuat."
+      },
+      "tableHeader": {
+        "name": "Nama",
+        "code": "Code",
+        "materialStatus": "Status Bahan",
+        "expirationDateStatus": "Status Kedaluwarsa"
+      },
+      "expiryStatus": {
+        "risk": "Risiko",
+        "safe": "Aman"
+      },
+      "packaging": {
+        "title": "Riwayat Pemecahan Bahan",
+        "orderBy": {
+          "expirationDate": "Berdasarkan Kedaluwarsa",
+          "lotNumber": "Berdasarkan Penerimaan"
+        },
+        "tableHeader": {
+          "masterLotNumber": "LOT Induk",
+          "subLotNumber": "Sub LOT"
+        },
+        "empty": {
+          "title": "Belum ada bahan yang dipecah.",
+          "description": "Saat Anda memecah bahan induk, hasilnya akan muncul di sini."
+        }
+      },
+      "stockIn": {
+        "title": "Penerimaan Bahan & Pelacakan LOT",
+        "repackagingButton": "Pecah LOT",
+        "tableHeader": {
+          "lotNumber": "LOT No.",
+          "stockInQuantity": "Jumlah Masuk",
+          "remainingQuantity": "Sisa"
+        },
+        "empty": {
+          "title": "Belum ada riwayat penerimaan stok.",
+          "description": "Riwayat penerimaan stok akan ditampilkan di sini setelah didaftarkan."
+        },
+        "errors": {
+          "factoryIdNotSet": "ID pabrik belum diatur."
+        }
+      },
+      "stockOut": {
+        "title": "Riwayat Penggunaan Bahan",
+        "tableHeader": {
+          "processDate": "Tanggal Konsumsi",
+          "appliedLot": "LOT yang Digunakan",
+          "usage": "Penggunaan"
+        },
+        "empty": {
+          "title": "Belum ada riwayat penggunaan.",
+          "description": "Riwayat penggunaan akan ditampilkan di sini saat bahan digunakan."
+        }
+      },
+      "quotationHistory": {
+        "tableHeader": {
+          "recentTransactionDate": "Tanggal Transaksi"
+        },
+        "empty": {
+          "title": "Belum ada informasi klien untuk bahan ini.",
+          "description": "When you enter client information who purchased this material, the unit price will be displayed."
+        }
+      },
+      "subMaterials": {
+        "title": "Bahan Pengganti",
+        "connectButton": "Link Material",
+        "tableHeader": {
+          "stockQuantity": "Jumlah Stok",
+          "stockStatus": "Status"
+        },
+        "empty": {
+          "title": "Belum ada bahan tertaut.",
+          "description": "Anda dapat mendaftarkan bahan yang dapat digunakan sebagai pengganti bahan saat ini."
+        }
+      },
+      "priceComparison": {
+        "title": "Perbandingan Harga per Pemasok"
+      },
+      "productRequiringMaterial": {
+        "title": "Produk yang Menggunakan Bahan Ini",
+        "empty": {
+          "title": "Belum ada produk yang tertaut ke bahan ini.",
+          "description": "Saat Anda menautkan produk, bahan yang digunakan dalam produk tersebut akan ditampilkan di sini."
+        }
+      },
+      "detail": {
+        "materialInfoTitle": "Info Bahan",
+        "title": "Manajemen Bahan",
+        "info": {
+          "labels": {
+            "materialName": "Nama",
+            "materialCode": "Code",
+            "standardStock": "Stok Aman",
+            "rop": "ROP",
+            "maxStock": "Stok Maksimum",
+            "stockStatus": "Status Stok"
+          },
+          "placeholders": {
+            "materialName": "(Wajib) Masukkan nama bahan.",
+            "materialCode": "(Wajib) Masukkan kode bahan.",
+            "specification": "(Wajib) Masukkan spesifikasi.",
+            "unit": "Masukkan satuan.",
+            "currentStock": "Masukkan stok saat ini.",
+            "standardStock": "Masukkan stok aman.",
+            "rop": "Masukkan ROP.",
+            "maxStock": "Masukkan stok optimal.",
+            "expiryDays": "Masukkan jumlah hari peringatan kedaluwarsa."
+          }
+        },
+        "errors": {
+          "updateFailed": "Gagal memperbarui informasi bahan.",
+          "repackagingDeleteFailed": "Gagal menghapus riwayat pemecahan.",
+          "duplicateProductCode": "Kode produk sudah ada.",
+          "duplicateProductCodeSubtext": "Ubah ke kode produk yang berbeda.",
+          "duplicateMaterialCode": "Kode bahan sudah ada.",
+          "duplicateMaterialCodeSubtext": "Ubah ke kode bahan yang berbeda."
+        },
+        "validation": {
+          "reenterValues": "Masukkan ulang nilainya.",
+          "maxStockGreaterThanRop": "Stok maksimum harus selalu lebih tinggi dari ROP.",
+          "ropGreaterThanStandardStock": "ROP harus selalu lebih tinggi dari stok aman.",
+          "maxStockGreaterThanStandardStock": "Stok maksimum harus selalu lebih tinggi dari stok aman."
+        }
+      },
+      "modals": {
+        "materialAddDropdown": {
+          "addIndividual": "Tambah Manual",
+          "addByExcel": "Tambah Massal via Excel"
+        },
+        "createSubstitute": {
+          "title": "Tautkan Bahan Pengganti",
+          "searchPlaceholder": "Cari berdasarkan nama atau kode bahan.",
+          "empty": "Tidak ada bahan untuk ditautkan.",
+          "errors": {
+            "fetchFailed": "Gagal mengambil daftar bahan:"
+          },
+          "modal": {
+            "title": "Bahan Pengganti"
+          }
+        },
+        "clientInfo": {
+          "title": "Masukkan informasi klien.",
+          "subtitle": "Informasi yang terdaftar akan otomatis dimuat saat membuat dokumen.",
+          "placeholders": {
+            "clientName": "Masukkan atau cari nama klien."
+          }
+        },
+        "manualAdd": {
+          "placeholders": {
+            "materialName": "EX) Transparent film"
+          },
+          "toast": {
+            "duplicateCode": {
+              "text": "Kode bahan ini sudah ada.",
+              "subtext": "Gunakan kode bahan yang berbeda."
+            },
+            "alreadyAdded": {
+              "text": "Kode bahan ini sudah ditambahkan.",
+              "subtext": "Gunakan kode bahan yang berbeda."
+            }
+          },
+          "errors": {
+            "duplicateCode": "Kode bahan ini sudah ada.",
+            "alreadyAdded": "Kode bahan ini sudah ditambahkan."
+          }
+        },
+        "excelUpload": {
+          "title": {
+            "hasFiles": "Periksa file yang diunggah.",
+            "noFiles": {
+              "product": "Unggah file Excel untuk mendaftarkan inventaris.",
+              "material": "Daftarkan daftar bahan sekaligus melalui file Excel."
+            }
+          },
+          "subtitle": {
+            "hasFiles": "Periksa file lalu klik unggah.",
+            "noFiles": "Isi sesuai format file contoh lalu unggah."
+          },
+          "toast": {
+            "productRegistrationFailed": "Pendaftaran produk gagal.",
+            "materialRegistrationFailed": "Pendaftaran bahan gagal."
+          },
+          "errors": {
+            "tryAgain": "Silakan coba lagi.",
+            "checkFileAndRetry": "Periksa file lalu coba lagi.",
+            "noDataToUpload": "Tidak ada data untuk diunggah.",
+            "parseFailed": "Gagal memproses file Excel.",
+            "fileReadFailed": "Gagal membaca file.",
+            "requiredFields": {
+              "product": "Product name, product code, specification, and unit are required. Please check all required fields.",
+              "material": "Material name, material code, specification, and unit are required. Please check all required fields."
+            },
+            "codeAlreadyExists": "{code} {type} sudah ada. Periksa file lalu coba lagi.",
+            "unknownError": "An error occurred."
+          },
+          "excelColumns": {
+            "productName": "Nama Produk",
+            "materialName": "Nama Bahan",
+            "productCode": "ProductCode",
+            "materialCode": "MaterialCode",
+            "specification": "Specification",
+            "unit": "Satuan",
+            "currentStock": "Stok Saat Ini",
+            "minStock": "Min Stock",
+            "avgProductionTime": "Average Cycle Time (sec)",
+            "note": "Notes"
+          },
+          "duplicateCheck": {
+            "keyword": "duplicate",
+            "alreadyExists": "already exists"
+          }
+        },
+        "stockInDetail": {
+          "detailInfo": "Detail",
+          "labels": {
+            "stockInQuantity": "Jumlah Masuk",
+            "remainingQuantity": "Jumlah Tersisa"
+          },
+          "errors": {
+            "historyIdNotFound": {
+              "text": "ID riwayat tidak ditemukan.",
+              "subtext": "Pilih riwayat yang valid."
+            },
+            "invalidExpirationDate": {
+              "text": "Masukkan tanggal kedaluwarsa yang valid.",
+              "subtext": "Masukkan dalam format YYYY-MM-DD."
+            },
+            "updateFailed": {
+              "text": "Pembaruan gagal.",
+              "subtext": "Silakan coba lagi nanti."
+            }
+          }
+        },
+        "materialEnrollment": {
+          "title": {
+            "success": "Bahan telah ditambahkan.",
+            "default": "Daftarkan bahan yang dibeli dari klien ini."
+          },
+          "subtitle": {
+            "success": "Bahan yang ditambahkan dapat langsung dilihat di daftar.",
+            "default": "Please enter information about materials actually purchased from the entered client."
+          },
+          "searchPlaceholder": "Cari berdasarkan nama bahan.",
+          "tableHeader": {
+            "name": "Nama",
+            "total": "Total"
+          },
+          "errors": {
+            "factoryNotFound": "Informasi pabrik tidak ditemukan. Silakan coba lagi nanti.",
+            "createFailed": "Gagal membuat riwayat bahan."
+          }
+        },
+        "productEnrollment": {
+          "title": "Daftarkan produk untuk ditautkan dengan bahan ini.",
+          "subtitle": "Select or add products, then set the material input quantity required for manufacturing each product.",
+          "searchPlaceholder": "Cari berdasarkan nama produk.",
+          "toast": {
+            "alreadyConnected": "Produk ini sudah ditautkan.",
+            "quantityNotEntered": {
+              "text": "Jumlah pemakaian belum dimasukkan.",
+              "subtext": "Masukkan jumlah pemakaian."
+            }
+          },
+          "errors": {
+            "factoryNotFound": "Informasi pabrik tidak ditemukan. Silakan coba lagi nanti."
+          }
+        },
+        "manualAddProduct": {
+          "labels": {
+            "materialInputQuantity": "Material Input Quantity"
+          },
+          "errors": {
+            "duplicateCode": "This product code already exists."
+          }
+        },
+        "packagingDetail": {
+          "detailInfo": "Detail",
+          "deleteWarning": "Records and stock deductions cannot be recovered when deleted.",
+          "toast": {
+            "updateSuccess": {
+              "text": "Update completed.",
+              "subtext": "Perubahan telah disimpan."
+            },
+            "createSuccess": {
+              "text": "Split history has been created",
+              "subtext": "You can view the split history in the material split history section."
+            }
+          },
+          "inputArea": {
+            "placeholders": {
+              "quantity": "(Required) Enter quantity to split.",
+              "expirationDate": "Enter expiration date"
+            },
+            "errors": {
+              "invalidExpirationDate": {
+                "text": "Masukkan tanggal kedaluwarsa yang valid.",
+                "subtext": "Masukkan dalam format YYYY-MM-DD."
+              },
+              "quantityCheck": {
+                "text": "Please check the quantity again.",
+                "subtext": "Insufficient remaining quantity in parent history."
+              },
+              "createFailed": {
+                "text": "An error occurred while creating split history."
+              },
+              "updateFailed": {
+                "text": "An error occurred while updating split history."
+              },
+              "retryLater": "Silakan coba lagi nanti."
+            }
+          },
+          "usageHistory": {
+            "title": "Split Material Usage History",
+            "tableHeader": {
+              "usage": "Material Usage"
+            },
+            "empty": {
+              "title": "Belum ada riwayat penggunaan.",
+              "description": "Usage history will be displayed here when split materials are used."
+            }
+          }
+        }
+      }
+    },
+    "product": {
+      "searchPlaceholder": "Cari berdasarkan nama atau kode produk.",
+      "empty": {
+        "title": "Belum ada produk.",
+        "description": "Produk akan muncul di sini setelah dibuat."
+      },
+      "bom": {
+        "title": "BOM/Packaging Recipe",
+        "tooltip": "Usage quantity is the amount of material needed to make one finished product",
+        "tableHeader": {
+          "usageQuantity": "Jumlah Pemakaian",
+          "substituteMaterials": "Substitute",
+          "stockStatus": "Stock"
+        },
+        "stockStatus": {
+          "empty": {
+            "title": "No materials linked to this product yet.",
+            "description": "When you link materials, you can check the stock status here."
+          }
+        },
+        "stockStatusItem": {
+          "errors": {
+            "quantityNotEntered": {
+              "text": "Usage quantity is not entered.",
+              "subtext": "Masukkan jumlah pemakaian."
+            }
+          }
+        }
+      },
+      "modals": {
+        "productAddDropdown": {
+          "addIndividual": "Tambah Manual",
+          "addByExcel": "Tambah Massal via Excel"
+        },
+        "connectMaterial": {
+          "title": "Select or add materials to link with the product.",
+          "subtitle": "After selecting or adding materials, set the usage quantity.",
+          "searchPlaceholder": "Cari berdasarkan nama bahan.",
+          "toast": {
+            "alreadyConnected": "This material is already linked.",
+            "quantityNotEntered": {
+              "text": "Usage quantity is not entered.",
+              "subtext": "Masukkan jumlah pemakaian."
+            },
+            "factoryNotFound": "Factory information is not available.",
+            "createFailed": "Failed to create new material.",
+            "cannotGetId": "Cannot retrieve new material ID.",
+            "connectFailed": "Failed to link material.",
+            "connectError": "An error occurred while linking material."
+          }
+        }
+      },
+      "detail": {
+        "title": "Product Management",
+        "infoTitle": "Product Info",
+        "labels": {
+          "productName": "Nama",
+          "productCode": "Code"
+        },
+        "placeholders": {
+          "currentStock": "Enter current stock quantity."
+        },
+        "errors": {
+          "updateFailed": "Failed to update product.",
+          "createFailed": "Failed to create product.",
+          "saveError": "An error occurred while saving.",
+          "factoryIdNotSet": "ID pabrik belum diatur.",
+          "quantitySaveFailed": "Failed to save quantity changes.",
+          "connectionDeleteFailed": "Failed to delete connection:",
+          "connectionDeleteError": "An error occurred while deleting connection.",
+          "unknownError": "Unknown error"
+        }
+      },
+      "productHistory": {
+        "title": "Stock Movement History",
+        "tooltip": "When there is no impact on current stock, this is a cancellation of a previous stock-out due to a return.",
+        "empty": {
+          "title": "No stock history registered yet.",
+          "text": "When stock history related to stock-in or stock-out is registered, you can check it here."
+        },
+        "tableHeader": {
+          "processDate": "Tanggal",
+          "movementLog": "Movement Log"
+        },
+        "projectStockHistoryModal": {
+          "title": "Stock Movement History",
+          "tableHeader": {
+            "processDate": "Tanggal"
+          },
+          "empty": {
+            "text": "When stock history is modified, you can check it here."
+          }
+        }
+      }
+    },
+    "stockLocation": {
+      "title": {
+        "material": "Warehouse Location",
+        "product": "Warehouse Location"
+      },
+      "modal": {
+        "title": {
+          "add": "Add Warehouse Location",
+          "update": "Warehouse Location"
+        },
+        "labels": {
+          "warehouseLocationName": "Warehouse Location",
+          "detailLocation": "Detail Location",
+          "memo": "Memo",
+          "warehousePhotos": "Warehouse Photos"
+        },
+        "placeholders": {
+          "warehouseLocationName": "Building A, 3F, Rack B-12",
+          "detailLocation": "2nd shelf from left, 3rd shelf from floor",
+          "memo": "Forklift access prohibited, Material splitting area, etc."
+        },
+        "errors": {
+          "warehouseLocationNameRequired": "Please enter warehouse location name."
+        },
+        "imageAlt": "Warehouse Photo {index}"
+      },
+      "empty": {
+        "title": "No warehouse locations registered yet.",
+        "description": {
+          "material": "Click the [Add] button to register warehouses where materials are stored.",
+          "product": "Click the [Add] button to register warehouses where products are stored."
+        }
+      },
+      "placeholders": {
+        "warehouseLocation": "Enter warehouse location."
+      }
+    }
+  },
+  "quotation": {
+    "errors": {
+      "factoryNotFound": "Factory information not found.",
+      "unknownError": "Unknown error",
+      "invalidDateFormat": "Invalid date format",
+      "saveDraftFailed": "Failed to save draft",
+      "startProductionFailed": "Failed to start production.",
+      "startProductionFailedSubtext": "The current input has been saved as a draft. Please try again.",
+      "noAvailableEquipment": "No available equipment.",
+      "noAvailableEquipmentSubtext": "Please register equipment and try starting production again.",
+      "equipmentQueryError": "An error occurred while querying equipment.",
+      "equipmentQueryErrorSubtext": "Silakan coba lagi.",
+      "invalidDateFormatError": "Invalid date format.",
+      "invalidDateFormatSubtext": "Please enter the date in YYYY-MM-DD format.",
+      "validDueDateRequired": "Please enter a valid due date.",
+      "dueDateFormat": "Masukkan dalam format YYYY-MM-DD.",
+      "allProductsRequired": "All products must have quantity and unit price entered to confirm the order."
+    },
+    "emailView": {
+      "pdfGenerationError": "An error occurred while generating PDF.",
+      "emailNotEntered": "Client email is not entered. Please check the email in the client information.",
+      "emailSendFailed": "Failed to send email.",
+      "sendEmailTitle": "Would you like to send {documentTitle} by email?",
+      "sendEmailDescription": "Please check the recipient and subject, then send the email.",
+      "sendButton": "Send {documentTitle}"
+    },
+    "enlargeImage": {
+      "alt": "Enlarged image"
+    },
+    "needInfoModal": {
+      "title": "Company information is required to send email",
+      "subtitle": "Your company information is not registered, so the sender information in the quotation is empty. Please enter your company information first.",
+      "goToCompanyInfo": "Go to Company Information"
+    },
+    "printView": {
+      "printTitle": "Would you like to print {documentTitle}?",
+      "printDescription": "Please review the {documentTitle} content once more before printing.",
+      "printButton": "Print {documentTitle}"
+    },
+    "productEnrollment": {
+      "addExistingProduct": "Add Existing Product",
+      "addNewProduct": "Add New Product"
+    },
+    "startProductionModal": {
+      "title": "Would you like to start production with this order?",
+      "subtitle": "If this is the confirmed order, please click 'Start Production'.",
+      "startButton": "Mulai Produksi"
+    },
+    "buttonSection": {
+      "viewTaxInvoice": "View Tax Invoice",
+      "createTaxInvoice": "Create Tax Invoice",
+      "sendEmail": "Send Email",
+      "saveDraft": "Save Draft",
+      "confirmOrder": "Konfirmasi Pesanan",
+      "tooltip": {
+        "upgradeToPartners": "Upgrade to Partners plan\nto usetax and accounting features.",
+        "confirmOrderFirst": "You can create a tax invoice after confirming the order."
+      }
+    },
+    "history": {
+      "title": "Request History",
+      "empty": {
+        "title": "Belum ada riwayat.",
+        "description": "This is a newly registered product,\nso there are no past unit price or quantity records yet."
+      }
+    },
+    "inputSection": {
+      "placeholders": {
+        "dueDate": "Enter due date.",
+        "managerName": "Enter manager name."
+      },
+      "errors": {
+        "invalidBusinessRegistrationNumber": "Invalid business registration number format.",
+        "invalidDateFormat": "Masukkan dalam format YYYY-MM-DD.",
+        "invalidEmail": "Invalid email format.",
+        "invalidPhone": "Invalid phone number format.",
+        "invalidFax": "Invalid fax number format."
+      }
+    },
+    "productItem": {
+      "searchProductName": "Search product name"
+    },
+    "toast": {
+      "emailSent": "Email has been sent successfully.",
+      "ocrNotice": {
+        "text": "This content was read by OCR. Please double-check numbers and text.",
+        "subtext": "Especially review quantity, unit price, total amount, and due date carefully against the original document."
+      }
+    },
+    "requestInfo": {
+      "title": "Request Info",
+      "orderTitle": "Order Info",
+      "addProduct": "Add Product",
+      "empty": {
+        "title": "No request info yet.",
+        "description": "Add products to measure unit prices."
+      },
+      "toast": {
+        "ocrUnmatchedProducts": "Some items couldn't be matched to a product.",
+        "ocrUnmatchedProductsSubtext": "Search by product name to fill in the empty rows."
+      }
+    },
+    "tabArea": {
+      "history": "History"
+    },
+    "titleSec": {
+      "enterClientName": "Please enter client name.",
+      "toast": {
+        "cannotSaveDraft": "Cannot save draft.",
+        "clientNameRequired": "Client name is required to save draft."
+      }
+    }
+  },
+  "setting": {
+    "title": "Pengaturan",
+    "tabs": {
+      "system": "Sistem",
+      "master": "Data Master"
+    },
+    "masterData": {
+      "chips": {
+        "facility": "Fasilitas",
+        "client": "Klien",
+        "unit": "Konversi Satuan"
+      },
+      "placeholders": {
+        "clientSearch": "Cari berdasarkan nama klien, nomor telepon, dll.",
+        "facilitySearch": "Cari berdasarkan nama fasilitas."
+      },
+      "errors": {
+        "equipmentDeleteFailed": "Terjadi kesalahan saat menghapus peralatan.",
+        "factoryNotFound": "Informasi pabrik tidak ditemukan. Silakan coba lagi nanti.",
+        "clientDeleteFailed": "Terjadi kesalahan saat menghapus klien."
+      },
+      "client": {
+        "accountInfo": {
+          "title": "Info Rekening Pembayaran",
+          "bankName": "Nama Bank",
+          "bankNamePlaceholder": "Masukkan nama bank.",
+          "accountNumber": "No. Rekening",
+          "accountNumberPlaceholder": "Masukkan nomor rekening.",
+          "holder": "Pemilik",
+          "holderPlaceholder": "Masukkan nama pemilik."
+        },
+        "clientInfo": {
+          "title": "Info Klien",
+          "clientType": "Jenis Klien"
+        },
+        "depositorInfo": {
+          "title": "Info Penyetor",
+          "depositorName": "Penyetor",
+          "depositorNamePlaceholder": "Masukkan nama penyetor."
+        },
+        "empty": {
+          "title": "Belum ada info klien.",
+          "description": "Info klien akan ditampilkan di sini setelah dibuat."
+        },
+        "tableHeader": {
+          "clientType": "Jenis"
+        },
+        "documents": {
+          "title": "Ruang Dokumen"
+        }
+      },
+      "facility": {
+        "empty": {
+          "title": "Belum ada fasilitas.",
+          "description": "Fasilitas akan ditampilkan di sini setelah ditambahkan."
+        },
+        "toast": {
+          "priorityConflict": {
+            "text": "The priority conflicts with another facility.",
+            "subtext": "Please modify the priority."
+          }
+        },
+        "detailPanel": {
+          "title": "Manajemen Fasilitas",
+          "facilityInfo": "Info Fasilitas",
+          "facilityName": "Nama",
+          "facilityNamePlaceholder": "(Wajib) Masukkan nama fasilitas.",
+          "operationStatus": "Status",
+          "status": {
+            "standby": "Siaga",
+            "running": "Berjalan"
+          },
+          "priority": "Prioritas",
+          "priorityPlaceholder": "(Wajib) Masukkan prioritas.",
+          "location": "Lokasi",
+          "locationPlaceholder": "Masukkan lokasi.",
+          "productionHistory": "Riwayat Produksi",
+          "unitTime": "Waktu per Satuan",
+          "empty": {
+            "title": "Belum ada catatan produksi.",
+            "description": "The list will be displayed when production starts with this facility."
+          },
+          "errors": {
+            "invalidPriority": "Please enter a number greater than or equal to 1.",
+            "updateFailed": "Failed to update facility info: ",
+            "createFailed": "Failed to create facility: ",
+            "factoryNotFound": "Factory information not found. Please log in again.",
+            "unknownError": "Unknown error"
+          }
+        }
+      },
+      "unit": {
+        "title": "Konversi Satuan",
+        "standardUnit": "Satuan Standar",
+        "conversionUnit": "Satuan Konversi",
+        "conversionFormula": "Rumus Konversi",
+        "convert": "Konversi Satuan",
+        "placeholders": {
+          "standardUnit": "Masukkan satuan standar.",
+          "conversionUnit": "Masukkan satuan konversi.",
+          "search": "Search by material name or product name."
+        },
+        "errors": {
+          "enterConversionValue": "Masukkan nilai konversi.",
+          "enterConversionUnit": "Masukkan satuan konversi.",
+          "addFailed": "Gagal menambahkan satuan."
+        },
+        "preview": {
+          "autoCalculateDescription": "The conversion will be calculated automatically when all values are entered.",
+          "materialQuestion": "When receiving, how many {conversionUnit} is 1 {standardUnit}?",
+          "productQuestion": "When delivering, how many {standardUnit} is 1 {conversionUnit}?",
+          "unitDirection": "Standard Unit → Conversion Unit"
+        },
+        "empty": {
+          "title": "Belum ada satuan.",
+          "description": "Satuan akan ditampilkan di sini setelah ditambahkan.",
+          "noConversionInfo": "Tidak ada info konversi satuan untuk item ini."
+        },
+        "tableHeader": {
+          "name": "Nama",
+          "standardUnit": "Satuan Standar",
+          "conversionUnit": "Satuan Konversi",
+          "conversionFormula": "Rumus Konversi"
+        }
+      }
+    },
+    "systemSetting": {
+      "chips": {
+        "general": "Umum",
+        "permission": "Izin",
+        "subscription": "Langganan"
+      },
+      "general": {
+        "editPhoto": {
+          "changePhoto": "Ubah",
+          "deletePhoto": "Hapus"
+        },
+        "deleteAccountModal": {
+          "title": "Hapus akun Anda?",
+          "subtitle": "Semua informasi akan dihapus permanen dan tidak dapat dipulihkan."
+        },
+        "photoUploadModal": {
+          "title": {
+            "hasFiles": "Periksa file yang diunggah.",
+            "noFiles": "Unggah foto profil baru."
+          },
+          "subtitle": {
+            "hasFiles": "Periksa file lalu klik unggah.",
+            "noFiles": "Hanya file gambar JPG dan PNG yang dapat diunggah."
+          }
+        },
+        "companyInfo": {
+          "title": "Info Perusahaan",
+          "errors": {
+            "companyNameRequired": "Masukkan nama perusahaan."
+          },
+          "toast": {
+            "saveSuccess": "Berhasil disimpan.",
+            "saveSuccessSubtext": "Informasi perusahaan Anda telah diperbarui."
+          }
+        },
+        "deleteAccount": {
+          "title": "Hapus Akun",
+          "description": "Penghapusan akun tidak dapat dibatalkan. Setelah dihapus, semua informasi pribadi dan riwayat penggunaan akan segera dihapus dan tidak dapat dipulihkan. Lanjutkan?",
+          "buttonText": "Hapus Akun"
+        },
+        "languageSetting": {
+          "title": "Pengaturan Bahasa",
+          "selectLanguage": "Pilih Bahasa",
+          "errors": {
+            "changeFailed": "Gagal mengubah bahasa",
+            "tryAgain": "Silakan coba lagi nanti."
+          }
+        },
+        "profile": {
+          "title": "Info Profil",
+          "toast": {
+            "saveSuccess": "Berhasil disimpan.",
+            "saveSuccessSubtext": "Informasi profil Anda telah diperbarui."
+          },
+          "errors": {
+            "imageUploadFailed": "Gagal mengunggah gambar.",
+            "updateFailed": "Gagal memperbarui informasi profil.",
+            "updateError": "Terjadi kesalahan saat memperbarui informasi profil."
+          }
+        }
+      },
+      "permission": {
+        "roles": {
+          "admin": "Administrator",
+          "manager": "Operator",
+          "prod_manager": "Manajer Produksi",
+          "viewer": "Pengamat"
+        },
+        "descriptions": {
+          "admin": "Can access all menus and settings.\nCan manage users, create documents, and configure permissions.",
+          "manager": "Can access main features (quotation, production management, etc.).\nCan perform most tasks except system settings.",
+          "prod_manager": "Can access production-related features such as production planning and work orders.\nCan perform most tasks related to production progress management.",
+          "viewer": "Can only view data. No permission to create, modify, or delete."
+        },
+        "inviteModal": {
+          "title": "Undang anggota tim ke Factory X.",
+          "subtitle": "Masukkan email dan atur izin untuk orang yang ingin Anda undang.",
+          "authButton": "Izin",
+          "memberTitle": "Anggota",
+          "inviteButton": "Undang",
+          "successTitle": "Undangan selesai.",
+          "successSubtitle": "Tautan undangan telah dikirim ke email yang dimasukkan.\nIzin akan diterapkan otomatis saat anggota tim menyelesaikan pendaftaran.",
+          "errors": {
+            "emailRequired": "Please enter email.",
+            "emailInvalid": "Please enter a valid email format.",
+            "cannotInvite": "Cannot invite this user.",
+            "cannotInviteSubtext": "They are an administrator or already belong to another factory.",
+            "inviteFailed": "Invitation failed.",
+            "inviteError": "An error occurred while processing the invitation.",
+            "tryAgain": "Silakan coba lagi nanti.",
+            "factoryNotFound": "Factory information not found.",
+            "serverConnectionFailed": "Gagal terhubung ke server."
+          }
+        },
+        "deleteTeamMemberModal": {
+          "title": "Delete this team member?",
+          "subtitle": "If deleted, this team member will no longer be able to use Factory X."
+        },
+        "title": "Izin Anggota Tim",
+        "tooltip": {
+          "completeCompanyInfo": "Please enter company information (required fields) before inviting team members."
+        },
+        "empty": {
+          "title": "Belum ada anggota tim yang diundang.",
+          "description": "Anggota tim yang diundang akan muncul di sini."
+        },
+        "errors": {
+          "deleteFailed": "Gagal menghapus anggota"
+        },
+        "tableHeader": {
+          "registrationStatus": "Status Registrasi",
+          "name": "Nama",
+          "email": "Email",
+          "permission": "Izin",
+          "inviteDate": "Tanggal Undangan"
+        },
+        "tableItem": {
+          "registrationStatus": {
+            "completed": "Selesai"
+          },
+          "errors": {
+            "changeFailed": "Failed to change permission.",
+            "changeError": "An error occurred while changing permission."
+          }
+        }
+      },
+      "subscription": {
+        "title": "Paket Keanggotaan",
+        "refundPolicyButton": "Kebijakan Refund & Langganan",
+        "paymentHistory": {
+          "title": "Riwayat Pembayaran",
+          "empty": {
+            "title": "Belum ada riwayat pembayaran.",
+            "description": "Riwayat pembayaran akan ditampilkan di sini."
+          },
+          "table": {
+            "date": "Tanggal",
+            "card": "Kartu",
+            "amount": "Jumlah",
+            "planName": "Jenis Paket"
+          }
+        },
+        "errors": {
+          "adminOnly": "Subscription management is only available to system administrators.",
+          "cardAdminOnly": "Card management is only available to system administrators.",
+          "paymentInfoLoadFailed": "Failed to load payment information. Please refresh the page and try again.",
+          "selectFactory": "Please select a factory.",
+          "paymentConfigIncomplete": "Payment configuration is incomplete. Client key is missing.",
+          "cardRegistrationFailed": "Failed to start card registration. Please try again.",
+          "cardDeleteFailed": "Failed to delete card.",
+          "paymentNotFound": "Payment to cancel not found.",
+          "cancelFailed": "Failed to cancel subscription.",
+          "cancelScheduledFailed": "Failed to cancel scheduled subscription."
+        },
+        "cancelModal": {
+          "title": "Do you want to cancel your {planTitle} plan subscription?",
+          "subtitle": "If you cancel, billing will stop from the next payment date,\nand all features will be restricted.",
+          "unsubscribeButton": "Berhenti Berlangganan"
+        },
+        "cardChangeModal": {
+          "title": "Do you want to change your payment card?",
+          "subtitle": "The changed card will be automatically used from the next payment.",
+          "changeButton": "Change Payment Card"
+        },
+        "cardDeleteModal": {
+          "title": "Do you want to delete this card?",
+          "subtitle": "If you delete it, you will not be able to pay with this card in the future.\nYou will need to register again to use it."
+        },
+        "subscribeModal": {
+          "title": {
+            "change": "Do you want to change to {planTitle}?",
+            "start": "Do you want to start {planTitle} now?"
+          },
+          "subtitle": {
+            "trialEndsPartners": "The free trial ends and {planTitle} will be applied from now on.",
+            "trialEnds": "The free trial is available until {endDate},\nand {planTitle} will be applied from {nextDate}.",
+            "currentPlanEnds": "The current plan is available until {endDate},\nand {planTitle} will be applied from {nextDate}.",
+            "basic": "You can use all basic features needed to use the service.",
+            "partners": "You can use all features including tax and accounting."
+          },
+          "subscribeButton": "Berlangganan"
+        },
+        "freePlan": {
+          "title": "Free Trial Active",
+          "daysUntilEnd": "{days} days until end",
+          "description": "You can use all basic features. \nUser management, document writing, permission settings, and other core features are all included."
+        },
+        "planItem": {
+          "buttons": {
+            "subscribe": "Berlangganan",
+            "unsubscribe": "Berhenti Berlangganan",
+            "cancelCancellation": "Cancel Cancellation",
+            "cancelScheduled": "Cancel Scheduled"
+          },
+          "monthlyPrice": "₩{price}/month",
+          "cancelReason": "Subscription cancellation",
+          "plans": {
+            "FREE": {
+              "title": "Free Trial",
+              "description": "You can use all basic features.\nUser management, document writing, permission settings, and other core features are all included."
+            },
+            "BASIC": {
+              "title": "Basic",
+              "description": "You can use all basic features.\nUser management, document writing, permission settings, and other core features are all included."
+            },
+            "PARTNERS": {
+              "title": "Partners",
+              "description": "Finish recurring accounting tasks automatically every month.\nYou can handle everything from tax management including bookkeeping fees to real-time collaboration with tax agents."
+            }
+          }
+        },
+        "registerCard": {
+          "title": "Payment Card Settings",
+          "changeCard": "Change Card",
+          "addCard": "Add Card",
+          "delete": "Hapus",
+          "noCard": "No payment card registered."
+        },
+        "refundPolicyModal": {
+          "title": "Kebijakan Refund & Langganan",
+          "freeTrial": {
+            "title": "Free Trial",
+            "items": {
+              "firstMonth": "1 month free trial provided upon initial sign-up",
+              "cancelDuringTrial": "No charges if canceled during the free trial period"
+            }
+          },
+          "paidSubscription": {
+            "title": "Paid Subscription Refund",
+            "items": {
+              "noRefundAfterPayment": "Refunds are not available after payment for paid subscriptions",
+              "cancelStopsBilling": "However, billing will stop from the next payment date upon cancellation request",
+              "noPartialRefund": "Partial refunds for unused remaining period are not provided upon mid-term cancellation"
+            }
+          },
+          "partialRefund": {
+            "title": "Partial Refund Not Available",
+            "items": {
+              "monthlySubscription": "Due to the nature of monthly subscription products, partial refunds are not available upon mid-term cancellation",
+              "serviceUntilMonthEnd": "Service is available until the end of the month based on the payment date"
+            }
+          },
+          "specialRefund": {
+            "title": "Special Circumstances Refund",
+            "items": {
+              "serviceInterruption": "In case of service interruption due to unavoidable circumstances such as service failures or operator issues: Full or partial refunds may be provided considering the usage period"
+            }
+          }
+        }
+      }
+    }
+  },
+  "mobile": {
+    "topbar": {
+      "accountStatus": "Akun",
+      "scanResult": "Hasil Pindai",
+      "orderConfirmationRequired": "Konfirmasi Pesanan Diperlukan",
+      "deliveryDetail": "Detail Pengiriman",
+      "notification": "Notifikasi",
+      "barcodeScan": "Pindai Barcode"
+    },
+    "deliveryInfo": {
+      "title": "Informasi Pengiriman",
+      "deliveryMethod": "Metode Pengiriman",
+      "parcel": "Paket",
+      "cargo": "Kargo",
+      "direct": "Langsung",
+      "trackingNumber": "Nomor Resi",
+      "trackingNumberPlaceholder": "Masukkan nomor resi.",
+      "vehicleNumber": "Nomor Kendaraan",
+      "vehicleNumberPlaceholder": "Masukkan nomor kendaraan."
+    },
+    "delivery": {
+      "scan": {
+        "title": "Pindai",
+        "button": "Pindai",
+        "barcodeScanTitle": "Pindai Barcode",
+        "barcodeRecognitionFailed": "Tidak dapat mengenali barcode. Silakan coba lagi.",
+        "productLotNumber": "No. LOT Produk",
+        "viewDetail": "Lihat Detail"
+      },
+      "projectInfo": {
+        "title": "Informasi Proyek",
+        "projectName": "Nama Proyek (Nama Klien)",
+        "quantity": "Jumlah",
+        "orderQuantity": "Jumlah Pesanan",
+        "scannedQuantity": "Jumlah Dipindai",
+        "dueDate": "Tenggat"
+      },
+      "detail": {
+        "title": "Info LOT yang Dipindai",
+        "scannedPrefix": "Dipindai: ",
+        "packagingQuantity": "Jumlah Kemasan"
+      }
+    },
+    "dashboard": {
+      "todayTasks": "Tugas Hari Ini",
+      "workList": {
+        "title": "Daftar Kerja",
+        "honorific": "",
+        "possessive": "'s"
+      },
+      "memo": "Memo",
+      "salesStatus": {
+        "todayTotal": "{count} items are overdue in total"
+      }
+    },
+    "orderInfo": {
+      "totalTotalAmount": "Total Jumlah",
+      "productDetailInfo": "You can view detailed product information on PC."
+    },
+    "account": {
+      "sendPaymentRequest": "Kirim Permintaan"
+    },
+    "orderConfirmModal": {
+      "title": "Konfirmasi Pesanan",
+      "description1": "You can send emails and issue invoices from PC.",
+      "description2": "Also, customers can check the details through the order confirmation, making it easier to communicate order details clearly!",
+      "confirm": "Konfirmasi",
+      "confirmOrder": "Konfirmasi Pesanan"
+    },
+    "stockInfo": {
+      "title": "Info Stok"
+    },
+    "barcodeScanner": {
+      "defaultTitle": "Pindai Barcode",
+      "barcodeNotFound": "Barcode tidak ditemukan.",
+      "barcodeRecognitionFailed": "Unable to recognize barcode.\nPlease take another photo.\n\n• Make sure the barcode is clearly visible\n• Make sure the barcode is centered in the photo\n• Make sure there is sufficient lighting",
+      "cameraPermissionRequired": "Izin kamera diperlukan.\nIzinkan akses kamera di pengaturan.",
+      "cameraNotFound": "Kamera tidak ditemukan.\nPeriksa apakah kamera terhubung.",
+      "scanError": "Terjadi kesalahan saat memindai barcode.\n{error}",
+      "unknownError": "Unknown error",
+      "videoFormatNotSupported": "Video format is not supported.",
+      "retry": "Coba Lagi",
+      "alignBarcode": "Sejajarkan barcode di tengah kamera.",
+      "autoRecognition": "Barcode akan dikenali otomatis.",
+      "processing": "Mengenali...",
+      "takePhotoWithCamera": "Ambil Foto dengan Kamera"
+    },
+    "alarm": {
+      "filter": {
+        "today": "Hari Ini",
+        "delayed": "Terlambat",
+        "scheduled": "Terjadwal"
+      },
+      "tabs": {
+        "all": "Semua",
+        "deliveryStatus": "Pengiriman",
+        "accountStatus": "Akun",
+        "rop": "ROP",
+        "expiry": "Kedaluwarsa",
+        "confirmationRequired": "Konfirmasi Diperlukan"
+      },
+      "noRopNotifications": "Tidak ada notifikasi ROP.",
+      "materialShortage": "Bahan kurang!",
+      "noExpiryNotifications": "Tidak ada notifikasi risiko kedaluwarsa.",
+      "expiryRisk": "Tanggal kedaluwarsa mendekat!",
+      "noDeliveryNotifications": "Tidak ada notifikasi status pengiriman.",
+      "dueDateNotSpecified": "Tenggat belum ditentukan",
+      "dueDatePast": "Tenggat lewat {days} hari lalu!",
+      "todayIsDeliveryDate": "Hari ini tanggal pengiriman!",
+      "daysRemaining": "D-{days}",
+      "noConfirmationNotifications": "Tidak ada notifikasi yang memerlukan konfirmasi.",
+      "checkConfirmationStatus": "Periksa status konfirmasi.",
+      "orderConfirmedForDays": "Order has been confirmed for {days} days!",
+      "viewMore": "Lihat Lagi",
+      "viewMoreNotifications": "Lihat Notifikasi Lainnya",
+      "paymentDue": {
+        "empty": {
+          "noAlerts": "Tidak ada peringatan akun."
+        },
+        "chip": {
+          "clientPaymentDelayed": "Client payment has been delayed for {days} days!",
+          "ourPaymentOverdue": "Our payment has been overdue for {days} days!"
+        },
+        "errors": {
+          "fetchFailed": "Gagal mengambil dokumen yang diterbitkan."
+        }
+      }
+    }
+  }
+}

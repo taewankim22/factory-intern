@@ -9,6 +9,8 @@ class UserMeOut(Schema):
     username: Optional[str] = None
     phone_number: Optional[str] = None
     profile_image: Optional[str] = None
+    member_id: Optional[int] = None
+    barobill_user_id: Optional[str] = None
     language: str
 
 

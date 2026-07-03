@@ -97,14 +97,20 @@ for origin in ENV_CORS_ALLOWED_ORIGINS.split(","):
     if origin.strip():  # 빈 문자열 체크
         CORS_ALLOWED_ORIGINS.append(origin.strip().lower())
 
-# cors & csrf
-SESSION_COOKIE_SECURE = True
-CSRF_COOKIE_SECURE = True
-SESSION_COOKIE_SAMESITE = "None"
-CSRF_COOKIE_SAMESITE = "None"
-
 # DJANGO ENVIRONMENT
 DJANGO_ENV_NAME = config("DJANGO_ENV_NAME", default=None)
+
+# cors & csrf
+if DJANGO_ENV_NAME == "local":
+    SESSION_COOKIE_SECURE = False
+    CSRF_COOKIE_SECURE = False
+    SESSION_COOKIE_SAMESITE = "Lax"
+    CSRF_COOKIE_SAMESITE = "Lax"
+else:
+    SESSION_COOKIE_SECURE = True
+    CSRF_COOKIE_SECURE = True
+    SESSION_COOKIE_SAMESITE = "None"
+    CSRF_COOKIE_SAMESITE = "None"
 
 TEMPLATES = [
     {

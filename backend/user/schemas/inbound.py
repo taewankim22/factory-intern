@@ -39,7 +39,18 @@ class UserUpdateIn(Schema):
     phone_number: Optional[str] = Field(None, description="전화번호")
     profile_image: Optional[str] = Field(None, description="프로필 이미지")
     language: Optional[
-        Literal["ko", "en", "vi", "korean", "english", "vietnamese"]
+        Literal[
+            "ko",
+            "en",
+            "vi",
+            "id",
+            "ne",
+            "korean",
+            "english",
+            "vietnamese",
+            "indonesian",
+            "nepali",
+        ]
     ] = Field(None, description="User language")
     marketing_agreement: Optional[bool] = Field(
         None, description="마케팅 정보 수신 동의 여부"

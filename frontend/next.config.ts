@@ -3,9 +3,13 @@ import createNextIntlPlugin from 'next-intl/plugin';
 
 const withNextIntl = createNextIntlPlugin('./src/i18n/config.ts');
 
+const apiUrl =
+  process.env.NEXT_PUBLIC_API_URL ??
+  'https://backend-production-05f40.up.railway.app';
+
 const nextConfig: NextConfig = {
   env: {
-    NEXT_PUBLIC_API_URL: process.env.NEXT_PUBLIC_API_URL,
+    NEXT_PUBLIC_API_URL: apiUrl,
   },
 
   images: {
