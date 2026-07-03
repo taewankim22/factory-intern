@@ -85,10 +85,10 @@
     "firstStep": {
       "title": "Masukkan informasi produk untuk didaftarkan.",
       "spec": {
-        "placeholder": "EX) 100x300mmc"
+        "placeholder": "CONTOH) 100x300mmc"
       },
       "unit": {
-        "placeholder": "EX) EA"
+        "placeholder": "CONTOH) EA"
       },
       "errors": {
         "productListLoadFailed": "Gagal memuat daftar produk: ",
@@ -121,9 +121,9 @@
         "duplicateCodeSubtext": "Ubah ke kode bahan yang berbeda."
       },
       "placeholders": {
-        "spec": "EX) 100x300mm",
-        "unit": "EX) EA",
-        "usageQuantity": "EX) 1,000"
+        "spec": "CONTOH) 100x300mm",
+        "unit": "CONTOH) EA",
+        "usageQuantity": "CONTOH) 1.000"
       }
     },
     "welcome": {
@@ -157,201 +157,201 @@
         "announcementDate": "Tanggal Pengumuman",
         "announcementDateValue": "[2025-11-04]",
         "effectiveDate": "Tanggal Berlaku",
-        "effectiveDateValue": "[2025-11-11] (7 days after announcement)",
+        "effectiveDateValue": "[2025-11-11] (7 hari setelah pengumuman)",
         "documentVersion": "Versi Dokumen",
-        "documentVersionValue": "v1.1 (B2C/B2B Compatible·Global·Data Value·B2G Included)"
+        "documentVersionValue": "v1.1 (Kompatibel B2C/B2B, Global, Nilai Data, termasuk B2G)"
       },
       "article1": {
-        "title": "Article 1 (Purpose)",
-        "paragraph1": "These terms and conditions (the \"Terms\") govern the use of <strong>FactoryX</strong> and related services (web/mobile/API/agent/plugin, hereinafter \"Services\") provided by <strong>Amplab Inc.</strong> (hereinafter \"Company\") and establish the rights, obligations, responsibilities, personal information and data processing, fees and refunds, and dispute resolution between the Company and <strong>Users</strong> (individuals/sole proprietors/corporations/public institutions)."
+        "title": "Pasal 1 (Tujuan)",
+        "paragraph1": "Syarat dan ketentuan ini (\"Ketentuan\") mengatur penggunaan <strong>FactoryX</strong> dan layanan terkait (web/mobile/API/agent/plugin, selanjutnya disebut \"Layanan\") yang disediakan oleh <strong>Amplab Inc.</strong> (selanjutnya disebut \"Perusahaan\"), serta menetapkan hak, kewajiban, tanggung jawab, pemrosesan informasi pribadi dan data, biaya dan refund, serta penyelesaian sengketa antara Perusahaan dan <strong>Pengguna</strong> (individu/pemilik usaha perseorangan/korporasi/lembaga publik)."
       },
       "article2": {
-        "title": "Article 2 (Definitions)",
-        "item1": "\"User\" means any person (individual/sole proprietor/corporation/public institution) who accesses the Services and receives service provision in accordance with these Terms.",
-        "item2": "\"Administrator/Member\" refers to roles with permissions within corporate/institutional accounts.",
-        "item3": "\"Customer Data\" means all information (including personal/credit/business information) and processing results uploaded/created/linked by Users to the Services.",
-        "item4": "\"Sub-processor\" means subcontractors entrusted by the Company (cloud/IaaS, transmission/notification, model providers, etc.).",
-        "item5": "\"AI Services\" includes all generative/analytical AI, automation, OCR/STT/vision, etc.",
-        "item6": "\"Data Value Program\" (rewards/credits/coins, etc.) refers to a benefit system that may be provided as compensation for providing anonymized/pseudonymized statistics/insights.",
-        "item7": "\"B2G\" means transactions/provision with public/government/public corporations, etc.",
-        "item8": "\"Free Trial\" is a form where functions can be used free of charge for a certain period.",
-        "item9": "\"Workspace\" is an organizational unit space (including projects, documents, logs, payments, permissions).",
-        "item10": "\"API Service\" means programmatic access through the Company's OpenAPI."
+        "title": "Pasal 2 (Definisi)",
+        "item1": "\"Pengguna\" berarti setiap orang (individu/pemilik usaha perseorangan/korporasi/lembaga publik) yang mengakses Layanan dan menerima penyediaan layanan sesuai Ketentuan ini.",
+        "item2": "\"Administrator/Anggota\" mengacu pada peran yang memiliki izin dalam akun perusahaan/lembaga.",
+        "item3": "\"Data Pelanggan\" berarti seluruh informasi (termasuk informasi pribadi/kredit/bisnis) dan hasil pemrosesan yang diunggah/dibuat/ditautkan oleh Pengguna ke Layanan.",
+        "item4": "\"Sub-pemroses\" berarti kontraktor pihak ketiga yang dipercayakan oleh Perusahaan (cloud/IaaS, pengiriman/notifikasi, penyedia model, dll.).",
+        "item5": "\"Layanan AI\" mencakup seluruh AI generatif/analitik, otomasi, OCR/STT/vision, dll.",
+        "item6": "\"Program Nilai Data\" (reward/kredit/koin, dll.) mengacu pada sistem manfaat yang dapat diberikan sebagai kompensasi atas penyediaan statistik/insight yang dianonimkan atau dipseudonimkan.",
+        "item7": "\"B2G\" berarti transaksi/penyediaan dengan lembaga publik/pemerintah/BUMN, dll.",
+        "item8": "\"Uji Coba Gratis\" adalah bentuk penggunaan fungsi secara gratis selama periode tertentu.",
+        "item9": "\"Workspace\" adalah ruang unit organisasi (termasuk proyek, dokumen, log, pembayaran, izin).",
+        "item10": "\"Layanan API\" berarti akses terprogram melalui OpenAPI Perusahaan."
       },
       "article3": {
-        "title": "Article 3 (Effectiveness·Amendment·Notice)",
-        "item1": "These Terms become effective when Users agree to the terms on the web/app and membership is approved.",
-        "item2": "The Company posts the Terms on the service initial screen and policy center.",
-        "item3": "When amending, the Company shall notify <strong>7 days in advance</strong> specifying the effective date and reason for amendment, and notify <strong>30 days in advance</strong> for changes unfavorable to Users.",
-        "item4": "If there is no explicit rejection until the effective date after notice, it is deemed agreed. Users may terminate if they do not agree."
+        "title": "Pasal 3 (Keberlakuan, Perubahan, dan Pemberitahuan)",
+        "item1": "Ketentuan ini berlaku saat Pengguna menyetujui ketentuan di web/app dan keanggotaan disetujui.",
+        "item2": "Perusahaan menampilkan Ketentuan pada layar awal layanan dan pusat kebijakan.",
+        "item3": "Saat melakukan perubahan, Perusahaan akan memberi tahu <strong>7 hari sebelumnya</strong> dengan mencantumkan tanggal berlaku dan alasan perubahan, serta memberi tahu <strong>30 hari sebelumnya</strong> untuk perubahan yang merugikan Pengguna.",
+        "item4": "Jika tidak ada penolakan eksplisit sampai tanggal berlaku setelah pemberitahuan, maka dianggap telah disetujui. Pengguna dapat mengakhiri layanan jika tidak setuju."
       },
       "article4": {
-        "title": "Article 4 (Individual Terms·Policies)",
-        "item1": "Privacy Policy, Security Policy, API Terms, Sub-processor Disclosure List, Service Level Policy (SLA, paid only), Data Value Program Policy, Marketing Reception Policy, etc. apply.",
-        "item2": "In case of conflict, <strong>individual terms/written contracts</strong> take precedence over these Terms."
+        "title": "Pasal 4 (Ketentuan dan Kebijakan Terpisah)",
+        "item1": "Kebijakan Privasi, Kebijakan Keamanan, Ketentuan API, Daftar Pengungkapan Sub-pemroses, Kebijakan Tingkat Layanan (SLA, hanya berbayar), Kebijakan Program Nilai Data, Kebijakan Penerimaan Marketing, dll. berlaku.",
+        "item2": "Jika terjadi konflik, <strong>ketentuan terpisah/kontrak tertulis</strong> didahulukan atas Ketentuan ini."
       },
       "article5": {
-        "title": "Article 5 (Registration·Qualification·Account Security)",
-        "item1": "Registration is done through procedures determined by the Company (email/social/mobile/two-factor authentication, etc.).",
-        "item2": "Minors require consent from legal representatives.",
-        "item3": "Users are responsible for managing accounts and passwords, and sharing with third parties is prohibited (account sharing is prohibited even within the same corporation)."
+        "title": "Pasal 5 (Pendaftaran, Kualifikasi, dan Keamanan Akun)",
+        "item1": "Pendaftaran dilakukan melalui prosedur yang ditentukan oleh Perusahaan (email/sosial/mobile/autentikasi dua faktor, dll.).",
+        "item2": "Anak di bawah umur memerlukan persetujuan dari perwakilan hukum.",
+        "item3": "Pengguna bertanggung jawab mengelola akun dan kata sandi, dan dilarang membagikannya kepada pihak ketiga (berbagi akun juga dilarang dalam korporasi yang sama)."
       },
       "article6": {
-        "title": "Article 6 (Service Content)",
-        "item1Part1": "Provides functions for ",
-        "item1Strong": "automatic collection (camera/CCTV/sensors/smartwatch/OCR/STT, etc.) → standardization → AI analysis → profitability-centered management decision support",
-        "item1Part2": " of factory field data.",
-        "item2": "Modular MES/ERP architecture allows selection and combination of necessary functions only, and is used on PC/tablet/mobile based on cloud.",
-        "item3": "May include API, third-party integration, agents/plugins, dashboards, documents/electronic tax invoices/settlement, logs/audit records, etc."
+        "title": "Pasal 6 (Konten Layanan)",
+        "item1Part1": "Menyediakan fungsi untuk ",
+        "item1Strong": "pengumpulan otomatis (kamera/CCTV/sensor/smartwatch/OCR/STT, dll.) -> standardisasi -> analisis AI -> dukungan keputusan manajemen berpusat pada profitabilitas",
+        "item1Part2": " atas data lapangan pabrik.",
+        "item2": "Arsitektur MES/ERP modular memungkinkan pengguna memilih dan menggabungkan hanya fungsi yang diperlukan, serta digunakan di PC/tablet/mobile berbasis cloud.",
+        "item3": "Dapat mencakup API, integrasi pihak ketiga, agent/plugin, dashboard, dokumen/faktur pajak elektronik/penyelesaian, log/catatan audit, dll."
       },
       "article7": {
-        "title": "Article 7 (Free Trial·Beta)",
-        "item1": "Free trials and beta services may be provided/discontinued at the Company's discretion, and data transfer/preservation/availability are not guaranteed.",
-        "item2Part1": "Beta features may have frequent errors/changes and are not subject to ",
-        "item2Strong": "SLA·compensation",
+        "title": "Pasal 7 (Uji Coba Gratis dan Beta)",
+        "item1": "Uji coba gratis dan layanan beta dapat disediakan/dihentikan atas kebijakan Perusahaan, dan transfer/preservasi/ketersediaan data tidak dijamin.",
+        "item2Part1": "Fitur beta dapat sering mengalami kesalahan/perubahan dan tidak termasuk dalam ",
+        "item2Strong": "SLA/kompensasi",
         "item2Part2": "."
       },
       "article8": {
-        "title": "Article 8 (Fees·Payment·Refund)",
-        "item1": "Pricing plans (monthly/annual, user/usage-based), API points, additional storage capacity, etc., pricing/payment methods/taxes/auto-renewal follow the <strong>Pricing Policy</strong>.",
-        "item2": "Withdrawal/refund follows relevant laws and the <strong>Refund Policy</strong> (including separate regulations for regular payments/annual discounts/API points).",
-        "item3": "In case of non-payment, suspension/termination/data deletion may occur after retry attempts (after notice).",
-        "item4": "B2G/Enterprise takes precedence with <strong>separate contract conditions</strong>."
+        "title": "Pasal 8 (Biaya, Pembayaran, dan Pengembalian Dana)",
+        "item1": "Paket harga (bulanan/tahunan, berbasis pengguna/pemakaian), poin API, kapasitas penyimpanan tambahan, dll., serta metode harga/pembayaran/pajak/perpanjangan otomatis mengikuti <strong>Kebijakan Harga</strong>.",
+        "item2": "Penarikan/pengembalian dana mengikuti hukum terkait dan <strong>Kebijakan Pengembalian Dana</strong> (termasuk ketentuan terpisah untuk pembayaran rutin/diskon tahunan/poin API).",
+        "item3": "Jika terjadi gagal bayar, penangguhan/pengakhiran/penghapusan data dapat dilakukan setelah percobaan ulang (setelah pemberitahuan).",
+        "item4": "Untuk B2G/Enterprise, <strong>ketentuan kontrak terpisah</strong> didahulukan."
       },
       "article9": {
-        "title": "Article 9 (Data Storage·Security·Availability)",
-        "item1": "Customer Data is stored in cloud infrastructure, and <strong>Region</strong> follows policy/contract.",
-        "item2": "The Company applies industry-standard technical and administrative protective measures and discloses/updates the <strong>Sub-processor List</strong>.",
-        "item3": "Availability is specified in SLA for paid users only, including <strong>monthly availability targets (e.g., 99.9%)</strong> and credit compensation criteria.",
-        "item4": "May be suspended for unavoidable reasons such as regular maintenance/failures/force majeure, with prior/subsequent notice."
+        "title": "Pasal 9 (Penyimpanan Data, Keamanan, dan Ketersediaan)",
+        "item1": "Data Pelanggan disimpan di infrastruktur cloud, dan <strong>Region</strong> mengikuti kebijakan/kontrak.",
+        "item2": "Perusahaan menerapkan langkah perlindungan teknis dan administratif standar industri serta mengungkapkan/memperbarui <strong>Daftar Sub-pemroses</strong>.",
+        "item3": "Ketersediaan ditentukan dalam SLA hanya untuk pengguna berbayar, termasuk <strong>target ketersediaan bulanan (misalnya 99,9%)</strong> dan kriteria kompensasi kredit.",
+        "item4": "Layanan dapat dihentikan sementara karena alasan yang tidak dapat dihindari seperti pemeliharaan rutin/kegagalan/force majeure, dengan pemberitahuan sebelumnya atau sesudahnya."
       },
       "article10": {
-        "title": "Article 10 (Personal Information and Credit/Business Information Protection)",
-        "item1": "Complies with relevant laws (PIPA, Credit Information Act, etc.) and the <strong>Privacy Policy</strong>.",
-        "item2": "Users must ensure legal authority and notice when entering third-party personal information.",
-        "item3": "Exercise of data subject rights (access/correction/deletion/processing suspension/reception refusal, etc.) follows the policy."
+        "title": "Pasal 10 (Perlindungan Informasi Pribadi dan Informasi Kredit/Bisnis)",
+        "item1": "Mematuhi hukum terkait (PIPA, Credit Information Act, dll.) dan <strong>Kebijakan Privasi</strong>.",
+        "item2": "Pengguna harus memastikan dasar hukum dan pemberitahuan saat memasukkan informasi pribadi pihak ketiga.",
+        "item3": "Pelaksanaan hak subjek data (akses/koreksi/penghapusan/penghentian pemrosesan/penolakan penerimaan, dll.) mengikuti kebijakan."
       },
       "article11": {
-        "title": "Article 11 (Data Processing·AI Learning·Logs)",
-        "item1": "The Company may process Customer Data within the scope of purposes: <strong>provision·maintenance·improvement·security·customer support·billing/settlement·new feature development·statistics/research</strong>.",
-        "item2": "<strong>AI model training</strong> uses only <strong>anonymized/pseudonymized processed data</strong> and ensures that <strong>individuals or specific companies cannot be identified</strong>.",
-        "item3": "When Users explicitly permit (feedback button, opt-in program, etc.), sampled inputs/outputs may be reviewed limited to model improvement.",
-        "item4": "Access and processing history are stored as <strong>audit logs</strong> (retention period follows policy/contract)."
+        "title": "Pasal 11 (Pemrosesan Data, Pembelajaran AI, dan Log)",
+        "item1": "Perusahaan dapat memproses Data Pelanggan dalam cakupan tujuan: <strong>penyediaan, pemeliharaan, peningkatan, keamanan, dukungan pelanggan, penagihan/penyelesaian, pengembangan fitur baru, statistik/riset</strong>.",
+        "item2": "<strong>Pelatihan model AI</strong> hanya menggunakan <strong>data olahan yang dianonimkan/dipseudonimkan</strong> dan memastikan <strong>individu atau perusahaan tertentu tidak dapat diidentifikasi</strong>.",
+        "item3": "Jika Pengguna memberikan izin eksplisit (tombol feedback, program opt-in, dll.), sampel input/output dapat ditinjau secara terbatas untuk peningkatan model.",
+        "item4": "Riwayat akses dan pemrosesan disimpan sebagai <strong>log audit</strong> (periode retensi mengikuti kebijakan/kontrak)."
       },
       "article12": {
-        "title": "Article 12 (Data Value Program·Data Transactions)",
-        "item1": "The Company may operate a <strong>Data Value Program</strong>, and participation proceeds after separate notice and consent (compensation: credits/coins/in-kind, etc.).",
-        "item2": "B2B/B2G insights/report provision is performed only with <strong>anonymized/pseudonymized processing</strong>. <strong>Raw data provision is原则上 prohibited</strong>, and exceptions require contract/consent/legal basis as requirements.",
-        "item3": "Tax and accounting processing responsibility for rewards follows the policy."
+        "title": "Pasal 12 (Program Nilai Data dan Transaksi Data)",
+        "item1": "Perusahaan dapat menjalankan <strong>Program Nilai Data</strong>, dan partisipasi berlangsung setelah pemberitahuan dan persetujuan terpisah (kompensasi: kredit/koin/barang, dll.).",
+        "item2": "Penyediaan insight/laporan B2B/B2G hanya dilakukan melalui <strong>pemrosesan yang dianonimkan/dipseudonimkan</strong>. <strong>Penyediaan data mentah pada prinsipnya dilarang</strong>, dan pengecualian memerlukan kontrak/persetujuan/dasar hukum.",
+        "item3": "Tanggung jawab pemrosesan pajak dan akuntansi atas reward mengikuti kebijakan."
       },
       "article13": {
-        "title": "Article 13 (AI Service Fair Use·Output Caution)",
-        "item1": "<strong>Fair Use Policy</strong>: Temporary restriction/blocking/pricing plan upgrade requests are possible for excessive calls/automation abuse/system load, and permanent restriction may be applied for repeated violations.",
-        "item2": "Users should be aware of non-uniqueness/hallucination possibilities of outputs, and <strong>important decisions require separate verification</strong>. The Company does not guarantee accuracy/suitability/infringement."
+        "title": "Pasal 13 (Penggunaan Wajar Layanan AI dan Kehati-hatian Output)",
+        "item1": "<strong>Kebijakan Penggunaan Wajar</strong>: Pembatasan/pemblokiran sementara atau permintaan upgrade paket dapat dilakukan untuk panggilan berlebihan/penyalahgunaan otomasi/beban sistem, dan pembatasan permanen dapat diterapkan jika pelanggaran berulang.",
+        "item2": "Pengguna harus memahami kemungkinan output tidak unik/halusinasi, dan <strong>keputusan penting memerlukan verifikasi terpisah</strong>. Perusahaan tidak menjamin akurasi/kesesuaian/non-pelanggaran."
       },
       "article14": {
-        "title": "Article 14 (Prohibited Acts)",
-        "item1": "Prohibits violation of laws/terms, infringement of others' rights, reverse engineering/scraping/unauthorized crawling, account sharing/transfer, spam/malware distribution, abuse for building competing models/databases, unauthorized automated bulk processing, etc.",
-        "item2": "Violations may result in warnings/temporary suspension/termination/legal action."
+        "title": "Pasal 14 (Tindakan yang Dilarang)",
+        "item1": "Dilarang melanggar hukum/ketentuan, melanggar hak pihak lain, reverse engineering/scraping/crawling tanpa izin, berbagi/transfer akun, distribusi spam/malware, penyalahgunaan untuk membangun model/database pesaing, pemrosesan massal otomatis tanpa izin, dll.",
+        "item2": "Pelanggaran dapat mengakibatkan peringatan/penangguhan sementara/pengakhiran/tindakan hukum."
       },
       "article15": {
-        "title": "Article 15 (Intellectual Property Rights·License·Feedback)",
-        "item1": "IP of Services and provided materials belongs to the Company.",
-        "item2": "Rights to Customer Data belong to Users, but <strong>use·pseudonymized/anonymized processing</strong> is permitted within the scope of these Terms and policies.",
-        "item3": "Suggestions/feedback provided by Users grant the Company a <strong>royalty-free worldwide license</strong>.",
-        "item4": "<strong>Reference Use</strong>: The Company may display User company names/logos as references, and will stop if Users refuse."
+        "title": "Pasal 15 (Hak Kekayaan Intelektual, Lisensi, dan Feedback)",
+        "item1": "Hak kekayaan intelektual atas Layanan dan materi yang disediakan adalah milik Perusahaan.",
+        "item2": "Hak atas Data Pelanggan adalah milik Pengguna, namun <strong>penggunaan dan pemrosesan pseudonim/anonim</strong> diizinkan dalam cakupan Ketentuan dan kebijakan ini.",
+        "item3": "Saran/feedback yang diberikan Pengguna memberikan kepada Perusahaan <strong>lisensi global bebas royalti</strong>.",
+        "item4": "<strong>Penggunaan Referensi</strong>: Perusahaan dapat menampilkan nama/logo perusahaan Pengguna sebagai referensi, dan akan menghentikannya jika Pengguna menolak."
       },
       "article16": {
-        "title": "Article 16 (Third Party·API·Integration)",
-        "item1": "When integrating external services/hardware/open APIs, the terms/policies of the relevant suppliers must also be complied with.",
-        "item2": "The Company is not responsible for damages caused by third-party failures/changes (excluded for separate contracts).",
-        "item3": "API keys/secret keys are managed under User responsibility."
+        "title": "Pasal 16 (Pihak Ketiga, API, dan Integrasi)",
+        "item1": "Saat mengintegrasikan layanan eksternal/perangkat keras/open API, ketentuan/kebijakan pemasok terkait juga harus dipatuhi.",
+        "item2": "Perusahaan tidak bertanggung jawab atas kerugian yang disebabkan oleh kegagalan/perubahan pihak ketiga (dikecualikan untuk kontrak terpisah).",
+        "item3": "API key/secret key dikelola di bawah tanggung jawab Pengguna."
       },
       "article17": {
-        "title": "Article 17 (B2G Special Terms)",
-        "item1": "For B2G transactions, <strong>individual contracts</strong> take precedence regarding security levels, data storage/export, supervision/audit, availability, delivery/inspection, ordering party policies, etc.",
-        "item2": "Cooperates with <strong>security certification/physical control/data submission</strong> required by laws/policies."
+        "title": "Pasal 17 (Ketentuan Khusus B2G)",
+        "item1": "Untuk transaksi B2G, <strong>kontrak terpisah</strong> didahulukan terkait tingkat keamanan, penyimpanan/ekspor data, supervisi/audit, ketersediaan, pengiriman/inspeksi, kebijakan pihak pemesan, dll.",
+        "item2": "Perusahaan bekerja sama dengan <strong>sertifikasi keamanan/kontrol fisik/penyerahan data</strong> yang diwajibkan oleh hukum/kebijakan."
       },
       "article18": {
-        "title": "Article 18 (Advertising Information Reception)",
-        "item1": "Users may agree to receive <strong>advertising information for profit purposes</strong> when agreeing to terms/privacy policy.",
-        "item2": "Reception refusal is possible at any time (no effect on messages sent before withdrawal)."
+        "title": "Pasal 18 (Penerimaan Informasi Iklan)",
+        "item1": "Pengguna dapat menyetujui penerimaan <strong>informasi iklan untuk tujuan keuntungan</strong> saat menyetujui ketentuan/kebijakan privasi.",
+        "item2": "Penolakan penerimaan dapat dilakukan kapan saja (tidak memengaruhi pesan yang dikirim sebelum pencabutan)."
       },
       "article19": {
-        "title": "Article 19 (Contract Termination·Withdrawal·Data Preservation/Destruction)",
-        "item1": "Users may terminate/withdraw at any time.",
-        "item2": "Upon termination, <strong>destruction without delay</strong> except for preservation obligations under relevant laws/policies.",
-        "item3": "Enterprise/B2G applies data export/preservation/destruction regulations in contracts first."
+        "title": "Pasal 19 (Pengakhiran Kontrak, Penarikan, dan Preservasi/Pemusnahan Data)",
+        "item1": "Pengguna dapat mengakhiri/menarik diri kapan saja.",
+        "item2": "Saat pengakhiran, data akan <strong>dimusnahkan tanpa penundaan</strong> kecuali ada kewajiban penyimpanan berdasarkan hukum/kebijakan terkait.",
+        "item3": "Untuk Enterprise/B2G, ketentuan ekspor/preservasi/pemusnahan data dalam kontrak berlaku terlebih dahulu."
       },
       "article20": {
-        "title": "Article 20 (Disclaimer of Warranty)",
-        "item1": "Services are provided \"as is.\" No implied warranty is made regarding suitability for specific purposes/non-infringement/uninterrupted availability, etc. (except for paid SLA specified scope).",
-        "item2": "Beta/free features are not subject to compensation."
+        "title": "Pasal 20 (Penafian Jaminan)",
+        "item1": "Layanan disediakan \"apa adanya.\" Tidak ada jaminan tersirat terkait kesesuaian untuk tujuan tertentu/non-pelanggaran/ketersediaan tanpa gangguan, dll. (kecuali dalam cakupan SLA berbayar yang ditentukan).",
+        "item2": "Fitur beta/gratis tidak termasuk objek kompensasi."
       },
       "article21": {
-        "title": "Article 21 (Damages·Liability Limitation·Exemption)",
-        "item1": "Except for the Company's <strong>intent or gross negligence</strong>, the Company is not liable for indirect/special/consequential damages, lost profits, or data loss.",
-        "item2": "For paid users, the Company's total liability is limited to <strong>the limit of actual paid usage fees for the most recent 12 months</strong> (excluded for separate contracts).",
-        "item3": "Force majeure such as natural disasters/war/power outages/telecommunications carrier failures/cloud/IaaS failures are exempted.",
-        "item4": "If third-party disputes arise due to User violations/negligence, Users must exempt the Company and compensate for damages."
+        "title": "Pasal 21 (Ganti Rugi, Pembatasan Tanggung Jawab, dan Pengecualian)",
+        "item1": "Kecuali terdapat <strong>kesengajaan atau kelalaian berat</strong> dari Perusahaan, Perusahaan tidak bertanggung jawab atas kerugian tidak langsung/khusus/konsekuensial, kehilangan laba, atau kehilangan data.",
+        "item2": "Untuk pengguna berbayar, total tanggung jawab Perusahaan dibatasi sampai <strong>batas biaya penggunaan yang benar-benar dibayar selama 12 bulan terakhir</strong> (dikecualikan untuk kontrak terpisah).",
+        "item3": "Force majeure seperti bencana alam/perang/pemadaman listrik/kegagalan operator telekomunikasi/kegagalan cloud/IaaS dikecualikan.",
+        "item4": "Jika sengketa pihak ketiga timbul karena pelanggaran/kelalaian Pengguna, Pengguna harus membebaskan Perusahaan dan mengganti kerugian."
       },
       "article22": {
-        "title": "Article 22 (Dispute Resolution·Governing Law·Jurisdiction)",
-        "item1": "These Terms are governed by <strong>the laws of the Republic of Korea</strong>.",
-        "item2": "Disputes shall be subject to the exclusive jurisdiction of <strong>Seoul Central District Court</strong> as the court of first instance.",
-        "item3": "For disputes with overseas resident Users, <strong>KCAB International Arbitration</strong> may be selected by agreement of the parties (Seoul, arbitration rules, Korean or English)."
+        "title": "Pasal 22 (Penyelesaian Sengketa, Hukum yang Berlaku, dan Yurisdiksi)",
+        "item1": "Ketentuan ini diatur oleh <strong>hukum Republik Korea</strong>.",
+        "item2": "Sengketa tunduk pada yurisdiksi eksklusif <strong>Pengadilan Distrik Pusat Seoul</strong> sebagai pengadilan tingkat pertama.",
+        "item3": "Untuk sengketa dengan Pengguna yang tinggal di luar negeri, <strong>Arbitrase Internasional KCAB</strong> dapat dipilih berdasarkan kesepakatan para pihak (Seoul, aturan arbitrase, bahasa Korea atau Inggris)."
       },
       "article23": {
-        "title": "Article 23 (Export·Sanctions·Anti-Corruption)",
-        "item1": "Users must comply with relevant laws such as export controls/sanctions (e.g., U.S. EAR, OFAC) and anti-corruption (e.g., FCPA).",
-        "item2": "Provision/use to sanctioned/prohibited persons/countries is prohibited."
+        "title": "Pasal 23 (Ekspor, Sanksi, dan Anti-Korupsi)",
+        "item1": "Pengguna harus mematuhi hukum terkait seperti kontrol ekspor/sanksi (misalnya U.S. EAR, OFAC) dan anti-korupsi (misalnya FCPA).",
+        "item2": "Penyediaan/penggunaan kepada orang/negara yang dikenai sanksi atau dilarang tidak diperbolehkan."
       },
       "article24": {
-        "title": "Article 24 (Language)",
-        "item1": "The Company's notices/notifications are in Korean. English translations may be provided for convenience, and <strong>in case of discrepancy, the Korean version takes precedence</strong>.",
-        "item2": "Overseas Users may choose Korean/English only for communication with the Company."
+        "title": "Pasal 24 (Bahasa)",
+        "item1": "Pemberitahuan/notifikasi Perusahaan menggunakan bahasa Korea. Terjemahan bahasa Inggris dapat disediakan untuk kenyamanan, dan <strong>jika terdapat perbedaan, versi Korea yang berlaku</strong>.",
+        "item2": "Pengguna luar negeri dapat memilih bahasa Korea/Inggris saja untuk komunikasi dengan Perusahaan."
       },
       "supplementary": {
-        "title": "Supplementary Provisions",
-        "item1": "These Terms take effect 7 days after the announcement date.",
-        "item2": "Change history compared to previous versions is posted in the Policy Center."
+        "title": "Ketentuan Tambahan",
+        "item1": "Ketentuan ini berlaku 7 hari setelah tanggal pengumuman.",
+        "item2": "Riwayat perubahan dibanding versi sebelumnya dipublikasikan di Pusat Kebijakan."
       }
     },
     "marketingInfo": {
       "title": "Persetujuan Penerimaan Informasi Marketing",
       "section1": {
-        "title": "1. Purpose of Collection and Use",
-        "description": "The company may optionally use users' personal information for the following purposes.",
-        "item1": "Service-related news, new products/new features/events/promotions",
-        "item2": "Newsletters, webinars, industry trends, and reports",
-        "item3": "Personalized content and advertising delivery, and usage statistics analysis",
-        "note": "This is optional, and service use is not restricted even if you do not agree."
+        "title": "1. Tujuan Pengumpulan dan Penggunaan",
+        "description": "Perusahaan dapat menggunakan informasi pribadi pengguna secara opsional untuk tujuan berikut.",
+        "item1": "Berita terkait layanan, produk/fitur baru, acara, dan promosi",
+        "item2": "Newsletter, webinar, tren industri, dan laporan",
+        "item3": "Penyediaan konten dan iklan yang dipersonalisasi, serta analisis statistik penggunaan",
+        "note": "Persetujuan ini bersifat opsional, dan penggunaan layanan tidak dibatasi meskipun Anda tidak menyetujuinya."
       },
       "section2": {
-        "title": "2. Items Collected and Used",
-        "item1": "Name, job title, company name",
-        "item2": "Email address, mobile phone number",
-        "item3": "Service usage records, access logs, cookies (for marketing analysis purposes only)"
+        "title": "2. Item yang Dikumpulkan dan Digunakan",
+        "item1": "Nama, jabatan, nama perusahaan",
+        "item2": "Alamat email, nomor ponsel",
+        "item3": "Riwayat penggunaan layanan, log akses, cookie (hanya untuk tujuan analisis marketing)"
       },
       "section3": {
-        "title": "3. Retention and Use Period",
-        "item1": "Retained and used for 2 years from the date of consent or until the user refuses to receive.",
-        "item2": "When refusing to receive or withdrawing consent, related information is immediately deleted and will not be sent thereafter."
+        "title": "3. Periode Penyimpanan dan Penggunaan",
+        "item1": "Disimpan dan digunakan selama 2 tahun sejak tanggal persetujuan atau sampai pengguna menolak penerimaan.",
+        "item2": "Saat menolak penerimaan atau mencabut persetujuan, informasi terkait segera dihapus dan tidak akan dikirim setelahnya."
       },
       "section4": {
-        "title": "4. How to Refuse Receipt",
-        "item1": "Click the \"Unsubscribe\" button at the bottom of the email",
-        "item2": "Or [My Page → Notification Settings → Refuse Marketing Information]",
-        "item3": "Or request via email (ceo@amplab.us)",
-        "note": "Even after refusing to receive, essential notices such as transaction/contract notices, payment/security/policy changes may still be sent."
+        "title": "4. Cara Menolak Penerimaan",
+        "item1": "Klik tombol \"Berhenti berlangganan\" di bagian bawah email",
+        "item2": "Atau [Halaman Saya -> Pengaturan Notifikasi -> Tolak Informasi Marketing]",
+        "item3": "Atau ajukan melalui email (ceo@amplab.us)",
+        "note": "Bahkan setelah menolak penerimaan, pemberitahuan penting seperti transaksi/kontrak, pembayaran/keamanan/perubahan kebijakan tetap dapat dikirim."
       },
       "section5": {
-        "title": "5. No Third-Party Provision",
-        "description": "The company does not provide personal information to third parties for the purpose of sending advertising information without the user's prior consent."
+        "title": "5. Tidak Ada Penyediaan kepada Pihak Ketiga",
+        "description": "Perusahaan tidak memberikan informasi pribadi kepada pihak ketiga untuk tujuan pengiriman informasi iklan tanpa persetujuan sebelumnya dari pengguna."
       },
       "section6": {
-        "title": "6. Withdrawal of Consent",
-        "description": "Users can withdraw their consent at any time through the above contact information, and this does not affect the sending history before withdrawal."
+        "title": "6. Pencabutan Persetujuan",
+        "description": "Pengguna dapat mencabut persetujuan kapan saja melalui kontak di atas, dan hal ini tidak memengaruhi riwayat pengiriman sebelum pencabutan."
       }
     },
     "title": "Daftar",
@@ -428,215 +428,215 @@
         "firstPublishedDate": "Tanggal Terbit Pertama",
         "firstPublishedDateValue": "[2025-11-12]",
         "documentVersion": "Versi Dokumen",
-        "documentVersionValue": "v1.0 (KOR / ENG bilingual)",
+        "documentVersionValue": "v1.0 (dwibahasa KOR / ENG)",
         "companyName": "Nama Perusahaan",
         "companyNameValue": "Amplab Inc.",
-        "businessRegistrationNumber": "Business Registration Number",
+        "businessRegistrationNumber": "Nomor Registrasi Usaha",
         "businessRegistrationNumberValue": "825-86-03341",
         "address": "Alamat",
-        "addressValue": "[Sejong Special Self-Governing City, Dajeongjungang-ro 20, Room 112]",
-        "contact": "Contact",
+        "addressValue": "[Kota Otonom Khusus Sejong, Dajeongjungang-ro 20, Ruang 112]",
+        "contact": "Kontak",
         "contactValue": "0502-6823-5354",
         "email": "Email",
         "emailValue": "ceo@amplab.us",
-        "privacyOfficer": "Privacy Officer",
-        "privacyOfficerValue": "Jinyoung Kim (Chief Data Officer, CDO)"
+        "privacyOfficer": "Petugas Privasi",
+        "privacyOfficerValue": "Jinyoung Kim (Pejabat Data Utama, CDO)"
       },
       "article1": {
-        "title": "Article 1 (General Provisions and Scope of Application)",
-        "paragraph1": "This Privacy Policy applies to",
+        "title": "Pasal 1 (Ketentuan Umum dan Cakupan Penerapan)",
+        "paragraph1": "Kebijakan Privasi ini berlaku untuk",
         "factoryX": "FactoryX",
-        "paragraph1Continued": "and all related services (web, mobile, API, cloud, on-device agents, etc.) provided by Amplab Inc. (hereinafter referred to as \"the Company\").",
-        "paragraph2": "The Company complies with relevant laws and regulations such as the Personal Information Protection Act and strives to safely protect users' personal information."
+        "paragraph1Continued": "dan seluruh layanan terkait (web, mobile, API, cloud, agent on-device, dll.) yang disediakan oleh Amplab Inc. (selanjutnya disebut \"Perusahaan\").",
+        "paragraph2": "Perusahaan mematuhi hukum dan regulasi terkait seperti Personal Information Protection Act dan berupaya melindungi informasi pribadi pengguna dengan aman."
       },
       "article2": {
-        "title": "Article 2 (Personal Information Items Processed and Collection Methods)",
-        "section1Title": "1. Collection Channels",
-        "section1Item1": "Service registration, paid payments, and tax invoice issuance",
-        "section1Item2": "Account registration for clients (corporations/individual businesses), input of manager information",
-        "section1Item3": "Cloud integration, dashboard input, API calls, and automatic log generation",
-        "section1Item4": "Customer service inquiries, emails, surveys, and marketing consent, etc.",
-        "section2Title": "2. Items Processed",
-        "section2Item1": "(Required) Name, job title, email, mobile phone number, company name, business registration number, account ID, password",
-        "section2Item2": "(Optional) Department, position, payment information (card company name/billing address, etc.), customer service inquiry content, log/device information (IP, browser, access records)",
-        "section2Item3": "(System Collection) AI·OCR·STT input data, document/file metadata, API call records, error logs",
-        "section2Item4": "Sensitive information is not collected",
-        "section2Item4Continued": ", and video/audio data is used only as internal manufacturing data within the company."
+        "title": "Pasal 2 (Item Informasi Pribadi yang Diproses dan Metode Pengumpulan)",
+        "section1Title": "1. Kanal Pengumpulan",
+        "section1Item1": "Pendaftaran layanan, pembayaran berbayar, dan penerbitan faktur pajak",
+        "section1Item2": "Pendaftaran akun untuk klien (korporasi/usaha perseorangan), input informasi manajer",
+        "section1Item3": "Integrasi cloud, input dashboard, panggilan API, dan pembuatan log otomatis",
+        "section1Item4": "Pertanyaan layanan pelanggan, email, survei, persetujuan marketing, dll.",
+        "section2Title": "2. Item yang Diproses",
+        "section2Item1": "(Wajib) Nama, jabatan, email, nomor ponsel, nama perusahaan, nomor registrasi usaha, ID akun, kata sandi",
+        "section2Item2": "(Opsional) Departemen, posisi, informasi pembayaran (nama perusahaan kartu/alamat penagihan, dll.), isi pertanyaan layanan pelanggan, informasi log/perangkat (IP, browser, catatan akses)",
+        "section2Item3": "(Dikumpulkan Sistem) Data input AI/OCR/STT, metadata dokumen/file, catatan panggilan API, log kesalahan",
+        "section2Item4": "Informasi sensitif tidak dikumpulkan",
+        "section2Item4Continued": ", dan data video/audio hanya digunakan sebagai data manufaktur internal perusahaan."
       },
       "article3": {
-        "title": "Article 3 (Purpose of Processing Personal Information)",
-        "paragraph": "The Company processes collected information for the following purposes:",
-        "item1": "Contract Performance and Service Provision – Account management, authentication, customized dashboard configuration",
-        "item2": "Billing and Payment Management – Tax invoice issuance, settlement, refund processing",
-        "item3": "Service Maintenance and Quality Improvement – Failure response, error log analysis, R&D statistics",
-        "item4": "Security and Access Control – Anomaly detection, authentication, account protection",
-        "item5": "Customer Support and Counseling – Inquiry response, notice delivery",
-        "item6": "B2B·B2G Report Provision – Business data analysis and insights based on pseudonymization",
-        "item7": "Marketing and Event Notifications (Optional) – New service and promotion promotion (can be refused at any time)"
+        "title": "Pasal 3 (Tujuan Pemrosesan Informasi Pribadi)",
+        "paragraph": "Perusahaan memproses informasi yang dikumpulkan untuk tujuan berikut:",
+        "item1": "Pelaksanaan Kontrak dan Penyediaan Layanan - manajemen akun, autentikasi, konfigurasi dashboard kustom",
+        "item2": "Manajemen Penagihan dan Pembayaran - penerbitan faktur pajak, penyelesaian, pemrosesan pengembalian dana",
+        "item3": "Pemeliharaan Layanan dan Peningkatan Kualitas - respons kegagalan, analisis log kesalahan, statistik R&D",
+        "item4": "Keamanan dan Kontrol Akses - deteksi anomali, autentikasi, perlindungan akun",
+        "item5": "Dukungan dan Konsultasi Pelanggan - respons pertanyaan, penyampaian pemberitahuan",
+        "item6": "Penyediaan Laporan B2B/B2G - analisis dan insight data bisnis berbasis pseudonimisasi",
+        "item7": "Marketing dan Notifikasi Acara (Opsional) - promosi layanan dan promosi baru (dapat ditolak kapan saja)"
       },
       "article4": {
-        "title": "Article 4 (Retention and Use Period of Personal Information)",
-        "paragraph1": "In principle, personal information is destroyed without delay when service use is terminated or membership is withdrawn.",
-        "paragraph2": "However, the following items are exceptionally retained in accordance with laws or internal policies.",
+        "title": "Pasal 4 (Periode Penyimpanan dan Penggunaan Informasi Pribadi)",
+        "paragraph1": "Pada prinsipnya, informasi pribadi dimusnahkan tanpa penundaan saat penggunaan layanan dihentikan atau keanggotaan ditarik.",
+        "paragraph2": "Namun, item berikut disimpan secara pengecualian sesuai hukum atau kebijakan internal.",
         "table": {
           "header": {
             "item": "Item",
-            "basis": "Retention Basis",
-            "period": "Retention Period"
+            "basis": "Dasar Penyimpanan",
+            "period": "Periode Penyimpanan"
           },
           "row1": {
-            "item": "Contract and Payment Records",
+            "item": "Catatan Kontrak dan Pembayaran",
             "basis": "E-Commerce Act",
-            "period": "5 years"
+            "period": "5 tahun"
           },
           "row2": {
-            "item": "Tax Invoices, Accounting Records",
+            "item": "Faktur Pajak, Catatan Akuntansi",
             "basis": "Framework Act on National Taxes",
-            "period": "5 years"
+            "period": "5 tahun"
           },
           "row3": {
-            "item": "Access Logs, IP, etc.",
+            "item": "Log Akses, IP, dll.",
             "basis": "Communications Secret Protection Act",
-            "period": "3 months"
+            "period": "3 bulan"
           },
           "row4": {
-            "item": "System Backups",
-            "basis": "Service Stabilization Purpose",
-            "period": "Automatically deleted after 90 days"
+            "item": "Backup Sistem",
+            "basis": "Tujuan stabilisasi layanan",
+            "period": "Dihapus otomatis setelah 90 hari"
           }
         }
       },
       "article5": {
-        "title": "Article 5 (Third-Party Provision and Processing Entrustment of Personal Information)",
-        "paragraph1": "The Company does not provide personal information to third parties without user consent in principle.",
-        "paragraph2": "However, the following",
-        "processing": "processing entrustment",
-        "paragraph2Continued": "is performed for service operation.",
-        "paragraph3": "When transferring overseas, protective measures in accordance with EU Standard Contractual Clauses (SCC) are applied.",
+        "title": "Pasal 5 (Penyediaan kepada Pihak Ketiga dan Pendelegasian Pemrosesan Informasi Pribadi)",
+        "paragraph1": "Pada prinsipnya, Perusahaan tidak memberikan informasi pribadi kepada pihak ketiga tanpa persetujuan pengguna.",
+        "paragraph2": "Namun,",
+        "processing": "pendelegasian pemrosesan",
+        "paragraph2Continued": "berikut dilakukan untuk operasi layanan.",
+        "paragraph3": "Saat transfer ke luar negeri, langkah perlindungan sesuai EU Standard Contractual Clauses (SCC) diterapkan.",
         "table": {
           "header": {
-            "trustee": "Trustee",
-            "task": "Entrusted Task",
-            "country": "Transfer Country",
-            "retentionPeriod": "Retention Period",
-            "protection": "Protective Measures"
+            "trustee": "Penerima Delegasi",
+            "task": "Tugas yang Didelegasikan",
+            "country": "Negara Transfer",
+            "retentionPeriod": "Periode Penyimpanan",
+            "protection": "Langkah Perlindungan"
           },
           "row1": {
             "trustee": "Amazon Web Services (AWS)",
-            "task": "Cloud Infrastructure (IaaS) Operation",
-            "country": "Singapore/Seoul Region",
-            "retentionPeriod": "During contract period",
-            "protection": "SCC-based encrypted transmission"
+            "task": "Operasi Infrastruktur Cloud (IaaS)",
+            "country": "Region Singapura/Seoul",
+            "retentionPeriod": "Selama periode kontrak",
+            "protection": "Transmisi terenkripsi berbasis SCC"
           },
           "row2": {
             "trustee": "Google Cloud / Firebase",
-            "task": "Error logs, authentication, analytics",
-            "country": "USA/Singapore",
-            "retentionPeriod": "During contract period",
-            "protection": "Data encryption"
+            "task": "Log kesalahan, autentikasi, analitik",
+            "country": "AS/Singapura",
+            "retentionPeriod": "Selama periode kontrak",
+            "protection": "Enkripsi data"
           },
           "row3": {
             "trustee": "SendGrid / Mailgun",
-            "task": "Notification email delivery",
-            "country": "USA",
-            "retentionPeriod": "30 days after delivery",
-            "protection": "SSL/TLS transmission"
+            "task": "Pengiriman email notifikasi",
+            "country": "AS",
+            "retentionPeriod": "30 hari setelah pengiriman",
+            "protection": "Transmisi SSL/TLS"
           },
           "row4": {
             "trustee": "Stripe / Bootpay, etc.",
-            "task": "Payment Gateway (PG)",
-            "country": "Domestic/Overseas",
-            "retentionPeriod": "5 years",
-            "protection": "Payment security standard compliance"
+            "task": "Gerbang Pembayaran (PG)",
+            "country": "Domestik/Luar negeri",
+            "retentionPeriod": "5 tahun",
+            "protection": "Kepatuhan standar keamanan pembayaran"
           },
           "row5": {
             "trustee": "Intercom / Slack",
-            "task": "Customer support/communication",
-            "country": "USA",
-            "retentionPeriod": "During contract period",
-            "protection": "Access control applied"
+            "task": "Dukungan/komunikasi pelanggan",
+            "country": "AS",
+            "retentionPeriod": "Selama periode kontrak",
+            "protection": "Kontrol akses diterapkan"
           }
         }
       },
       "article6": {
-        "title": "Article 6 (User Rights and Exercise Methods)",
-        "paragraph1": "Users can request",
-        "rights": "access, correction, deletion, processing suspension, and refusal to receive",
-        "paragraph1Continued": "regarding their personal information at any time. Users can request to refuse receipt.",
-        "paragraph2": "When requested via email(",
+        "title": "Pasal 6 (Hak Pengguna dan Cara Pelaksanaannya)",
+        "paragraph1": "Pengguna dapat meminta",
+        "rights": "akses, koreksi, penghapusan, penghentian pemrosesan, dan penolakan penerimaan",
+        "paragraph1Continued": "atas informasi pribadinya kapan saja. Pengguna dapat meminta penolakan penerimaan.",
+        "paragraph2": "Jika diminta melalui email(",
         "emailLink": "ceo@amplab.us",
-        "paragraph2Continued": "), it will be processed",
-        "processingTime": "within 10 business days without delay",
+        "paragraph2Continued": "), permintaan akan diproses",
+        "processingTime": "dalam 10 hari kerja tanpa penundaan",
         "paragraph2Continued2": ".",
-        "paragraph3": "For residents of EU/EEA and California, GDPR and CPRA rights are additionally guaranteed.",
-        "item1": "Right to access and data portability (Art.20), right to object to automated decision-making (Art.22), right to erasure (Art.17)",
-        "item2": "Do Not Sell / Share rights and Opt-out link provision"
+        "paragraph3": "Untuk penduduk EU/EEA dan California, hak berdasarkan GDPR dan CPRA juga dijamin.",
+        "item1": "Hak akses dan portabilitas data (Art.20), hak untuk menolak pengambilan keputusan otomatis (Art.22), hak penghapusan (Art.17)",
+        "item2": "Hak Do Not Sell / Share dan penyediaan tautan opt-out"
       },
       "article7": {
-        "title": "Article 7 (Operation of Cookies and Logs)",
-        "paragraph1": "The service uses essential cookies for login session maintenance and analysis.",
-        "paragraph2": "Marketing cookies are stored only after prior consent and can be refused in browser settings.",
-        "paragraph3": "Log data (IP, access time, browser type, etc.) is stored only for security and statistical purposes."
+        "title": "Pasal 7 (Operasi Cookie dan Log)",
+        "paragraph1": "Layanan menggunakan cookie esensial untuk menjaga sesi login dan analisis.",
+        "paragraph2": "Cookie marketing hanya disimpan setelah persetujuan sebelumnya dan dapat ditolak melalui pengaturan browser.",
+        "paragraph3": "Data log (IP, waktu akses, jenis browser, dll.) hanya disimpan untuk tujuan keamanan dan statistik."
       },
       "article8": {
-        "title": "Article 8 (Destruction Procedures and Methods of Personal Information)",
-        "paragraph1": "Personal information is destroyed without delay after the collection purpose is achieved or the retention period expires.",
-        "paragraph2": "Electronic files are permanently deleted in an irrecoverable manner, and printed materials are shredded or incinerated.",
-        "paragraph3": "Automatic backup data is sequentially deleted on a 90-day cycle."
+        "title": "Pasal 8 (Prosedur dan Metode Pemusnahan Informasi Pribadi)",
+        "paragraph1": "Informasi pribadi dimusnahkan tanpa penundaan setelah tujuan pengumpulan tercapai atau periode penyimpanan berakhir.",
+        "paragraph2": "File elektronik dihapus permanen dengan cara yang tidak dapat dipulihkan, dan materi cetak dihancurkan atau dibakar.",
+        "paragraph3": "Data backup otomatis dihapus secara berurutan dalam siklus 90 hari."
       },
       "article9": {
-        "title": "Article 9 (Measures to Ensure Safety of Personal Information)",
-        "paragraph": "The Company implements the following technical, administrative, and physical measures:",
-        "item1": "Technical Measures",
-        "item1Description": ": AES-256 encryption, SSL/TLS transmission, firewall·IDS/IPS operation, access control",
-        "item2": "Administrative Measures",
-        "item2Description": ": Principle of least privilege, regular security education, annual vulnerability inspection",
-        "item3": "Physical Measures",
-        "item3Description": ": Server room access control, CCTV management, security access management",
-        "item4": "Incident Response",
-        "item4Description": ": Immediate isolation upon detection of anomalies → DPO report → notification within 72 hours (GDPR compliance)"
+        "title": "Pasal 9 (Langkah untuk Menjamin Keamanan Informasi Pribadi)",
+        "paragraph": "Perusahaan menerapkan langkah teknis, administratif, dan fisik berikut:",
+        "item1": "Langkah Teknis",
+        "item1Description": ": Enkripsi AES-256, transmisi SSL/TLS, operasi firewall/IDS/IPS, kontrol akses",
+        "item2": "Langkah Administratif",
+        "item2Description": ": Prinsip hak minimum, edukasi keamanan rutin, inspeksi kerentanan tahunan",
+        "item3": "Langkah Fisik",
+        "item3Description": ": Kontrol akses ruang server, manajemen CCTV, manajemen akses keamanan",
+        "item4": "Respons Insiden",
+        "item4Description": ": Isolasi segera saat anomali terdeteksi -> laporan DPO -> pemberitahuan dalam 72 jam (kepatuhan GDPR)"
       },
       "article10": {
-        "title": "Article 10 (Protection of Children's Personal Information)",
-        "paragraph1": "FactoryX does not provide services to children under the age of 14.",
-        "paragraph2": "Upon confirmation, service restrictions and personal information are immediately deleted."
+        "title": "Pasal 10 (Perlindungan Informasi Pribadi Anak)",
+        "paragraph1": "FactoryX tidak menyediakan layanan untuk anak di bawah usia 14 tahun.",
+        "paragraph2": "Jika terkonfirmasi, pembatasan layanan dan penghapusan informasi pribadi dilakukan segera."
       },
       "article11": {
-        "title": "Article 11 (Automated Decision-Making and Profiling)",
-        "paragraph1": "AI models are for statistics and recommendations based on business operation data,",
-        "noPersonalDecision": "and do not affect individual decision-making.",
-        "paragraph2": "Users can request explanations and exercise the right to object regarding model results (responded to upon email request)."
+        "title": "Pasal 11 (Pengambilan Keputusan Otomatis dan Profiling)",
+        "paragraph1": "Model AI digunakan untuk statistik dan rekomendasi berdasarkan data operasi bisnis,",
+        "noPersonalDecision": "dan tidak memengaruhi pengambilan keputusan individu.",
+        "paragraph2": "Pengguna dapat meminta penjelasan dan menggunakan hak untuk menolak atas hasil model (ditanggapi berdasarkan permintaan email)."
       },
       "article12": {
-        "title": "Article 12 (Overseas Transfer and Data Region)",
-        "paragraph1": "The main data storage is located in",
-        "awsRegions": "AWS Seoul and Singapore regions",
+        "title": "Pasal 12 (Transfer Luar Negeri dan Region Data)",
+        "paragraph1": "Penyimpanan data utama berada di",
+        "awsRegions": "region AWS Seoul dan Singapura",
         "paragraph1Continued": ".",
-        "paragraph2": "When transferring overseas, Standard Contractual Clauses (SCC) and additional protective measures (encryption/access control) are applied."
+        "paragraph2": "Saat transfer ke luar negeri, Standard Contractual Clauses (SCC) dan langkah perlindungan tambahan (enkripsi/kontrol akses) diterapkan."
       },
       "article13": {
-        "title": "Article 13 (Privacy Officer and Contact Information)",
-        "dpo": "Privacy Officer (DPO)",
+        "title": "Pasal 13 (Petugas Privasi dan Informasi Kontak)",
+        "dpo": "Petugas Privasi (DPO)",
         "dpoValue": ": Jinyoung Kim / CDO",
-        "contact": "Contact",
+        "contact": "Kontak",
         "contactValue": ": 0502-6823-5354 /",
         "emailLink": "ceo@amplab.us",
         "address": "Alamat",
-        "addressValue": ": [Headquarters address to be filled in]",
-        "paragraph": "Personal Information Infringement Report Center(",
+        "addressValue": ": [Alamat kantor pusat akan diisi]",
+        "paragraph": "Pusat Pelaporan Pelanggaran Informasi Pribadi(",
         "kisaLink": "privacy.kisa.or.kr",
-        "paragraphContinued": "), external agencies such as the Supreme Prosecutors' Office and National Police Agency can be reported to"
+        "paragraphContinued": "), serta lembaga eksternal seperti Supreme Prosecutors' Office dan National Police Agency dapat menerima laporan"
       },
       "article14": {
-        "title": "Article 14 (Obligation to Notify and Effective Date)",
-        "paragraph1": "This policy takes effect from November 20, 2025.",
-        "paragraph2": "When content is changed, notification is made through **website notice and email notification (30 days in advance)**.",
-        "paragraph3": "This policy is based on the Korean text, and the English translation is for reference only."
+        "title": "Pasal 14 (Kewajiban Pemberitahuan dan Tanggal Berlaku)",
+        "paragraph1": "Kebijakan ini berlaku mulai 20 November 2025.",
+        "paragraph2": "Saat konten berubah, pemberitahuan dilakukan melalui **pengumuman website dan notifikasi email (30 hari sebelumnya)**.",
+        "paragraph3": "Kebijakan ini didasarkan pada teks Korea, dan terjemahan bahasa Inggris hanya untuk referensi."
       },
       "supplementary": {
-        "title": "Supplementary Provisions",
-        "item1": "These terms take effect 7 days after the announcement date.",
-        "item2": "Change history compared to previous versions is posted in the Policy Center."
+        "title": "Ketentuan Tambahan",
+        "item1": "Ketentuan ini berlaku 7 hari setelah tanggal pengumuman.",
+        "item2": "Riwayat perubahan dibanding versi sebelumnya dipublikasikan di Pusat Kebijakan."
       }
     }
   },
